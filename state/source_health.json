@@ -40,8 +40,8 @@
   "last_ok": "2026-11-29"
  },
  "ecb": {
-  "fails": 0,
-  "last_error": "",
+  "fails": 1,
+  "last_error": "SourceError: ConnectionError from https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
   "last_ok": "2026-11-29"
  },
  "finra": {
