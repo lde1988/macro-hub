@@ -85,7 +85,7 @@
    "colour": "amber",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 1.1180353310761824
+    "ratio_to_realised": 1.118611038597131
    },
    "pending": null,
    "since": "2026-02-27 23:59:00"
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-11-29",
- "last_run": "2026-11-29T04:45:37Z",
+ "last_run": "2026-11-29T05:00:52Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",
