@@ -1,8 +1,8 @@
 {
  "enabled": true,
  "version": 1,
- "generated_at": "2026-11-26T11:18:32Z",
- "week_end": "2026-11-26",
+ "generated_at": "2026-11-29T20:35:00Z",
+ "week_end": "2026-11-29",
  "note": "Context only: what these people said this week. It never changes the buy / hold reading, a dial or a rule, except Coutts' stated levels under the owner's 15% rule.",
  "topics": {
   "liquidity": "Liquidity",
@@ -16,8 +16,8 @@
    "name": "Andreas Steno Larsen",
    "balancing": false,
    "latest": {},
-   "records_this_week": 4,
-   "uncertain_this_week": 3,
+   "records_this_week": 0,
+   "uncertain_this_week": 0,
    "last_seen": "2026-11-25",
    "changed": []
   },
@@ -26,7 +26,7 @@
    "name": "Mikkel Rosenvold",
    "balancing": false,
    "latest": {},
-   "records_this_week": 2,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-11-26",
    "changed": []
@@ -38,11 +38,11 @@
    "latest": {
     "liquidity": {
      "stance": "negative",
-     "week_end": "2026-11-26",
-     "date": "2026-11-19",
-     "quote": "if the dollar keeps going up from here then we do actually have bigger problems",
-     "url": "https://www.podtrac.com/pts/redirect.mp3/chrt.fm/track/1B146C/pscrb.fm/rss/p/traffic.megaphone.fm/ADV9896127687.mp3",
-     "at": "24:54"
+     "week_end": "2026-11-29",
+     "date": "2026-11-28",
+     "quote": "Liquidity tightened because of an oil shock. AI didn't break.",
+     "url": "https://x.com/RaoulGMI/status/2126767333087580230",
+     "at": null
     },
     "crypto": {
      "stance": "positive",
@@ -53,9 +53,9 @@
      "at": "9:50"
     }
    },
-   "records_this_week": 7,
+   "records_this_week": 2,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-28",
    "changed": []
   },
   {
@@ -63,7 +63,7 @@
    "name": "Jamie Coutts",
    "balancing": false,
    "latest": {},
-   "records_this_week": 3,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-11-26",
    "changed": []
@@ -73,9 +73,9 @@
    "name": "Julien Bittel",
    "balancing": false,
    "latest": {},
-   "records_this_week": 4,
+   "records_this_week": 2,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-29",
    "changed": []
   },
   {
@@ -84,34 +84,36 @@
    "balancing": false,
    "latest": {
     "liquidity": {
-     "stance": "negative",
-     "week_end": "2026-11-26",
-     "date": "2026-11-21",
-     "quote": "I believe we're in the unwind phase.",
-     "url": "https://podcasts.apple.com/us/podcast/why-is-everything-crashing-jordi-visser/id1434060078?i=1000803282672&uo=4",
-     "at": "50:13"
+     "stance": "mixed",
+     "week_end": "2026-11-29",
+     "date": "2026-11-28",
+     "quote": "we have liquidity trading at the tightest of the year",
+     "url": "https://podcasts.apple.com/us/podcast/bitcoin-is-on-sale-because-of-ai-jordi-visser/id1434060078?i=1000804540549&uo=4",
+     "at": "22:28"
     },
     "crypto": {
-     "stance": "positive",
-     "week_end": "2026-11-26",
-     "date": "2026-11-21",
-     "quote": "I called Bitcoin the purest AI trade",
-     "url": "https://podcasts.apple.com/us/podcast/why-is-everything-crashing-jordi-visser/id1434060078?i=1000803282672&uo=4",
-     "at": "34:47"
+     "stance": "mixed",
+     "week_end": "2026-11-29",
+     "date": "2026-11-28",
+     "quote": "you're getting an opportunity here in Bitcoin if you believe that.",
+     "url": "https://podcasts.apple.com/us/podcast/bitcoin-is-on-sale-because-of-ai-jordi-visser/id1434060078?i=1000804540549&uo=4",
+     "at": "1:00"
     },
     "ai_spending": {
-     "stance": "negative",
-     "week_end": "2026-11-26",
-     "date": "2026-11-22",
-     "quote": "growing uncertainty around AI",
-     "url": "https://x.com/jvisserlabs/status/2124495614658392411",
+     "stance": "positive",
+     "week_end": "2026-11-29",
+     "date": "2026-11-29",
+     "quote": "AI progress continues to accelerate.",
+     "url": "https://x.com/jvisserlabs/status/2127032331537904046",
      "at": null
     }
    },
-   "records_this_week": 8,
+   "records_this_week": 4,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-22",
-   "changed": []
+   "last_seen": "2026-11-29",
+   "changed": [
+    "ai_spending"
+   ]
   },
   {
    "id": "yahya",
@@ -129,17 +131,17 @@
    "balancing": false,
    "latest": {
     "crypto": {
-     "stance": "mixed",
-     "week_end": "2026-11-26",
-     "date": "2026-11-25",
-     "quote": "I do not think panic is warranted",
-     "url": "https://x.com/mert/status/2125641863948546231",
+     "stance": "negative",
+     "week_end": "2026-11-29",
+     "date": "2026-11-28",
+     "quote": "when this happens, I suspect there will be mass panic and things blown out of proportion",
+     "url": "https://x.com/mert/status/2126804919969779713",
      "at": null
     }
    },
-   "records_this_week": 2,
+   "records_this_week": 1,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-28",
    "changed": []
   },
   {
@@ -149,16 +151,16 @@
    "latest": {
     "ai_spending": {
      "stance": "positive",
-     "week_end": "2026-11-26",
-     "date": "2026-11-24",
-     "quote": "the new policy is super risky",
-     "url": "https://x.com/GavinSBaker/status/2125263349969486195",
+     "week_end": "2026-11-29",
+     "date": "2026-11-28",
+     "quote": "The returns to training are going up in every measurable way at an accelerating rate YTD.",
+     "url": "https://x.com/GavinSBaker/status/2126674857492619436",
      "at": null
     }
    },
-   "records_this_week": 5,
+   "records_this_week": 2,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-28",
    "changed": []
   },
   {
@@ -201,7 +203,7 @@
      "at": "15:57"
     }
    },
-   "records_this_week": 8,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-11-25",
    "changed": []
@@ -212,12 +214,20 @@
    "balancing": false,
    "latest": {
     "liquidity": {
+     "stance": "negative",
+     "week_end": "2026-11-29",
+     "date": "2026-11-29",
+     "quote": "liquidity is slowing down. There's no question about that globally.",
+     "url": "https://podcasts.apple.com/us/podcast/the-%2455-trillion-debt-wall-what-happens-when-money/id292403684?i=1000804669156&uo=4",
+     "at": "6:50"
+    },
+    "crypto": {
      "stance": "mixed",
-     "week_end": "2026-11-26",
-     "date": "2026-11-24",
-     "quote": "Benign funding conditions continue to support liquidity",
-     "url": "https://capitalwars.substack.com/p/global-liquidity-watch-weekly-update-54c",
-     "at": null
+     "week_end": "2026-11-29",
+     "date": "2026-11-29",
+     "quote": "if you're an investor in gold or silver or bitcoin you know the coming few weeks are going to be a great opportunity to buy at low levels",
+     "url": "https://podcasts.apple.com/us/podcast/the-%2455-trillion-debt-wall-what-happens-when-money/id292403684?i=1000804669156&uo=4",
+     "at": "12:24"
     },
     "ai_spending": {
      "stance": "negative",
@@ -229,16 +239,16 @@
     },
     "credit_risk": {
      "stance": "negative",
-     "week_end": "2026-11-26",
-     "date": "2026-11-21",
-     "quote": "Equity market enthusiasm towards AI investment is being challenged by growing credit market concern about cash flows, collateral and refinancing.",
-     "url": "https://capitalwars.substack.com/p/when-good-news-is-bad-and-bad-news",
-     "at": null
+     "week_end": "2026-11-29",
+     "date": "2026-11-29",
+     "quote": "Worldwide, we're talking of figures of 50, 55 trillion and growing every year.",
+     "url": "https://podcasts.apple.com/us/podcast/the-%2455-trillion-debt-wall-what-happens-when-money/id292403684?i=1000804669156&uo=4",
+     "at": "20:02"
     }
    },
-   "records_this_week": 4,
+   "records_this_week": 14,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-29",
    "changed": []
   },
   {
@@ -257,27 +267,44 @@
    "balancing": false,
    "latest": {
     "crypto": {
+     "stance": "mixed",
+     "week_end": "2026-11-29",
+     "date": "2026-11-26",
+     "quote": "All markets, from tech to crypto and AI, are down right now, and the sentiment in crypto is incredibly bearish.",
+     "url": "https://theshiftwithkevin.substack.com/p/what-these-markets-do",
+     "at": null
+    },
+    "ai_spending": {
      "stance": "positive",
-     "week_end": "2026-11-26",
-     "date": "2026-11-19",
-     "quote": "I think altcoins are going to outperform Bitcoin by 5.7x. 5.7 times 3, 17.1x.",
-     "url": "https://podcasters.spotify.com/pod/show/when-shift-happens/episodes/E195-CryptoBanter-Founder-This-Crypto-Bull-Run-Could-Make-You-Rich--But-Only-If-You-Do-This-e3sll2f",
-     "at": "1:21"
+     "week_end": "2026-11-29",
+     "date": "2026-11-26",
+     "quote": "With Bitcoin down more than 50% and all the recent hacks in crypto, a lot of people are thinking: do I really want more crypto, or do I want to get the big names in AI at a discount?",
+     "url": "https://theshiftwithkevin.substack.com/p/what-these-markets-do",
+     "at": null
     }
    },
-   "records_this_week": 3,
+   "records_this_week": 4,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-19",
+   "last_seen": "2026-11-26",
    "changed": []
   },
   {
    "id": "diamandis",
    "name": "Peter Diamandis",
    "balancing": false,
-   "latest": {},
-   "records_this_week": 1,
-   "uncertain_this_week": 1,
-   "last_seen": "2026-11-24",
+   "latest": {
+    "ai_spending": {
+     "stance": "negative",
+     "week_end": "2026-11-29",
+     "date": "2026-11-28",
+     "quote": "one drug outselling the top AI lab on the planet",
+     "url": "https://traffic.megaphone.fm/DVVTS4358873203.mp3",
+     "at": "0:24"
+    }
+   },
+   "records_this_week": 3,
+   "uncertain_this_week": 0,
+   "last_seen": "2026-11-28",
    "changed": []
   },
   {
@@ -332,7 +359,7 @@
      "at": "0:00"
     }
    },
-   "records_this_week": 2,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-11-20",
    "changed": []
@@ -356,13 +383,13 @@
    "mixed": 1
   },
   "crypto": {
-   "positive": 4,
+   "positive": 2,
    "neutral": 0,
-   "negative": 0,
-   "mixed": 1
+   "negative": 1,
+   "mixed": 3
   },
   "ai_spending": {
-   "positive": 1,
+   "positive": 3,
    "neutral": 0,
    "negative": 3,
    "mixed": 1
@@ -374,116 +401,50 @@
    "mixed": 0
   }
  },
- "changes": [],
+ "changes": [
+  {
+   "person_id": "visser",
+   "topic": "ai_spending",
+   "from": "negative",
+   "to": "positive",
+   "from_date": "2026-11-22",
+   "to_date": "2026-11-29",
+   "from_quote": "growing uncertainty around AI",
+   "to_quote": "AI progress continues to accelerate.",
+   "url": "https://x.com/jvisserlabs/status/2127032331537904046",
+   "old_url": "https://x.com/jvisserlabs/status/2124495614658392411",
+   "person": "Jordi Visser"
+  }
+ ],
  "cited": [
   {
-   "key": "btc_price",
-   "label": "Bitcoin price",
+   "key": "ai_capex",
+   "label": "AI capital spending",
    "people": [
-    "bittel",
-    "follonier",
-    "pal",
-    "visser"
+    "baker",
+    "diamandis"
    ],
-   "count": 4,
-   "tracked_by_hub": true,
+   "count": 2,
+   "tracked_by_hub": false,
    "example": {
-    "quote": "Bitcoin was lower a year later every single time, with the median low coming about nine months in.",
-    "url": "https://x.com/BittelJulien/status/2125540210989580794",
-    "person_id": "bittel"
+    "quote": "The returns to training are going up in every measurable way at an accelerating rate YTD.",
+    "url": "https://x.com/GavinSBaker/status/2126674857492619436",
+    "person_id": "baker"
    }
   },
   {
    "key": "global_liquidity",
    "label": "Global liquidity",
    "people": [
-    "coutts",
     "howell",
-    "rosenvold",
-    "visser"
-   ],
-   "count": 4,
-   "tracked_by_hub": true,
-   "example": {
-    "quote": "The liquidity event few are watching: the US debt limit. Republicans have no votes to raise it before January 3. That hands it to a Democratic Congress, with an X-date that could bind as early as February. Treasury runs down its cash, which adds liquidity. A deal follows and it rebuilds, which drains it.",
-    "url": "https://x.com/RosenvoldGeo/status/2125862710952788472",
-    "person_id": "rosenvold"
-   }
-  },
-  {
-   "key": "ai_capex",
-   "label": "AI capital spending",
-   "people": [
-    "alden",
-    "baker",
-    "bittel"
-   ],
-   "count": 3,
-   "tracked_by_hub": false,
-   "example": {
-    "quote": "The AI capex build-out sent 12-month forward earnings up 39%. But higher bond yields and tightening financial conditions crushed the multiple, from 23.3x a year ago to 17.3x today.",
-    "url": "https://x.com/BittelJulien/status/2125192486582682112",
-    "person_id": "bittel"
-   }
-  },
-  {
-   "key": "earnings",
-   "label": "Corporate earnings",
-   "people": [
-    "baker",
-    "bittel"
-   ],
-   "count": 2,
-   "tracked_by_hub": false,
-   "example": {
-    "quote": "Forward earnings are now further above their long-run trend than in 99% of months since December 1967, and my models say we're at peak earnings. 2027 flips the script.",
-    "url": "https://x.com/BittelJulien/status/2125192486582682112",
-    "person_id": "bittel"
-   }
-  },
-  {
-   "key": "oil",
-   "label": "Oil price",
-   "people": [
-    "rosenvold",
-    "steno"
-   ],
-   "count": 2,
-   "tracked_by_hub": false,
-   "example": {
-    "quote": "The all-in price of a barrel of oil is now down 61 usds since October. I repeat. 61 usds in a month. And yet you want to hike?",
-    "url": "https://x.com/AndreasSteno/status/2125723923274711265",
-    "person_id": "steno"
-   }
-  },
-  {
-   "key": "sp500",
-   "label": "S&P 500",
-   "people": [
-    "bittel",
     "pal"
    ],
    "count": 2,
    "tracked_by_hub": true,
    "example": {
-    "quote": "Cross-asset sentiment peaked on April 30th. From there, the S&P 500 rallied another 8.5% to its October record... and has since given all of it back. It's now slightly below where it was on the day of the peak.",
-    "url": "https://x.com/BittelJulien/status/2125540210989580794",
-    "person_id": "bittel"
-   }
-  },
-  {
-   "key": "equity_valuation",
-   "label": "Stock valuation multiples",
-   "people": [
-    "baker",
-    "kedrosky"
-   ],
-   "count": 2,
-   "tracked_by_hub": false,
-   "example": {
-    "quote": "Valuations are certainly really, really attractive right now.",
-    "url": "https://podcasts.apple.com/us/podcast/gavin-baker-the-ai-capex-cycle-will-be-longer-than/id1769093906?i=1000803638716&uo=4",
-    "person_id": "baker"
+    "quote": "Liquidity tightened because of an oil shock. AI didn't break.",
+    "url": "https://x.com/RaoulGMI/status/2126767333087580230",
+    "person_id": "pal"
    }
   }
  ],
@@ -494,8 +455,8 @@
    "metric": "S&P 500",
    "their_text": "13%",
    "theirs": null,
-   "hub": 7201.09,
-   "hub_date": "2026-11-24",
+   "hub": 7182.78,
+   "hub_date": "2026-11-25",
    "gap_pct": null,
    "note": "units not comparable",
    "url": "https://podcasts.apple.com/us/podcast/raoul-pal-economic-history-is-over-the-exponential/id1454112457?i=1000804148419&uo=4",
@@ -507,8 +468,8 @@
    "metric": "Bitcoin price",
    "their_text": "140%",
    "theirs": null,
-   "hub": 60383.51,
-   "hub_date": "2026-11-25",
+   "hub": 60495.57,
+   "hub_date": "2026-11-26",
    "gap_pct": null,
    "note": "units not comparable",
    "url": "https://podcasts.apple.com/us/podcast/raoul-pal-economic-history-is-over-the-exponential/id1454112457?i=1000804148419&uo=4",
@@ -516,6 +477,16 @@
   }
  ],
  "scorecard": [
+  {
+   "person_id": "follonier",
+   "made": "2026-11-26",
+   "by": "2027-05-26",
+   "text": "Bitcoin is probably going to $200k, $250k, or $300k",
+   "url": "https://theshiftwithkevin.substack.com/p/what-these-markets-do",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
   {
    "person_id": "howell",
    "made": "2026-11-21",
@@ -537,6 +508,16 @@
    "speaker_certain": false
   },
   {
+   "person_id": "howell",
+   "made": "2026-11-29",
+   "by": "2027-12-31",
+   "text": "liquidity cycle rebounding through 2027",
+   "url": "https://podcasts.apple.com/us/podcast/the-%2455-trillion-debt-wall-what-happens-when-money/id292403684?i=1000804669156&uo=4",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
    "person_id": "pal",
    "made": "2026-11-26",
    "by": "2030-12-31",
@@ -555,6 +536,16 @@
    "status": "open",
    "outcome": null,
    "speaker_certain": true
+  },
+  {
+   "person_id": "howell",
+   "made": "2026-11-29",
+   "by": "2034-11-20",
+   "text": "gold price close to eight thousand in nine years time",
+   "url": "https://podcasts.apple.com/us/podcast/the-%2455-trillion-debt-wall-what-happens-when-money/id292403684?i=1000804669156&uo=4",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
   }
  ],
  "proposals": [],
@@ -564,21 +555,21 @@
   "pending": []
  },
  "run": {
-  "time_utc": "2026-11-26T11:12Z",
-  "cost_usd": 2.3383,
-  "month_to_date_usd": 2.34,
+  "time_utc": "2026-11-29T20:35Z",
+  "cost_usd": 1.3408,
+  "month_to_date_usd": 3.68,
   "budget_usd": 20.0,
   "counts": {
-   "x_posts": 150,
-   "audio_s": 60801.86319500001,
+   "x_posts": 116,
+   "audio_s": 35519.224252,
    "video_s": 0,
-   "episodes": 20,
+   "episodes": 9,
    "videos": 0,
-   "newsletter_posts": 2
+   "newsletter_posts": 4
   },
-  "records": 53,
+  "records": 32,
   "gemini_on": false,
-  "waiting_for_gemini": 49,
+  "waiting_for_gemini": 45,
   "left_out_for_budget": 0
  },
  "names": {
@@ -602,6 +593,5 @@
   "oddlots": "Odd Lots (Tracy Alloway and Joe Weisenthal)",
   "kedrosky": "Paul Kedrosky",
   "rasmussen": "Dan Rasmussen"
- },
- "rebuilt_at": "2026-11-26T11:18:32Z"
+ }
 }
