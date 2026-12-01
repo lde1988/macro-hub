@@ -185,17 +185,17 @@
   "hike_pricing": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "red",
    "since": "2026-11-18 23:59:00"
   },
   "hikes_out": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "red",
    "since": "2026-11-18 23:59:00"
   },
   "hy_spread": {
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-01",
- "last_run": "2026-12-01T21:45:40Z",
+ "last_run": "2026-12-01T22:00:55Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",
