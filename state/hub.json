@@ -85,7 +85,7 @@
    "colour": "amber",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 1.1376589514455475
+    "ratio_to_realised": 1.133105854956162
    },
    "pending": null,
    "since": "2026-02-27 23:59:00"
@@ -266,13 +266,13 @@
   },
   "sp500": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "green",
+   "count": 0,
    "extra": {
     "month_end_break": false
    },
-   "pending": "green",
-   "since": "2026-11-21 23:59:00"
+   "pending": null,
+   "since": "2026-12-01 03:15:39"
   },
   "srf": {
    "baseline": true,
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-01",
- "last_run": "2026-12-01T03:00:57Z",
+ "last_run": "2026-12-01T03:15:39Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",
@@ -382,7 +382,7 @@
    "net_loss": "amber",
    "nfci": "green",
    "sofr_iorb": "amber",
-   "sp500": "amber",
+   "sp500": "green",
    "srf": "green",
    "stable_30d": "red",
    "stable_turn": "red",
