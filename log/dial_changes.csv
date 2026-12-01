@@ -9,3 +9,5 @@ time_utc,dial,from,to,reading
 2026-11-30T16:15:40Z,bbb_spread,amber,green,+23bp in 3 months · now 1.22%
 2026-12-01T03:15:39Z,sp500,amber,green,"7,345 · 6.1% below 1-year high · 10-month average 7,304"
 2026-12-01T20:15:38Z,srf,green,amber,$8.2bn (5-day median)
+2026-12-01T22:15:37Z,hike_pricing,amber,red,+12bp in 20 days · 2-year is +85bp vs Fed funds · Fed target 3.75-4.00%
+2026-12-01T22:15:37Z,hikes_out,amber,red,+12bp in 20 days · 2-year is +85bp vs Fed funds · Fed target 3.75-4.00%
