@@ -85,7 +85,7 @@
    "colour": "amber",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 1.133105854956162
+    "ratio_to_realised": 1.1376589514455475
    },
    "pending": null,
    "since": "2026-02-27 23:59:00"
@@ -267,11 +267,11 @@
   "sp500": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {
     "month_end_break": false
    },
-   "pending": null,
+   "pending": "green",
    "since": "2026-11-21 23:59:00"
   },
   "srf": {
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-01",
- "last_run": "2026-12-01T02:45:38Z",
+ "last_run": "2026-12-01T03:00:57Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",
@@ -396,9 +396,7 @@
   "light": "HOLD",
   "reading": "Hold: fairly cheap, but the turn is not confirmed",
   "regime": "BREAK",
-  "stale": [
-   "ai_basket"
-  ],
+  "stale": [],
   "trend_exit": "RISK-OFF"
  }
 }
