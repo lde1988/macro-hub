@@ -267,11 +267,11 @@
   "sp500": {
    "baseline": false,
    "colour": "green",
-   "count": 0,
+   "count": 1,
    "extra": {
-    "month_end_break": false
+    "month_end_break": true
    },
-   "pending": null,
+   "pending": "red",
    "since": "2026-12-01 03:15:39"
   },
   "srf": {
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-02",
- "last_run": "2026-12-02T15:45:36Z",
+ "last_run": "2026-12-02T16:01:03Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",
@@ -349,7 +349,7 @@
   "trend_exit": "2026-11-16"
  },
  "summary": {
-  "backdrop": "Downtrend: Bitcoin is below its weekly trend line",
+  "backdrop": "Downtrend: Bitcoin is below its weekly trend line and the S&P 500 closed last month below its 10-month average",
   "dials": {
    "ai_basket": "red",
    "alt_oi": "green",
