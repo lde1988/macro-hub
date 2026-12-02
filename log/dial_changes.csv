@@ -15,3 +15,5 @@ time_utc,dial,from,to,reading
 2026-12-02T14:15:41Z,sofr_iorb,amber,red,+8bp (5-day median)
 2026-12-02T16:15:48Z,sp500,green,red,"7,404 · 5.3% below 1-year high · 10-month average 7,345 · Nov closed below it"
 2026-12-02T20:00:58Z,buybacks,red,amber,0.7x · $12.0bn in 4 weeks vs $16.6bn average · cash-management $0.0bn · last operation 02 Dec 2026
+2026-12-02T22:15:40Z,y2_chg,amber,red,+28bp in 20 days · now 4.84%
+2026-12-02T22:15:40Z,front_end,amber,red,+28bp in 20 days · now 4.84%
