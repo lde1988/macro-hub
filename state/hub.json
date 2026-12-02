@@ -105,9 +105,9 @@
   "buybacks": {
    "baseline": false,
    "colour": "red",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "amber",
    "since": "2026-12-02 00:15:36"
   },
   "ccc_bb": {
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-02",
- "last_run": "2026-12-02T19:30:54Z",
+ "last_run": "2026-12-02T19:45:41Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",
