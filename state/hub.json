@@ -85,7 +85,7 @@
    "colour": "amber",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 1.12652182155792
+    "ratio_to_realised": 1.1290863775988815
    },
    "pending": null,
    "since": "2026-02-27 23:59:00"
@@ -105,9 +105,9 @@
   "buybacks": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "red",
    "since": "2026-12-02 20:00:58"
   },
   "ccc_bb": {
@@ -340,8 +340,8 @@
   }
  },
  "down": [],
- "last_digest": "2026-12-02",
- "last_run": "2026-12-02T23:45:40Z",
+ "last_digest": "2026-12-03",
+ "last_run": "2026-12-03T00:01:00Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",
