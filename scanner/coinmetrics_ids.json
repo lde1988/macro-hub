@@ -84,5 +84,6 @@
  "sei-network": "sei",
  "official-trump": "trump",
  "tezos": "xtz",
- "virtual-protocol": "virtual"
+ "virtual-protocol": "virtual",
+ "starknet": "strk"
 }
