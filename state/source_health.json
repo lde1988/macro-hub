@@ -22,7 +22,7 @@
  "coinmetrics": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "defillama": {
   "fails": 0,
@@ -32,7 +32,7 @@
  "defillama_fees": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "dxycheck": {
   "fails": 0,
