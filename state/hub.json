@@ -35,9 +35,9 @@
   "alt_watch": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "green",
    "since": "2026-11-19 23:59:00"
   },
   "bbb_spread": {
@@ -67,9 +67,9 @@
   "btc_ma": {
    "baseline": true,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "green",
    "since": "2026-11-26 03:53:18"
   },
   "btc_ndx": {
@@ -83,11 +83,11 @@
   "btc_price": {
    "baseline": true,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {
-    "ratio_to_realised": 1.1219067319508573
+    "ratio_to_realised": 1.010292314604469
    },
-   "pending": null,
+   "pending": "green",
    "since": "2026-02-27 23:59:00"
   },
   "btc_weekly": {
@@ -293,9 +293,9 @@
   "stable_turn": {
    "baseline": false,
    "colour": "red",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "amber",
    "since": "2026-10-23 23:59:00"
   },
   "stlfsi": {
@@ -340,8 +340,8 @@
   }
  },
  "down": [],
- "last_digest": "2026-12-04",
- "last_run": "2026-12-04T23:45:37Z",
+ "last_digest": "2026-12-05",
+ "last_run": "2026-12-05T00:00:57Z",
  "outbox": [],
  "since": {
   "reading": "2026-11-16",

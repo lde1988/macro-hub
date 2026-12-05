@@ -2,17 +2,17 @@
  "bitview": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "coinalyze": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "coinbase": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "coingecko": {
   "fails": 0,
@@ -27,7 +27,7 @@
  "defillama": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "defillama_fees": {
   "fails": 0,
@@ -42,7 +42,7 @@
  "ecb": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "finra": {
   "fails": 0,
@@ -52,12 +52,12 @@
  "fred": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "nasdaq": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-05"
  },
  "treasury": {
   "fails": 0,
