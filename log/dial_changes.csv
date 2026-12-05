@@ -19,3 +19,7 @@ time_utc,dial,from,to,reading
 2026-12-02T22:15:40Z,front_end,amber,red,+28bp in 20 days · now 4.84%
 2026-12-02T22:45:41Z,alt_oi,green,amber,1.21x · 55th percentile since Oct 2022
 2026-12-03T00:15:36Z,buybacks,amber,red,0.4x · $8.0bn in 4 weeks vs $18.0bn average · cash-management $0.0bn · last operation 02 Dec 2026
+2026-12-05T00:08:32Z,btc_price,amber,green,"$52,753 · 1.01x realised price · value zone $58,600 fixed, $57,437 at 1.10x realised"
+2026-12-05T00:08:32Z,btc_ma,amber,green,"0.74x its 200-day average ($71,004) · price is below the 200-week average ($68,349)"
+2026-12-05T00:08:32Z,alt_watch,amber,green,"+18.5% in 30 days · SUI +11%, SOL +11%, NEAR +37%, LINK +16%, TAO +17%"
+2026-12-05T00:08:32Z,stable_turn,red,amber,-4.3% in 30 days (was -4.4% a month ago)
