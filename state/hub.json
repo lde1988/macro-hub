@@ -241,12 +241,12 @@
    "since": "2026-11-25 10:37:58"
   },
   "net_loss": {
-   "baseline": true,
-   "colour": "amber",
-   "count": 1,
+   "baseline": false,
+   "colour": "green",
+   "count": 0,
    "extra": {},
-   "pending": "green",
-   "since": "2026-02-27 23:59:00"
+   "pending": null,
+   "since": "2026-12-06 00:15:38"
   },
   "nfci": {
    "baseline": true,
@@ -292,11 +292,11 @@
   },
   "stable_turn": {
    "baseline": false,
-   "colour": "red",
-   "count": 1,
+   "colour": "amber",
+   "count": 0,
    "extra": {},
-   "pending": "amber",
-   "since": "2026-12-05 01:45:38"
+   "pending": null,
+   "since": "2026-12-06 00:15:38"
   },
   "stlfsi": {
    "baseline": true,
@@ -341,10 +341,10 @@
  },
  "down": [],
  "last_digest": "2026-12-06",
- "last_run": "2026-12-06T00:00:58Z",
+ "last_run": "2026-12-06T00:15:38Z",
  "outbox": [],
  "since": {
-  "reading": "2026-12-05T00:08Z",
+  "reading": "2026-12-06T00:15Z",
   "regime": "2026-11-16",
   "trend_exit": "2026-11-16"
  },
@@ -379,13 +379,13 @@
    "liquidity": "amber",
    "lth_sopr": "amber",
    "margin_debt": "amber",
-   "net_loss": "amber",
+   "net_loss": "green",
    "nfci": "green",
    "sofr_iorb": "red",
    "sp500": "red",
    "srf": "amber",
    "stable_30d": "red",
-   "stable_turn": "red",
+   "stable_turn": "amber",
    "stlfsi": "green",
    "weekly_move": "amber",
    "weekly_reclaim": "red",
@@ -394,7 +394,7 @@
   },
   "label": "HOLD",
   "light": "HOLD",
-  "reading": "Hold: cheap, but no capitulation sign and the turn is not confirmed",
+  "reading": "Hold: cheap, but fresh stress in money-market funding (SOFR minus IORB)",
   "regime": "BREAK",
   "stale": [],
   "trend_exit": "RISK-OFF"
