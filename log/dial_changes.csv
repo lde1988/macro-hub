@@ -26,3 +26,4 @@ time_utc,dial,from,to,reading
 2026-12-05T01:45:38Z,stable_turn,amber,red,-4.5% in 30 days (was -4.1% a month ago)
 2026-12-06T00:15:38Z,net_loss,amber,green,net loss 4.03% of realised cap · 95th percentile
 2026-12-06T00:15:38Z,stable_turn,red,amber,-4.2% in 30 days (was -4.8% a month ago)
+2026-12-06T01:45:36Z,stable_turn,amber,red,-4.5% in 30 days (was -4.4% a month ago)
