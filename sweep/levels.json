@@ -1,5 +1,18 @@
 {
  "values": {},
  "log": [],
- "pending": []
+ "pending": [
+  {
+   "id": "d3f8eae3",
+   "asked_utc": "2026-12-06T13:55Z",
+   "key": "realised_price",
+   "old": null,
+   "new": null,
+   "reason": "no clear dollar value; the number was read off a chart, not stated in words",
+   "post_date": "2026-12-04",
+   "url": "https://x.com/Jamie1Coutts/status/2128838187984543967",
+   "quote": "Capitulation. Realised losses and long liquidations spiked together, something that has come at or near every cycle low since 2018.",
+   "level_text": null
+  }
+ ]
 }
