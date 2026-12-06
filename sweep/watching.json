@@ -1,7 +1,7 @@
 {
  "enabled": true,
  "version": 1,
- "generated_at": "2026-12-06T13:55:32Z",
+ "generated_at": "2026-12-06T20:38:04Z",
  "week_end": "2026-12-06",
  "note": "Context only: what these people said this week. It never changes the buy / hold reading, a dial or a rule, except Coutts' stated levels under the owner's 15% rule.",
  "topics": {
@@ -25,7 +25,7 @@
      "at": null
     }
    },
-   "records_this_week": 5,
+   "records_this_week": 6,
    "uncertain_this_week": 3,
    "last_seen": "2026-12-06",
    "changed": []
@@ -35,9 +35,9 @@
    "name": "Mikkel Rosenvold",
    "balancing": false,
    "latest": {},
-   "records_this_week": 1,
+   "records_this_week": 2,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "changed": []
   },
   {
@@ -176,15 +176,15 @@
     "crypto": {
      "stance": "positive",
      "week_end": "2026-12-06",
-     "date": "2026-12-04",
-     "quote": "If you're like a builder or, I don't know, just somebody who believes in crypto, any of these things, it's actually pretty good because it means you get much more secure, much faster than people thought before.",
-     "url": "https://podcasts.apple.com/us/podcast/jobs-slip-oscars-pay-cut-mclaren-sues-ofir-ehrlich/id1772360235?i=1000805771511&uo=4",
-     "at": "1:26:21"
+     "date": "2026-12-06",
+     "quote": "imo an attack on crypto is extremely unlikely given that the attackers have now learned that all of crypto twitter are renowned cryptographers",
+     "url": "https://x.com/mert/status/2129656223016632798",
+     "at": null
     }
    },
-   "records_this_week": 1,
+   "records_this_week": 3,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "changed": [
     "crypto"
    ]
@@ -197,15 +197,15 @@
     "ai_spending": {
      "stance": "mixed",
      "week_end": "2026-12-06",
-     "date": "2026-12-05",
-     "quote": "Increasingly looks like Huawei may catch Nvidia in AI hardware before American labs hit true RSI, in which case China will win AI.",
-     "url": "https://x.com/GavinSBaker/status/2129337826991071436",
+     "date": "2026-12-06",
+     "quote": "We know that our old GPU export policy was working in every way: our compute lead was growing, American labs were staying ahead of Chinese labs, we were slowing Huawei down per Huawei\u2019s own statements and we were preserving immense leverage over China. We were essentially guaranteed to win.",
+     "url": "https://x.com/GavinSBaker/status/2129592014492877077",
      "at": null
     }
    },
-   "records_this_week": 2,
+   "records_this_week": 4,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "changed": []
   },
   {
@@ -271,18 +271,18 @@
     "liquidity": {
      "stance": "negative",
      "week_end": "2026-12-06",
-     "date": "2026-11-30",
-     "quote": "dollar strength can precede the onset of financial stress",
-     "url": "https://capitalwars.substack.com/p/the-dollar-wrecking-ball",
+     "date": "2026-12-06",
+     "quote": "Global Liquidity remains weak, but the cycle may turn in 2027.",
+     "url": "https://capitalwars.substack.com/p/where-are-we-in-the-global-liquidity",
      "at": null
     },
     "crypto": {
-     "stance": "mixed",
-     "week_end": "2026-11-29",
-     "date": "2026-11-29",
-     "quote": "if you're an investor in gold or silver or bitcoin you know the coming few weeks are going to be a great opportunity to buy at low levels",
-     "url": "https://podcasts.apple.com/us/podcast/the-%2455-trillion-debt-wall-what-happens-when-money/id292403684?i=1000804669156&uo=4",
-     "at": "12:24"
+     "stance": "neutral",
+     "week_end": "2026-12-06",
+     "date": "2026-12-06",
+     "quote": "Bitcoin was closely linked to Global Liquidity, with Fed liquidity often the dominant influence.",
+     "url": "https://capitalwars.substack.com/p/where-are-we-in-the-global-liquidity",
+     "at": null
     },
     "ai_spending": {
      "stance": "negative",
@@ -301,9 +301,9 @@
      "at": null
     }
    },
-   "records_this_week": 6,
+   "records_this_week": 11,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "changed": []
   },
   {
@@ -332,10 +332,10 @@
     "crypto": {
      "stance": "positive",
      "week_end": "2026-12-06",
-     "date": "2026-12-03",
-     "quote": "because they think crypto needs a few months of no hacks and no drama for investor confidence and liquidity to return",
-     "url": "https://theshiftwithkevin.substack.com/p/we-all-survived-all-the-time",
-     "at": null
+     "date": "2026-12-06",
+     "quote": "For Zcash and NIR, I think it's stronger than ever before. And they are two out of the four or five cryptos that I'm betting all in, basically, for this cycle.",
+     "url": "https://podcasts.apple.com/us/podcast/bitcoin-got-crushed-hes-more-bullish-than-ever-kevin/id1500066831?i=1000806009668&uo=4",
+     "at": "21:56"
     },
     "ai_spending": {
      "stance": "positive",
@@ -346,9 +346,9 @@
      "at": null
     }
    },
-   "records_this_week": 2,
+   "records_this_week": 3,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
    "changed": []
   },
   {
@@ -447,9 +447,9 @@
   },
   "crypto": {
    "positive": 3,
-   "neutral": 1,
+   "neutral": 2,
    "negative": 3,
-   "mixed": 2
+   "mixed": 1
   },
   "ai_spending": {
    "positive": 3,
@@ -471,10 +471,10 @@
    "from": "negative",
    "to": "positive",
    "from_date": "2026-11-28",
-   "to_date": "2026-12-04",
+   "to_date": "2026-12-06",
    "from_quote": "when this happens, I suspect there will be mass panic and things blown out of proportion",
-   "to_quote": "If you're like a builder or, I don't know, just somebody who believes in crypto, any of these things, it's actually pretty good because it means you get much more secure, much faster than people thought before.",
-   "url": "https://podcasts.apple.com/us/podcast/jobs-slip-oscars-pay-cut-mclaren-sues-ofir-ehrlich/id1772360235?i=1000805771511&uo=4",
+   "to_quote": "imo an attack on crypto is extremely unlikely given that the attackers have now learned that all of crypto twitter are renowned cryptographers",
+   "url": "https://x.com/mert/status/2129656223016632798",
    "old_url": "https://x.com/mert/status/2126804919969779713",
    "person": "Mert Mumtaz"
   },
@@ -646,6 +646,16 @@
    "speaker_certain": true
   },
   {
+   "person_id": "howell",
+   "made": "2026-12-06",
+   "by": "2027-03-31",
+   "text": "trough in March",
+   "url": "https://capitalwars.substack.com/p/where-are-we-in-the-global-liquidity",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
    "person_id": "follonier",
    "made": "2026-11-26",
    "by": "2027-05-26",
@@ -706,6 +716,16 @@
    "speaker_certain": true
   },
   {
+   "person_id": "howell",
+   "made": "2026-12-06",
+   "by": "2027-12-31",
+   "text": "trough in the second half of the year",
+   "url": "https://capitalwars.substack.com/p/where-are-we-in-the-global-liquidity",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
    "person_id": "pal",
    "made": "2026-11-26",
    "by": "2030-12-31",
@@ -756,21 +776,21 @@
   ]
  },
  "run": {
-  "time_utc": "2026-12-06T13:55Z",
-  "cost_usd": 2.2911,
-  "month_to_date_usd": 2.29,
+  "time_utc": "2026-12-06T20:38Z",
+  "cost_usd": 1.2847,
+  "month_to_date_usd": 3.58,
   "budget_usd": 20.0,
   "counts": {
-   "x_posts": 164,
-   "audio_s": 53764.89106800001,
+   "x_posts": 145,
+   "audio_s": 3599.964,
    "video_s": 0,
-   "episodes": 13,
+   "episodes": 1,
    "videos": 0,
-   "newsletter_posts": 5
+   "newsletter_posts": 1
   },
-  "records": 42,
+  "records": 54,
   "gemini_on": false,
-  "waiting_for_gemini": 25,
+  "waiting_for_gemini": 30,
   "left_out_for_budget": 0
  },
  "names": {

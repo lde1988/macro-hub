@@ -1,25 +1,37 @@
 {
  "window": [
-  "2026-11-29T13:31:35+00:00",
-  "2026-12-06T13:31:35+00:00"
+  "2026-11-29T20:22:26+00:00",
+  "2026-12-06T20:22:26+00:00"
  ],
  "counts": {
-  "x_posts": 164,
-  "audio_s": 53764.89106800001,
+  "x_posts": 145,
+  "audio_s": 3599.964,
   "video_s": 0,
-  "episodes": 13,
+  "episodes": 1,
   "videos": 0,
-  "newsletter_posts": 5
+  "newsletter_posts": 1
  },
  "costs": {
-  "xai": 1.6937,
-  "groq": 0.5974,
+  "xai": 1.2447,
+  "groq": 0.04,
   "gemini": 0.0,
-  "total": 2.2911
+  "total": 1.2847
  },
- "month_before": 0,
+ "month_before": 2.2911,
  "budget_refused": [],
  "waiting_for_gemini": [
+  {
+   "person": "Mikkel Rosenvold",
+   "title": "\ud83d\udd34 Drinks with the Danes LIVE with Andreas Steno & Mikkel Rosenvold",
+   "url": "https://www.youtube.com/watch?v=tI3rtr2JSfY",
+   "how": "name search"
+  },
+  {
+   "person": "Mikkel Rosenvold",
+   "title": "When Will the Macro Setup Turn Bullish? with Andreas Steno & Mikkel Rosenvold | Macro Mondays",
+   "url": "https://www.youtube.com/watch?v=JLqXdi3yxxA",
+   "how": "name search"
+  },
   {
    "person": "Raoul Pal",
    "title": "Why Candy Digital Is Betting on Solana | The CEO Tad Smith at Breakpoint 2026 in London",
@@ -64,21 +76,39 @@
   },
   {
    "person": "Raoul Pal",
-   "title": "\ud83d\udd34 Drinks with the Danes LIVE with Andreas Steno & Mikkel Rosenvold",
-   "url": "https://www.youtube.com/watch?v=tI3rtr2JSfY",
+   "title": "Crypto Could Become the World's Largest Capital Market",
+   "url": "https://www.youtube.com/watch?v=tqAowc9zj40",
    "how": "own channel"
   },
   {
    "person": "Raoul Pal",
-   "title": "Crypto Could Become the World's Largest Capital Market",
-   "url": "https://www.youtube.com/watch?v=tqAowc9zj40",
-   "how": "own channel"
+   "title": "Tushar Jain: \"The Crypto Market Is Running Out of Sellers\" | Raoul Pal the Journey Man",
+   "url": "https://www.youtube.com/watch?v=EIBe1CyhKnU",
+   "how": "name search"
+  },
+  {
+   "person": "Raoul Pal",
+   "title": "Raoul Pal: Why I\u2019m Betting on These Cryptos (Even While Losing)",
+   "url": "https://www.youtube.com/watch?v=Gkmbkj-T8X4",
+   "how": "name search"
   },
   {
    "person": "Jordi Visser",
    "title": "A Run on Bitcoin: Panic, Capitulation and the Speed of AI",
    "url": "https://www.youtube.com/watch?v=0ismpBZwuKw",
    "how": "own channel"
+  },
+  {
+   "person": "Jordi Visser",
+   "title": "Jordi Visser: Will AI END Inflation?",
+   "url": "https://www.youtube.com/watch?v=BW9OmyMkei8",
+   "how": "name search"
+  },
+  {
+   "person": "Jordi Visser",
+   "title": "Jordi Visser Just Started BUYING Bitcoin",
+   "url": "https://www.youtube.com/watch?v=rsAxxhCkark",
+   "how": "name search"
   },
   {
    "person": "Peter Diamandis",
@@ -173,10 +203,10 @@
  ],
  "gemini_on": false,
  "log": [
-  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 9 records, 0 dropped, 50 posts, $0.298",
-  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 5 records, 0 dropped, 37 posts, $0.233",
-  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 2 records, 0 dropped, 47 posts, $0.284",
-  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, 30 posts, $0.166",
+  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 10 records, 0 dropped, 40 posts, $0.230",
+  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 7 records, 0 dropped, 37 posts, $0.217",
+  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 0 records, 0 dropped, 48 posts, $0.262",
+  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, 20 posts, $0.117",
   "Andreas Steno Larsen: https://andreassteno.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Raoul Pal: https://raoulpal.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Jordi Visser: https://visserlabs.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
@@ -188,23 +218,11 @@
   "Emad Mostaque: https://intelligentinternet.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Paul Kedrosky: https://pkedrosky.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Dan Rasmussen: https://verdadcap.com/archive?format=rss: feed, 0 posts this week",
-  "Peter Diamandis: podcast 'AI vs. Encryption: Are We Entering the Post-Encryption Era? ' (own show): 120 min, 0 records, 0 dropped",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Bing Gordon on the Gamification of Everything' (own show): 52 min, 0 records, 0 dropped",
-  "Raoul Pal: podcast 'Zcash Is What Bitcoin Was Meant to Be with Tushar Jain | Rao' (own show): 57 min, 3 records, 0 dropped",
-  "Kevin Follonier: podcast 'E197: Trust Wallet CEO: The Next Wave Of Crypto Wealth Is Be' (own show): 54 min, 0 records, 0 dropped",
   "Andreas Steno Larsen: download failed (403): When Will the Macro Setup Turn Bullish?",
-  "Paul Kedrosky: podcast 'If AI Cracks Encryption, Money Stops Being Real' (own show): 46 min, 0 records, 0 dropped",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Ezra Klein on Bottlenecks and the AI Boom' (own show): 62 min, 0 records, 0 dropped",
-  "Peter Diamandis: podcast 'Can AI Hack Everything? Inside Cybersecurity\u2019s COVID Moment ' (own show): 120 min, 0 records, 0 dropped",
   "Andreas Steno Larsen: download failed (403): Why This AI Selloff Looks Like 1998",
   "Andreas Steno Larsen: download failed (403): Wall Street Could Be Wrong About AI",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Louis-Vincent Gave on the New State of US-China Relations' (own show): 53 min, 0 records, 3 dropped",
-  "Jordi Visser: podcast 'Is Bitcoin Finally Over? | Jordi Visser' (name search): 61 min, 3 records, 0 dropped",
-  "Mert Mumtaz: podcast 'Jobs Slip, Oscars Pay Cut, McLaren Sues | Ofir Ehrlich, Fero' (name search): 99 min, 1 records, 0 dropped",
-  "Paul Kedrosky: podcast 'Paul Kedrosky: The AI Boom Isn\u2019t Over Quite Yet' (name search): 56 min, 6 records, 2 dropped",
-  "Mikkel Rosenvold: podcast 'When Will the Macro Setup Turn Bullish? with Andreas Steno &' (name search): 36 min, 3 records, 0 dropped",
-  "Lyn Alden: podcast 'Bitcoin\u2019s $50K Question and the Price of Money | Lyn Alden' (name search): 81 min, 5 records, 0 dropped"
+  "Kevin Follonier: podcast 'Bitcoin Got Crushed. He's More Bullish Than Ever | Kevin Fol' (name search): 60 min, 1 records, 0 dropped"
  ],
- "records": 42,
- "seconds": 1413
+ "records": 12,
+ "seconds": 913
 }
