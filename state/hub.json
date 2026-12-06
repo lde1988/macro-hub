@@ -292,11 +292,11 @@
   },
   "stable_turn": {
    "baseline": false,
-   "colour": "red",
-   "count": 1,
+   "colour": "amber",
+   "count": 0,
    "extra": {},
-   "pending": "amber",
-   "since": "2026-12-06 01:45:36"
+   "pending": null,
+   "since": "2026-12-06 02:15:34"
   },
   "stlfsi": {
    "baseline": true,
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-06",
- "last_run": "2026-12-06T02:00:47Z",
+ "last_run": "2026-12-06T02:15:34Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-06T00:15Z",
@@ -385,7 +385,7 @@
    "sp500": "red",
    "srf": "amber",
    "stable_30d": "red",
-   "stable_turn": "red",
+   "stable_turn": "amber",
    "stlfsi": "green",
    "weekly_move": "amber",
    "weekly_reclaim": "red",
