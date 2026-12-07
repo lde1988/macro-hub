@@ -85,5 +85,6 @@
  "official-trump": "trump",
  "tezos": "xtz",
  "virtual-protocol": "virtual",
- "starknet": "strk"
+ "starknet": "strk",
+ "gnosis": "gno"
 }
