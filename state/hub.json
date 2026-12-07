@@ -277,9 +277,9 @@
   "srf": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "green",
    "since": "2026-12-01 20:15:38"
   },
   "stable_30d": {
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-07",
- "last_run": "2026-12-07T19:00:55Z",
+ "last_run": "2026-12-07T19:33:54Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-06T00:15Z",
