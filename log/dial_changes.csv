@@ -30,3 +30,5 @@ time_utc,dial,from,to,reading
 2026-12-06T02:15:34Z,stable_turn,red,amber,-4.5% in 30 days (was -4.8% a month ago)
 2026-12-07T00:15:35Z,weekly_move,amber,green,-3.8 standard deviations (-22.6% week)
 2026-12-07T19:45:48Z,srf,amber,green,$0.0bn (5-day median)
+2026-12-07T22:00:49Z,y2_chg,red,amber,+21bp in 20 days · now 4.79%
+2026-12-07T22:00:49Z,front_end,red,amber,+21bp in 20 days · now 4.79%
