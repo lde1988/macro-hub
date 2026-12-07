@@ -308,11 +308,11 @@
   },
   "weekly_move": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "green",
+   "count": 0,
    "extra": {},
-   "pending": "green",
-   "since": "2026-11-24 23:59:00"
+   "pending": null,
+   "since": "2026-12-07 00:15:35"
   },
   "weekly_reclaim": {
    "baseline": false,
@@ -341,17 +341,8 @@
  },
  "down": [],
  "last_digest": "2026-12-07",
- "last_run": "2026-12-07T00:01:02Z",
- "outbox": [
-  {
-   "message": "HOLD. Bitcoin is cheap, but fresh stress has just appeared in money-market funding.\nBackdrop: Downtrend: Bitcoin is below its weekly trend line and the S&P 500 closed last month below its 10-month average.\nTrend: down since 16 Nov.\nOf the 9 groups: 1 support buying, 1 neutral, 7 against.\nBitcoin $43,021.\nAll sources answering.\nCoins against their last year (SD): BTC -4.0, ETH -2.6, SOL -2.3, SUI -1.9, LINK -1.7, NEAR +0.8, ZEC +0.8, HYPE +0.4, WAL -1.6, DEEP -2.3.\nFramework reading, not financial advice.",
-   "priority": 2,
-   "tags": [
-    "sunrise"
-   ],
-   "title": "macro-hub daily digest"
-  }
- ],
+ "last_run": "2026-12-07T00:15:35Z",
+ "outbox": [],
  "since": {
   "reading": "2026-12-06T00:15Z",
   "regime": "2026-11-16",
@@ -396,7 +387,7 @@
    "stable_30d": "red",
    "stable_turn": "amber",
    "stlfsi": "green",
-   "weekly_move": "amber",
+   "weekly_move": "green",
    "weekly_reclaim": "red",
    "y10_chg": "amber",
    "y2_chg": "red"
