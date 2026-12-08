@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.8298529366094503
+    "ratio_to_realised": 0.8948394813730187
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -340,8 +340,8 @@
   }
  },
  "down": [],
- "last_digest": "2026-12-07",
- "last_run": "2026-12-07T23:45:34Z",
+ "last_digest": "2026-12-08",
+ "last_run": "2026-12-08T00:00:55Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-06T00:15Z",
