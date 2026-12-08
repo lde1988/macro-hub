@@ -34,3 +34,5 @@ time_utc,dial,from,to,reading
 2026-12-07T22:00:49Z,front_end,red,amber,+21bp in 20 days · now 4.79%
 2026-12-08T03:00:58Z,kre,green,amber,15.7% below its 1-year high · $65.72
 2026-12-08T14:00:56Z,sofr_iorb,red,amber,+3bp (5-day median)
+2026-12-08T22:00:56Z,y2_chg,amber,red,+33bp in 20 days · now 4.79%
+2026-12-08T22:00:56Z,front_end,amber,red,+33bp in 20 days · now 4.79%
