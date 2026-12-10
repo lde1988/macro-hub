@@ -40,3 +40,4 @@ time_utc,dial,from,to,reading
 2026-12-10T15:01:06Z,cpi_mom,red,green,-0.1% in Nov 2026
 2026-12-10T22:01:04Z,y2_chg,red,amber,+22bp in 20 days · now 4.78%
 2026-12-10T22:01:04Z,front_end,red,amber,+22bp in 20 days · now 4.78%
+2026-12-10T22:45:34Z,margin_debt,amber,red,-23.3% annualised · 12-month peak +129%

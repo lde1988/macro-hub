@@ -232,13 +232,13 @@
   },
   "margin_debt": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "red",
+   "count": 0,
    "extra": {
     "fired_latched": true
    },
-   "pending": "red",
-   "since": "2026-11-25 10:37:58"
+   "pending": null,
+   "since": "2026-12-10 22:45:34"
   },
   "net_loss": {
    "baseline": false,
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-10",
- "last_run": "2026-12-10T22:30:51Z",
+ "last_run": "2026-12-10T22:45:34Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
@@ -378,7 +378,7 @@
    "kre": "amber",
    "liquidity": "amber",
    "lth_sopr": "amber",
-   "margin_debt": "amber",
+   "margin_debt": "red",
    "net_loss": "green",
    "nfci": "green",
    "sofr_iorb": "amber",
