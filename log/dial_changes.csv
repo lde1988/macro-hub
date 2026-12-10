@@ -38,3 +38,5 @@ time_utc,dial,from,to,reading
 2026-12-08T22:00:56Z,front_end,amber,red,+33bp in 20 days · now 4.79%
 2026-12-10T01:48:06Z,stable_30d,red,amber,-2.9% in 30 days · $281bn
 2026-12-10T15:01:06Z,cpi_mom,red,green,-0.1% in Nov 2026
+2026-12-10T22:01:04Z,y2_chg,red,amber,+22bp in 20 days · now 4.78%
+2026-12-10T22:01:04Z,front_end,red,amber,+22bp in 20 days · now 4.78%

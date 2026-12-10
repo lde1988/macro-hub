@@ -168,11 +168,11 @@
   },
   "front_end": {
    "baseline": false,
-   "colour": "red",
-   "count": 1,
+   "colour": "amber",
+   "count": 0,
    "extra": {},
-   "pending": "amber",
-   "since": "2026-12-08 22:00:56"
+   "pending": null,
+   "since": "2026-12-10 22:01:04"
   },
   "funding": {
    "baseline": false,
@@ -332,16 +332,16 @@
   },
   "y2_chg": {
    "baseline": false,
-   "colour": "red",
-   "count": 1,
+   "colour": "amber",
+   "count": 0,
    "extra": {},
-   "pending": "amber",
-   "since": "2026-12-08 22:00:56"
+   "pending": null,
+   "since": "2026-12-10 22:01:04"
   }
  },
  "down": [],
  "last_digest": "2026-12-10",
- "last_run": "2026-12-10T21:45:40Z",
+ "last_run": "2026-12-10T22:01:04Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
@@ -370,7 +370,7 @@
    "dollar_reversal": "red",
    "fed_bills": "amber",
    "fed_reserves": "amber",
-   "front_end": "red",
+   "front_end": "amber",
    "funding": "amber",
    "hike_pricing": "red",
    "hikes_out": "red",
@@ -390,7 +390,7 @@
    "weekly_move": "green",
    "weekly_reclaim": "red",
    "y10_chg": "amber",
-   "y2_chg": "red"
+   "y2_chg": "amber"
   },
   "label": "BUY",
   "light": "BUY",
