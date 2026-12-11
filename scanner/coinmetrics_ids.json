@@ -86,5 +86,6 @@
  "tezos": "xtz",
  "virtual-protocol": "virtual",
  "starknet": "strk",
- "gnosis": "gno"
+ "gnosis": "gno",
+ "cap-4": "cap"
 }
