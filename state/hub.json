@@ -34,11 +34,11 @@
   },
   "alt_watch": {
    "baseline": false,
-   "colour": "green",
-   "count": 1,
+   "colour": "amber",
+   "count": 0,
    "extra": {},
-   "pending": "amber",
-   "since": "2026-12-05 00:08:32"
+   "pending": null,
+   "since": "2026-12-11 00:15:38"
   },
   "bbb_spread": {
    "baseline": false,
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-11",
- "last_run": "2026-12-11T00:00:56Z",
+ "last_run": "2026-12-11T00:15:38Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
@@ -354,7 +354,7 @@
    "ai_basket": "red",
    "alt_oi": "amber",
    "alt_value": null,
-   "alt_watch": "green",
+   "alt_watch": "amber",
    "bbb_spread": "green",
    "bizd": "amber",
    "breakeven": "green",
