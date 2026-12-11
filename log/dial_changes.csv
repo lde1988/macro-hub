@@ -42,3 +42,5 @@ time_utc,dial,from,to,reading
 2026-12-10T22:01:04Z,front_end,red,amber,+22bp in 20 days · now 4.78%
 2026-12-10T22:45:34Z,margin_debt,amber,red,-23.3% annualised · 12-month peak +129%
 2026-12-11T00:15:38Z,alt_watch,green,amber,"+8.5% in 30 days · SUI +7%, SOL +10%, NEAR +15%, LINK +9%, TAO +2%"
+2026-12-11T22:00:51Z,hike_pricing,red,green,-21bp in 20 days · 2-year is +64bp vs Fed funds · Fed target 4.00-4.25%
+2026-12-11T22:00:51Z,hikes_out,red,amber,-21bp in 20 days · 2-year is +64bp vs Fed funds · Fed target 4.00-4.25%
