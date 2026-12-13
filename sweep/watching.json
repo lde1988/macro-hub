@@ -1,8 +1,8 @@
 {
  "enabled": true,
  "version": 1,
- "generated_at": "2026-12-06T20:38:04Z",
- "week_end": "2026-12-06",
+ "generated_at": "2026-12-13T13:56:29Z",
+ "week_end": "2026-12-13",
  "note": "Context only: what these people said this week. It never changes the buy / hold reading, a dial or a rule, except Coutts' stated levels under the owner's 15% rule.",
  "topics": {
   "liquidity": "Liquidity",
@@ -25,9 +25,9 @@
      "at": null
     }
    },
-   "records_this_week": 6,
-   "uncertain_this_week": 3,
-   "last_seen": "2026-12-06",
+   "records_this_week": 8,
+   "uncertain_this_week": 7,
+   "last_seen": "2026-12-13",
    "changed": []
   },
   {
@@ -35,7 +35,7 @@
    "name": "Mikkel Rosenvold",
    "balancing": false,
    "latest": {},
-   "records_this_week": 2,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-06",
    "changed": []
@@ -62,12 +62,10 @@
      "at": "0:00"
     }
    },
-   "records_this_week": 3,
+   "records_this_week": 1,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-03",
-   "changed": [
-    "liquidity"
-   ]
+   "last_seen": "2026-12-10",
+   "changed": []
   },
   {
    "id": "coutts",
@@ -93,7 +91,7 @@
    },
    "records_this_week": 2,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-13",
    "changed": []
   },
   {
@@ -111,16 +109,16 @@
     },
     "crypto": {
      "stance": "negative",
-     "week_end": "2026-12-06",
-     "date": "2026-12-05",
-     "quote": "Fix the liquidity, and the quantum headlines fade.",
-     "url": "https://x.com/BittelJulien/status/2129163781263536295",
+     "week_end": "2026-12-13",
+     "date": "2026-12-11",
+     "quote": "Zero. My Bitcoin sentiment index just printed 0. Twelve inputs across volatility, positioning, funding and flows. Almost every one is at max fear.",
+     "url": "https://x.com/BittelJulien/status/2131338620132897102",
      "at": null
     }
    },
    "records_this_week": 4,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-11",
    "changed": []
   },
   {
@@ -130,33 +128,43 @@
    "latest": {
     "liquidity": {
      "stance": "negative",
-     "week_end": "2026-12-06",
-     "date": "2026-12-06",
-     "quote": "I believe the market has a floor supported by earnings, economic fundamentals and positioning, but a ceiling imposed by the Fed and liquidity headwinds.",
-     "url": "https://x.com/jvisserlabs/status/2129569049839317085",
+     "week_end": "2026-12-13",
+     "date": "2026-12-13",
+     "quote": "The Fed and accelerating AI uncertainty are creating two very different liquidity headwinds.",
+     "url": "https://x.com/jvisserlabs/status/2132105762793304548",
      "at": null
     },
     "crypto": {
-     "stance": "mixed",
-     "week_end": "2026-12-06",
-     "date": "2026-12-06",
-     "quote": "Why the run on Bitcoin is rational given the news on AI progress and could ultimately strengthen the asset",
-     "url": "https://x.com/jvisserlabs/status/2129569049839317085",
+     "stance": "positive",
+     "week_end": "2026-12-13",
+     "date": "2026-12-13",
+     "quote": "Bitcoin may emerge as a winner from the very security crisis that has terrified investors.",
+     "url": "https://x.com/jvisserlabs/status/2132105762793304548",
      "at": null
     },
     "ai_spending": {
-     "stance": "positive",
-     "week_end": "2026-11-29",
-     "date": "2026-11-29",
-     "quote": "AI progress continues to accelerate.",
-     "url": "https://x.com/jvisserlabs/status/2127032331537904046",
-     "at": null
+     "stance": "negative",
+     "week_end": "2026-12-13",
+     "date": "2026-12-07",
+     "quote": "by 2030, I don't think there will be growth in any companies or you won't be able to forecast growth in any companies because of the competition from AI",
+     "url": "https://podcasts.apple.com/us/podcast/bitcoins-record-panic-has-a-surprising-twist-jordi-visser/id1500066831?i=1000806212179&uo=4",
+     "at": "22:52"
+    },
+    "credit_risk": {
+     "stance": "negative",
+     "week_end": "2026-12-13",
+     "date": "2026-12-10",
+     "quote": "I do believe that will be a story next year",
+     "url": "https://podcasts.apple.com/us/podcast/jordi-visser-bitcoins-quantum-threat-satoshis-coins/id1569130932?i=1000806856808&uo=4",
+     "at": "0:31"
     }
    },
-   "records_this_week": 5,
+   "records_this_week": 19,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-06",
-   "changed": []
+   "last_seen": "2026-12-13",
+   "changed": [
+    "ai_spending"
+   ]
   },
   {
    "id": "yahya",
@@ -175,19 +183,17 @@
    "latest": {
     "crypto": {
      "stance": "positive",
-     "week_end": "2026-12-06",
-     "date": "2026-12-06",
-     "quote": "imo an attack on crypto is extremely unlikely given that the attackers have now learned that all of crypto twitter are renowned cryptographers",
-     "url": "https://x.com/mert/status/2129656223016632798",
-     "at": null
+     "week_end": "2026-12-13",
+     "date": "2026-12-08",
+     "quote": "I think tokenized stocks specifically are doing really well. And they're just starting.",
+     "url": "https://podcasts.apple.com/us/podcast/is-the-crypto-market-ready-for-a-new-privacy-era-mert-mumtaz/id1743669141?i=1000806382233&uo=4",
+     "at": "4:06"
     }
    },
    "records_this_week": 3,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-06",
-   "changed": [
-    "crypto"
-   ]
+   "last_seen": "2026-12-08",
+   "changed": []
   },
   {
    "id": "baker",
@@ -195,17 +201,17 @@
    "balancing": false,
    "latest": {
     "ai_spending": {
-     "stance": "mixed",
-     "week_end": "2026-12-06",
-     "date": "2026-12-06",
-     "quote": "We know that our old GPU export policy was working in every way: our compute lead was growing, American labs were staying ahead of Chinese labs, we were slowing Huawei down per Huawei\u2019s own statements and we were preserving immense leverage over China. We were essentially guaranteed to win.",
-     "url": "https://x.com/GavinSBaker/status/2129592014492877077",
-     "at": null
+     "stance": "negative",
+     "week_end": "2026-12-13",
+     "date": "2026-12-10",
+     "quote": "\u4efb\u4f55\u8ba9\u8fd9\u4e8b\u6162\u4e0b\u6765\u7684\u56e0\u7d20 \u90fd\u662f\u597d\u4e8b \u56e0\u4e3a\u6211\u4eec\u4e0d\u60f3\u770b\u5230\u4e00\u4e2a\u771f\u6b63\u7684\u6ce1\u6cab",
+     "url": "https://podcasts.apple.com/us/podcast/866-gavin-baker-%E4%BB%BB%E4%BD%95%E8%83%BD%E8%AE%A9ai%E6%85%A2%E4%B8%8B%E6%9D%A5%E7%9A%84%E4%BA%8B%E9%83%BD%E6%98%AF%E5%A5%BD%E4%BA%8B-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%BC%B0%E5%80%BC%E5%8F%AA%E6%9C%89%E6%80%9D%E7%A7%91%E5%BD%93%E5%B9%B4%E7%9A%8410-%E5%88%B020/id1850900599?i=1000806738014&uo=4",
+     "at": "0:58"
     }
    },
-   "records_this_week": 4,
+   "records_this_week": 1,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-10",
    "changed": []
   },
   {
@@ -224,28 +230,28 @@
    "balancing": false,
    "latest": {
     "liquidity": {
-     "stance": "negative",
-     "week_end": "2026-12-06",
-     "date": "2026-11-30",
-     "quote": "liquidity conditions have not been great lately. And Bitcoin is not perfectly, but it is generally correlated with liquidity conditions.",
-     "url": "https://podcasts.apple.com/us/podcast/bitcoins-%2450k-question-and-the-price-of-money-lyn-alden/id1694392423?i=1000804866487&uo=4",
-     "at": "5:54"
+     "stance": "positive",
+     "week_end": "2026-12-13",
+     "date": "2026-12-11",
+     "quote": "Liquidity has been tighter recently which is historically not great for bitcoin.",
+     "url": "https://x.com/LynAldenContact/status/2131508876935922039",
+     "at": null
     },
     "crypto": {
-     "stance": "neutral",
-     "week_end": "2026-12-06",
-     "date": "2026-11-30",
-     "quote": "My next line lower is like that I'd be more genuinely surprised to break below 50.",
-     "url": "https://podcasts.apple.com/us/podcast/bitcoins-%2450k-question-and-the-price-of-money-lyn-alden/id1694392423?i=1000804866487&uo=4",
-     "at": "3:17"
+     "stance": "negative",
+     "week_end": "2026-12-13",
+     "date": "2026-12-11",
+     "quote": "Liquidity has been tighter recently which is historically not great for bitcoin.",
+     "url": "https://x.com/LynAldenContact/status/2131508876935922039",
+     "at": null
     },
     "ai_spending": {
      "stance": "positive",
-     "week_end": "2026-12-06",
-     "date": "2026-11-30",
-     "quote": "The AI trade has taken a lot of the air out of Bitcoin just because for a long time, there wasn't a lot of fast returning things at scale out there.",
-     "url": "https://podcasts.apple.com/us/podcast/bitcoins-%2450k-question-and-the-price-of-money-lyn-alden/id1694392423?i=1000804866487&uo=4",
-     "at": "6:06"
+     "week_end": "2026-12-13",
+     "date": "2026-12-11",
+     "quote": "A really big winner is going to be just businesses and individuals that are using AI more effectively than their peers.",
+     "url": "https://podcasts.apple.com/us/podcast/lyn-alden-was-the-debasement-trade-wrong/id1745570063?i=1000806915949&uo=4",
+     "at": "0:34"
     },
     "credit_risk": {
      "stance": "negative",
@@ -256,10 +262,11 @@
      "at": "15:57"
     }
    },
-   "records_this_week": 5,
+   "records_this_week": 9,
    "uncertain_this_week": 0,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-11",
    "changed": [
+    "liquidity",
     "crypto"
    ]
   },
@@ -270,19 +277,19 @@
    "latest": {
     "liquidity": {
      "stance": "negative",
-     "week_end": "2026-12-06",
-     "date": "2026-12-06",
-     "quote": "Global Liquidity remains weak, but the cycle may turn in 2027.",
-     "url": "https://capitalwars.substack.com/p/where-are-we-in-the-global-liquidity",
+     "week_end": "2026-12-13",
+     "date": "2026-12-11",
+     "quote": "World bond markets and the surging US dollar are signalling that the downturn in Global Liquidity is starting to bite.",
+     "url": "https://capitalwars.substack.com/p/bond-and-forex-markets-are-worried",
      "at": null
     },
     "crypto": {
-     "stance": "neutral",
-     "week_end": "2026-12-06",
-     "date": "2026-12-06",
-     "quote": "Bitcoin was closely linked to Global Liquidity, with Fed liquidity often the dominant influence.",
-     "url": "https://capitalwars.substack.com/p/where-are-we-in-the-global-liquidity",
-     "at": null
+     "stance": "negative",
+     "week_end": "2026-12-13",
+     "date": "2026-12-09",
+     "quote": "the most liquidity sensitive assets, namely gold, Bitcoin, are the ones that get adversely affected, first of all.",
+     "url": "https://podcasts.apple.com/us/podcast/december-9-michael-howell-warns-of-3-6-more-months/id6803258369?i=1000806581070&uo=4",
+     "at": "1:36"
     },
     "ai_spending": {
      "stance": "negative",
@@ -301,10 +308,12 @@
      "at": null
     }
    },
-   "records_this_week": 11,
+   "records_this_week": 10,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-06",
-   "changed": []
+   "last_seen": "2026-12-12",
+   "changed": [
+    "crypto"
+   ]
   },
   {
    "id": "garg",
@@ -346,7 +355,7 @@
      "at": null
     }
    },
-   "records_this_week": 3,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-06",
    "changed": []
@@ -384,10 +393,27 @@
    "id": "mostaque",
    "name": "Emad Mostaque",
    "balancing": false,
-   "latest": {},
-   "records_this_week": 0,
+   "latest": {
+    "crypto": {
+     "stance": "neutral",
+     "week_end": "2026-12-13",
+     "date": "2026-12-10",
+     "quote": "bitcoin i think has always been about a shelling point and who's the marginal buyer",
+     "url": "https://podcasts.apple.com/us/podcast/emad-mostaque-on-ai-job-loss-and-p-doom-odds/id1795041554?i=1000806827646&uo=4",
+     "at": "1:06:44"
+    },
+    "ai_spending": {
+     "stance": "mixed",
+     "week_end": "2026-12-13",
+     "date": "2026-12-10",
+     "quote": "robotics longevity and infrastructure build out are kind of my main theses for investment right now",
+     "url": "https://podcasts.apple.com/us/podcast/emad-mostaque-on-ai-job-loss-and-p-doom-odds/id1795041554?i=1000806827646&uo=4",
+     "at": "1:05:12"
+    }
+   },
+   "records_this_week": 7,
    "uncertain_this_week": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-10",
    "changed": []
   },
   {
@@ -422,7 +448,7 @@
      "at": "4:23"
     }
    },
-   "records_this_week": 6,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-04",
    "changed": []
@@ -440,68 +466,81 @@
  ],
  "tally": {
   "liquidity": {
-   "positive": 2,
+   "positive": 3,
    "neutral": 0,
-   "negative": 5,
+   "negative": 4,
    "mixed": 0
   },
   "crypto": {
-   "positive": 3,
-   "neutral": 2,
-   "negative": 3,
-   "mixed": 1
+   "positive": 4,
+   "neutral": 1,
+   "negative": 5,
+   "mixed": 0
   },
   "ai_spending": {
-   "positive": 3,
+   "positive": 2,
    "neutral": 0,
-   "negative": 2,
+   "negative": 4,
    "mixed": 2
   },
   "credit_risk": {
    "positive": 0,
    "neutral": 0,
-   "negative": 3,
+   "negative": 4,
    "mixed": 0
   }
  },
  "changes": [
   {
-   "person_id": "mumtaz",
-   "topic": "crypto",
-   "from": "negative",
-   "to": "positive",
-   "from_date": "2026-11-28",
-   "to_date": "2026-12-06",
-   "from_quote": "when this happens, I suspect there will be mass panic and things blown out of proportion",
-   "to_quote": "imo an attack on crypto is extremely unlikely given that the attackers have now learned that all of crypto twitter are renowned cryptographers",
-   "url": "https://x.com/mert/status/2129656223016632798",
-   "old_url": "https://x.com/mert/status/2126804919969779713",
-   "person": "Mert Mumtaz"
+   "person_id": "visser",
+   "topic": "ai_spending",
+   "from": "positive",
+   "to": "negative",
+   "from_date": "2026-11-29",
+   "to_date": "2026-12-07",
+   "from_quote": "AI progress continues to accelerate.",
+   "to_quote": "by 2030, I don't think there will be growth in any companies or you won't be able to forecast growth in any companies because of the competition from AI",
+   "url": "https://podcasts.apple.com/us/podcast/bitcoins-record-panic-has-a-surprising-twist-jordi-visser/id1500066831?i=1000806212179&uo=4",
+   "old_url": "https://x.com/jvisserlabs/status/2127032331537904046",
+   "person": "Jordi Visser"
   },
   {
-   "person_id": "pal",
+   "person_id": "howell",
+   "topic": "crypto",
+   "from": "neutral",
+   "to": "negative",
+   "from_date": "2026-12-06",
+   "to_date": "2026-12-09",
+   "from_quote": "Bitcoin was closely linked to Global Liquidity, with Fed liquidity often the dominant influence.",
+   "to_quote": "the most liquidity sensitive assets, namely gold, Bitcoin, are the ones that get adversely affected, first of all.",
+   "url": "https://podcasts.apple.com/us/podcast/december-9-michael-howell-warns-of-3-6-more-months/id6803258369?i=1000806581070&uo=4",
+   "old_url": "https://capitalwars.substack.com/p/where-are-we-in-the-global-liquidity",
+   "person": "Michael Howell"
+  },
+  {
+   "person_id": "alden",
    "topic": "liquidity",
    "from": "negative",
    "to": "positive",
-   "from_date": "2026-11-28",
-   "to_date": "2026-12-03",
-   "from_quote": "Liquidity tightened because of an oil shock. AI didn't break.",
-   "to_quote": "at some point when that turns on and, you know, that liquidity spigot shows up, what's the biggest beneficiary of that is crypto.",
-   "url": "https://www.podtrac.com/pts/redirect.mp3/chrt.fm/track/1B146C/pscrb.fm/rss/p/traffic.megaphone.fm/ADV7062501479.mp3",
-   "old_url": "https://x.com/RaoulGMI/status/2126767333087580230",
-   "person": "Raoul Pal"
+   "from_date": "2026-11-30",
+   "to_date": "2026-12-11",
+   "from_quote": "liquidity conditions have not been great lately. And Bitcoin is not perfectly, but it is generally correlated with liquidity conditions.",
+   "to_quote": "Liquidity has been tighter recently which is historically not great for bitcoin.",
+   "url": "https://x.com/LynAldenContact/status/2131508876935922039",
+   "old_url": "https://podcasts.apple.com/us/podcast/bitcoins-%2450k-question-and-the-price-of-money-lyn-alden/id1694392423?i=1000804866487&uo=4",
+   "person": "Lyn Alden"
   },
   {
    "person_id": "alden",
    "topic": "crypto",
-   "from": "positive",
-   "to": "neutral",
-   "from_date": "2026-11-25",
-   "to_date": "2026-11-30",
-   "from_quote": "I believe that in a world where central bankers are tripping over themselves to devalue their currency, Bitcoin wins. In the world of fiat currencies, Bitcoin is the victor.",
-   "to_quote": "My next line lower is like that I'd be more genuinely surprised to break below 50.",
-   "url": "https://podcasts.apple.com/us/podcast/bitcoins-%2450k-question-and-the-price-of-money-lyn-alden/id1694392423?i=1000804866487&uo=4",
-   "old_url": "https://podcasts.apple.com/us/podcast/814-bitcoins-mildest-bear-market-yet-with-lyn-alden/id1292381204?i=1000804010521&uo=4",
+   "from": "neutral",
+   "to": "negative",
+   "from_date": "2026-11-30",
+   "to_date": "2026-12-11",
+   "from_quote": "My next line lower is like that I'd be more genuinely surprised to break below 50.",
+   "to_quote": "Liquidity has been tighter recently which is historically not great for bitcoin.",
+   "url": "https://x.com/LynAldenContact/status/2131508876935922039",
+   "old_url": "https://podcasts.apple.com/us/podcast/bitcoins-%2450k-question-and-the-price-of-money-lyn-alden/id1694392423?i=1000804866487&uo=4",
    "person": "Lyn Alden"
   }
  ],
@@ -511,16 +550,16 @@
    "label": "Global liquidity",
    "people": [
     "alden",
-    "bittel",
     "coutts",
     "howell",
+    "steno",
     "visser"
    ],
    "count": 5,
    "tracked_by_hub": true,
    "example": {
-    "quote": "The headwind forgotten in the last week of AI-inspired pandemonium: Bitcoin is a macro asset, hypersensitive to liquidity. Simply put, debt has exploded and liquidity is nowhere near enough to support it. ... Global liquidity growth peaked in Feb. In the last two cycles the low came 13 and 20 months after the peak, which puts the next one approx. Mar to Oct 2027.",
-    "url": "https://x.com/Jamie1Coutts/status/2129442395439894650",
+    "quote": "This is by no means a meaningful change in liquidity. Its a cosmetic change but demonstrates Warsh's balance sheet policy is rhetoric only.",
+    "url": "https://x.com/Jamie1Coutts/status/2131663649403965564",
     "person_id": "coutts"
    }
   },
@@ -535,54 +574,71 @@
    "count": 3,
    "tracked_by_hub": true,
    "example": {
-    "quote": "After a 20% Bitcoin crash, the Nasdaq has done BETTER on average. Fear the Fed, not the coin..",
-    "url": "https://x.com/AndreasSteno/status/2129520001413529909",
-    "person_id": "steno"
+    "quote": "in the future, Bitcoin is the S&P 500 of the future",
+    "url": "https://podcasts.apple.com/us/podcast/will-bitcoin-survive-the-quantum-risk-jordi-visser/id1434060078?i=1000807126746&uo=4",
+    "person_id": "visser"
    }
   },
   {
-   "key": "ai_capex",
-   "label": "AI capital spending",
+   "key": "equity_valuation",
+   "label": "Stock valuation multiples",
    "people": [
-    "alden",
-    "howell"
+    "baker",
+    "bittel",
+    "visser"
    ],
-   "count": 2,
+   "count": 3,
    "tracked_by_hub": false,
    "example": {
-    "quote": "We use Henry\u2019s credit-cycle lens to ask whether the AI boom can sustain itself in 2027. As the build-out relies more on long-term debt and off-balance-sheet financing, the key tests are whether AI firms can generate enough cash to service their debt and whether lenders will keep refinancing them if revenues take longer to arrive.",
-    "url": "https://capitalwars.substack.com/p/the-other-warren-buffett",
-    "person_id": "howell"
-   }
-  },
-  {
-   "key": "dxy",
-   "label": "Dollar index",
-   "people": [
-    "howell",
-    "steno"
-   ],
-   "count": 2,
-   "tracked_by_hub": true,
-   "example": {
-    "quote": "the dollar basket shown below\u2014the US Fed\u2019s published measure\u2014has climbed from a low of 109 to test 117, a gain of roughly 7%.",
-    "url": "https://capitalwars.substack.com/p/the-dollar-wrecking-ball",
-    "person_id": "howell"
+    "quote": "Incredible chart. In March 2000, US tech traded at a 114% premium to the S&P 500 on forward earnings. Today it trades at a 7.7% discount, the largest since 2013.",
+    "url": "https://x.com/BittelJulien/status/2131006445478949084",
+    "person_id": "bittel"
    }
   },
   {
    "key": "cpi",
    "label": "US inflation (CPI, year on year)",
    "people": [
-    "rosenvold",
-    "steno"
+    "alden",
+    "steno",
+    "visser"
    ],
-   "count": 2,
+   "count": 3,
    "tracked_by_hub": true,
    "example": {
-    "quote": "We're on record: -0.26% on November US CPI headline, 0.18% on core.",
-    "url": "https://x.com/RosenvoldGeo/status/2129297389886353474",
-    "person_id": "rosenvold"
+    "quote": "In the coming quarters, keeping oil prices and crack spreads down is the bigger factor for CPI than whatever the Fed decides to do with quarter-point rate changes.",
+    "url": "https://x.com/LynAldenContact/status/2131478873388855629",
+    "person_id": "alden"
+   }
+  },
+  {
+   "key": "earnings",
+   "label": "Corporate earnings",
+   "people": [
+    "bittel",
+    "visser"
+   ],
+   "count": 2,
+   "tracked_by_hub": false,
+   "example": {
+    "quote": "Earnings are running further above trend than at almost any point in history, in the 99th percentile, and my models have us at peak earnings growth.",
+    "url": "https://x.com/BittelJulien/status/2130296851748327817",
+    "person_id": "bittel"
+   }
+  },
+  {
+   "key": "fiscal_deficit",
+   "label": "US fiscal deficit",
+   "people": [
+    "alden",
+    "mostaque"
+   ],
+   "count": 2,
+   "tracked_by_hub": false,
+   "example": {
+    "quote": "This year, the deficit hit 1.9 trillion US dollars.",
+    "url": "https://podcasts.apple.com/us/podcast/lyn-alden-was-the-debasement-trade-wrong/id1745570063?i=1000806915949&uo=4",
+    "person_id": "alden"
    }
   }
  ],
@@ -621,7 +677,7 @@
    "by": "2026-12-10",
    "text": "US November CPI to print between -0.3 and -0.4",
    "url": "https://podcasts.apple.com/us/podcast/when-will-the-macro-setup-turn-bullish-with-andreas/id1210383304?i=1000804907159&uo=4",
-   "status": "open",
+   "status": "needs your judgement",
    "outcome": null,
    "speaker_certain": false
   },
@@ -726,6 +782,46 @@
    "speaker_certain": true
   },
   {
+   "person_id": "visser",
+   "made": "2026-12-12",
+   "by": "2027-12-31",
+   "text": "Bitcoin's gonna have a big year",
+   "url": "https://podcasts.apple.com/us/podcast/will-bitcoin-survive-the-quantum-risk-jordi-visser/id1434060078?i=1000807126746&uo=4",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
+   "person_id": "visser",
+   "made": "2026-12-10",
+   "by": "2027-12-31",
+   "text": "bankpocalypse will be a story next year",
+   "url": "https://podcasts.apple.com/us/podcast/jordi-visser-bitcoins-quantum-threat-satoshis-coins/id1569130932?i=1000806856808&uo=4",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
+   "person_id": "mostaque",
+   "made": "2026-12-10",
+   "by": "2027-12-31",
+   "text": "job losses start next year and physical AI replacement en masse the year after",
+   "url": "https://podcasts.apple.com/us/podcast/emad-mostaque-on-ai-job-loss-and-p-doom-odds/id1795041554?i=1000806827646&uo=4",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
+   "person_id": "visser",
+   "made": "2026-12-07",
+   "by": "2027-12-31",
+   "text": "inflation goes down",
+   "url": "https://podcasts.apple.com/us/podcast/bitcoins-record-panic-has-a-surprising-twist-jordi-visser/id1500066831?i=1000806212179&uo=4",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
    "person_id": "pal",
    "made": "2026-11-26",
    "by": "2030-12-31",
@@ -776,19 +872,19 @@
   ]
  },
  "run": {
-  "time_utc": "2026-12-06T20:38Z",
-  "cost_usd": 1.2847,
-  "month_to_date_usd": 3.58,
+  "time_utc": "2026-12-13T13:56Z",
+  "cost_usd": 2.2395,
+  "month_to_date_usd": 5.82,
   "budget_usd": 20.0,
   "counts": {
-   "x_posts": 145,
-   "audio_s": 3599.964,
+   "x_posts": 148,
+   "audio_s": 57815.54031900001,
    "video_s": 0,
-   "episodes": 1,
+   "episodes": 18,
    "videos": 0,
-   "newsletter_posts": 1
+   "newsletter_posts": 4
   },
-  "records": 54,
+  "records": 64,
   "gemini_on": false,
   "waiting_for_gemini": 30,
   "left_out_for_budget": 0
