@@ -87,5 +87,6 @@
  "virtual-protocol": "virtual",
  "starknet": "strk",
  "gnosis": "gno",
- "cap-4": "cap"
+ "cap-4": "cap",
+ "adi-token": "adi"
 }
