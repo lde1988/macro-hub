@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9205516814480745
+    "ratio_to_realised": 0.9337311871950341
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -309,9 +309,9 @@
   "weekly_move": {
    "baseline": false,
    "colour": "green",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "amber",
    "since": "2026-12-07 00:15:35"
   },
   "weekly_reclaim": {
@@ -340,8 +340,8 @@
   }
  },
  "down": [],
- "last_digest": "2026-12-13",
- "last_run": "2026-12-13T23:45:35Z",
+ "last_digest": "2026-12-14",
+ "last_run": "2026-12-14T00:00:56Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
