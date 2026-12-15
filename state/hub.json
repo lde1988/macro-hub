@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.8887084601726883
+    "ratio_to_realised": 0.8898242727893368
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -333,15 +333,15 @@
   "y2_chg": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "green",
    "since": "2026-12-10 22:01:04"
   }
  },
  "down": [],
  "last_digest": "2026-12-15",
- "last_run": "2026-12-15T21:30:45Z",
+ "last_run": "2026-12-15T21:45:34Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
