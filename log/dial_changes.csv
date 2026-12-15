@@ -50,3 +50,4 @@ time_utc,dial,from,to,reading
 2026-12-14T20:30:47Z,alt_watch,green,amber,"+9.3% in 30 days · SUI +10%, SOL +11%, NEAR +6%, LINK +9%, TAO +11%"
 2026-12-14T22:00:48Z,y10_chg,amber,green,-22bp in 20 days · now 4.88% · curve +0.14
 2026-12-14T22:00:48Z,hikes_out,amber,green,-38bp in 20 days · 2-year is +60bp vs Fed funds · Fed target 4.00-4.25%
+2026-12-15T14:01:01Z,sofr_iorb,amber,green,+0bp (5-day median)
