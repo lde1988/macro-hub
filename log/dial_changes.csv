@@ -53,3 +53,4 @@ time_utc,dial,from,to,reading
 2026-12-15T14:01:01Z,sofr_iorb,amber,green,+0bp (5-day median)
 2026-12-15T15:30:44Z,liquidity,amber,red,-0.0% year on year · $40.5tn (proxy)
 2026-12-15T18:00:51Z,liquidity,red,amber,+0.0% year on year · $40.5tn (proxy)
+2026-12-15T22:00:51Z,y2_chg,amber,green,-16bp in 20 days · now 4.72%
