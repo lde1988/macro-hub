@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.8527704531240332
+    "ratio_to_realised": 0.8521125150888306
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -217,9 +217,9 @@
   "liquidity": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "red",
    "since": "2026-12-15 18:00:51"
   },
   "lth_sopr": {
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-16",
- "last_run": "2026-12-16T15:00:57Z",
+ "last_run": "2026-12-16T15:15:36Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
