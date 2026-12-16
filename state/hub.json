@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.8521125150888306
+    "ratio_to_realised": 0.8467183690230399
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -216,11 +216,11 @@
   },
   "liquidity": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "red",
+   "count": 0,
    "extra": {},
-   "pending": "red",
-   "since": "2026-12-15 18:00:51"
+   "pending": null,
+   "since": "2026-12-16 15:30:50"
   },
   "lth_sopr": {
    "baseline": true,
@@ -341,7 +341,7 @@
  },
  "down": [],
  "last_digest": "2026-12-16",
- "last_run": "2026-12-16T15:15:36Z",
+ "last_run": "2026-12-16T15:30:50Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
@@ -376,7 +376,7 @@
    "hikes_out": "green",
    "hy_spread": "amber",
    "kre": "amber",
-   "liquidity": "amber",
+   "liquidity": "red",
    "lth_sopr": "amber",
    "margin_debt": "red",
    "net_loss": "green",
