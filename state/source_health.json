@@ -15,8 +15,8 @@
   "last_ok": "2026-12-18"
  },
  "coingecko": {
-  "fails": 0,
-  "last_error": "",
+  "fails": 1,
+  "last_error": "SourceError: HTTP 429 from https://api.coingecko.com/api/v3/global",
   "last_ok": "2026-12-18"
  },
  "coinmetrics": {
@@ -55,7 +55,7 @@
   "last_ok": "2026-12-18"
  },
  "nasdaq": {
-  "fails": 129,
+  "fails": 130,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
