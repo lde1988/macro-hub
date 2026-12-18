@@ -5,7 +5,7 @@
   "last_ok": "2026-12-18"
  },
  "coinalyze": {
-  "fails": 1,
+  "fails": 2,
   "last_error": "HTTP 404 from https://api.coinalyze.net/v1/funding-rate-history; HTTP 404 from https://api.coinalyze.net/v1/funding-rate-history; HTTP 404 from https://api.coinalyze.net/v1/funding-rate-history",
   "last_ok": "2026-12-18"
  },
@@ -55,7 +55,7 @@
   "last_ok": "2026-12-18"
  },
  "nasdaq": {
-  "fails": 67,
+  "fails": 68,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
