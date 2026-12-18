@@ -68,3 +68,4 @@ time_utc,dial,from,to,reading
 2026-12-18T14:12:25Z,sofr_iorb,green,amber,+2bp (5-day median)
 2026-12-18T14:30:48Z,alt_watch,amber,green,"+10.0% in 30 days · SUI +11%, SOL +7%, NEAR -3%, LINK +18%, TAO +17%"
 2026-12-18T15:00:55Z,alt_watch,green,amber,"+10.0% in 30 days · SUI +11%, SOL +6%, NEAR -3%, LINK +19%, TAO +17%"
+2026-12-18T16:00:55Z,alt_watch,amber,green,"+10.4% in 30 days · SUI +11%, SOL +7%, NEAR -3%, LINK +19%, TAO +17%"
