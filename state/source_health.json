@@ -7,7 +7,7 @@
  "coinalyze": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "coinbase": {
   "fails": 0,
@@ -55,7 +55,7 @@
   "last_ok": "2026-12-20"
  },
  "nasdaq": {
-  "fails": 243,
+  "fails": 244,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
