@@ -55,13 +55,13 @@
   "last_ok": "2026-12-20"
  },
  "nasdaq": {
-  "fails": 324,
+  "fails": 325,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
  "treasury": {
-  "fails": 0,
-  "last_error": "",
+  "fails": 1,
+  "last_error": "SourceError: HTTP 503 from https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/buybacks_operations",
   "last_ok": "2026-12-20"
  }
 }
