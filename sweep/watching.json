@@ -1,7 +1,7 @@
 {
  "enabled": true,
  "version": 1,
- "generated_at": "2026-12-20T14:05:20Z",
+ "generated_at": "2026-12-20T17:27:11Z",
  "week_end": "2026-12-20",
  "note": "Context only: what these people said this week. It never changes the buy / hold reading, a dial or a rule, except Coutts' stated levels under the owner's 15% rule.",
  "topics": {
@@ -284,10 +284,10 @@
     "liquidity": {
      "stance": "negative",
      "week_end": "2026-12-20",
-     "date": "2026-12-17",
-     "quote": "this is a liquidity downswing and we're moving towards the later stages of that",
-     "url": "https://podcasts.apple.com/us/podcast/michael-howell-ai-capex-is-sucking-global-liquidity/id1769093906?i=1000808056452&uo=4",
-     "at": "5:50"
+     "date": "2026-12-20",
+     "quote": "Despite the FOMC's bluster, our daily #Fed #Liquidity index remains elevated. Are policy makers trying NOT to tighten?",
+     "url": "https://x.com/crossbordercap/status/2134684053458538808",
+     "at": null
     },
     "crypto": {
      "stance": "negative",
@@ -314,9 +314,9 @@
      "at": null
     }
    },
-   "records_this_week": 11,
+   "records_this_week": 14,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "changed": [
     "ai_spending"
    ]
@@ -990,21 +990,21 @@
   ]
  },
  "run": {
-  "time_utc": "2026-12-20T14:05Z",
-  "cost_usd": 2.1705,
-  "month_to_date_usd": 7.99,
+  "time_utc": "2026-12-20T17:27Z",
+  "cost_usd": 0.8978,
+  "month_to_date_usd": 8.88,
   "budget_usd": 20.0,
   "counts": {
-   "x_posts": 151,
-   "audio_s": 55063.16438200001,
+   "x_posts": 76,
+   "audio_s": 0,
    "video_s": 0,
-   "episodes": 16,
+   "episodes": 0,
    "videos": 0,
-   "newsletter_posts": 3
+   "newsletter_posts": 2
   },
-  "records": 50,
+  "records": 53,
   "gemini_on": false,
-  "waiting_for_gemini": 27,
+  "waiting_for_gemini": 29,
   "left_out_for_budget": 0
  },
  "names": {

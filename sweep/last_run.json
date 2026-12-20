@@ -1,36 +1,36 @@
 {
  "window": [
-  "2026-12-13T13:41:53+00:00",
-  "2026-12-20T13:41:53+00:00"
+  "2026-12-13T17:12:51+00:00",
+  "2026-12-20T17:12:51+00:00"
  ],
  "counts": {
-  "x_posts": 151,
-  "audio_s": 55063.16438200001,
+  "x_posts": 76,
+  "audio_s": 0,
   "video_s": 0,
-  "episodes": 16,
+  "episodes": 0,
   "videos": 0,
-  "newsletter_posts": 3
+  "newsletter_posts": 2
  },
  "costs": {
-  "xai": 1.5587,
-  "groq": 0.6118,
+  "xai": 0.8978,
+  "groq": 0.0,
   "gemini": 0.0,
-  "total": 2.1705
+  "total": 0.8978
  },
- "month_before": 5.8153,
+ "month_before": 7.9858,
  "budget_refused": [],
  "waiting_for_gemini": [
+  {
+   "person": "Mikkel Rosenvold",
+   "title": "Trump, Xi, and the Battle for AI Dominance w/ Jacob Shapiro & Mikkel Rosenvold | Geopolitical Edge",
+   "url": "https://www.youtube.com/watch?v=frAorOPHc9k",
+   "how": "name search"
+  },
   {
    "person": "Mikkel Rosenvold",
    "title": "Macro Mondays LIVE @10am ET with Andreas Steno & Mikkel Rosenvold",
    "url": "https://www.youtube.com/watch?v=6NO32C9-D9o",
    "how": "name search"
-  },
-  {
-   "person": "Raoul Pal",
-   "title": "Jacob Shapiro: The Biggest Geopolitical Risk of 2027 w/ Mikkel Rosenvold | The Geopolitical Edge",
-   "url": "https://www.youtube.com/watch?v=frAorOPHc9k",
-   "how": "own channel"
   },
   {
    "person": "Raoul Pal",
@@ -75,6 +75,12 @@
    "how": "own channel"
   },
   {
+   "person": "Raoul Pal",
+   "title": "Why 2027 Could Change Everything For Markets | Raoul Pal The Journey Man",
+   "url": "https://www.youtube.com/watch?v=OTXyqImjX1E",
+   "how": "name search"
+  },
+  {
    "person": "Jordi Visser",
    "title": "Agent Swarm Panic: This Washout Signal Says the Bottom is In",
    "url": "https://www.youtube.com/watch?v=q24b0582Hww",
@@ -84,6 +90,12 @@
    "person": "Jordi Visser",
    "title": "Jordi Visser: Bitcoin's BIG Year Is 2027",
    "url": "https://www.youtube.com/watch?v=YwXHAtf4vLE",
+   "how": "name search"
+  },
+  {
+   "person": "Lyn Alden",
+   "title": "MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
+   "url": "https://www.youtube.com/watch?v=IBj9xSl1xuQ",
    "how": "name search"
   },
   {
@@ -185,10 +197,10 @@
  ],
  "gemini_on": false,
  "log": [
-  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 11 records, 0 dropped, 44 posts, $0.265",
-  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 6 records, 0 dropped, 28 posts, $0.169",
-  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 6 records, 0 dropped, 49 posts, $0.278",
-  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, 30 posts, $0.165",
+  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 0 records, 0 dropped, None posts, $0.008",
+  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 0 records, 0 dropped, 27 posts, $0.153",
+  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 6 records, 0 dropped, 49 posts, $0.272",
+  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, None posts, $0.008",
   "Andreas Steno Larsen: https://andreassteno.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Raoul Pal: https://raoulpal.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Jordi Visser: https://visserlabs.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
@@ -200,26 +212,10 @@
   "Emad Mostaque: https://intelligentinternet.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Paul Kedrosky: https://pkedrosky.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Dan Rasmussen: https://verdadcap.com/archive?format=rss: feed, 0 posts this week",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Goldman's Hatzius and Snider on What Stocks and the Economy ' (own show): 56 min, 0 records, 4 dropped",
-  "Peter Diamandis: podcast '2027 Predictions: AI Cracks Physics, Quantum Computing Is Co' (own show): 105 min, 0 records, 1 dropped",
-  "Raoul Pal: podcast 'What Is The Bull Case for 2027? | Raoul Pal The Journey Man' (own show): 23 min, 4 records, 0 dropped",
-  "Kevin Follonier: podcast 'E199: Crypto Billionaire Justin Sun: \u201cI Own Nothing but Cryp' (own show): 76 min, 0 records, 1 dropped",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'What a Major Compute Buyer Is Seeing in the Market Right Now' (own show): 51 min, 2 records, 0 dropped",
-  "Peter Diamandis: podcast 'OpenAI's GPT-6.3 Astra: The Model That Works for a Full Day ' (own show): 120 min, 0 records, 0 dropped",
   "Andreas Steno Larsen: download failed (403): What\u2019s next for the Dollar?",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Lina Khan on the Right Way to Regulate AI' (own show): 26 min, 0 records, 0 dropped",
-  "Jordi Visser: podcast 'Jordi Visser / Disruption, Deflation, Then Abundance Ep 554' (name search): 47 min, 2 records, 4 dropped",
   "Stan Druckenmiller: skipped, looks like an older talk re-published: Robin Hood NYC 2023 Fireside Chat Stan Druckenmiller and Paul Tudor Jo",
-  "Jordi Visser: podcast 'Bitcoin, AI Swarms & the 10x Acceleration Coming in 2027 | J' (name search): 56 min, 2 records, 1 dropped",
-  "Stan Druckenmiller: skipped, looks like an older talk re-published: Billionaire Investor Stan Druckenmiller 2018 Full Interview",
-  "Peter Diamandis: podcast 'The Pandemic of Fear: Peter Diamandis on Why the Future Is B' (name search): 69 min, 2 records, 1 dropped",
-  "Lyn Alden: podcast 'MacroVoices #563 Lyn Alden: The AI Arms Race & its Implicati' (name search): 70 min, 0 records, 4 dropped",
-  "Michael Howell: podcast 'Michael Howell: AI CapEx is Sucking Global Liquidity Out of ' (name search): 37 min, 3 records, 0 dropped",
-  "Paul Kedrosky: podcast 'Paul Kedrosky: No One Believes Nvidia\u2019s Numbers Anymore' (name search): 34 min, 3 records, 1 dropped",
-  "Paul Kedrosky: podcast 'How Do Bubbles Burst? w/ Paul Kedrosky' (name search): 54 min, 3 records, 0 dropped",
-  "Jordi Visser: podcast 'Jordi Visser: Why Bitcoin Wins When AI Makes Stocks \"Uninves' (name search): 50 min, 4 records, 0 dropped",
-  "Dan Rasmussen: podcast 'Inside LP-GP Relationships from Siblings \u2013 Dan Rasmussen and' (name search): 45 min, 2 records, 0 dropped"
+  "Stan Druckenmiller: skipped, looks like an older talk re-published: Billionaire Investor Stan Druckenmiller 2018 Full Interview"
  ],
- "records": 50,
- "seconds": 1379
+ "records": 3,
+ "seconds": 831
 }
