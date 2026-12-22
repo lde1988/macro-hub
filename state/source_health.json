@@ -47,7 +47,7 @@
  "finra": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-21"
+  "last_ok": "2026-12-22"
  },
  "fred": {
   "fails": 0,
@@ -55,7 +55,7 @@
   "last_ok": "2026-12-22"
  },
  "nasdaq": {
-  "fails": 488,
+  "fails": 489,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
