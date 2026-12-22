@@ -35,9 +35,9 @@
   "alt_watch": {
    "baseline": false,
    "colour": "green",
-   "count": 1,
+   "count": 0,
    "extra": {},
-   "pending": "amber",
+   "pending": null,
    "since": "2026-12-22 20:15:38"
   },
   "bbb_spread": {
@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9391145054007353
+    "ratio_to_realised": 0.9427587601853151
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -343,7 +343,7 @@
   "nasdaq"
  ],
  "last_digest": "2026-12-22",
- "last_run": "2026-12-22T20:45:39Z",
+ "last_run": "2026-12-22T21:01:18Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
