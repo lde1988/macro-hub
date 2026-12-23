@@ -55,7 +55,7 @@
   "last_ok": "2026-12-23"
  },
  "nasdaq": {
-  "fails": 634,
+  "fails": 635,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
