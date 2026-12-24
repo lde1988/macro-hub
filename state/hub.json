@@ -42,11 +42,11 @@
   },
   "bbb_spread": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "green",
+   "count": 0,
    "extra": {},
-   "pending": "green",
-   "since": "2026-12-14 16:01:03"
+   "pending": null,
+   "since": "2026-12-24 18:30:49"
   },
   "bizd": {
    "baseline": false,
@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9933645332413519
+    "ratio_to_realised": 0.9860416291376498
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -200,11 +200,11 @@
   },
   "hy_spread": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "green",
+   "count": 0,
    "extra": {},
-   "pending": "green",
-   "since": "2026-11-20 23:59:00"
+   "pending": null,
+   "since": "2026-12-24 18:30:49"
   },
   "kre": {
    "baseline": false,
@@ -343,7 +343,7 @@
   "nasdaq"
  ],
  "last_digest": "2026-12-24",
- "last_run": "2026-12-24T18:15:37Z",
+ "last_run": "2026-12-24T18:30:49Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
@@ -357,7 +357,7 @@
    "alt_oi": "amber",
    "alt_value": null,
    "alt_watch": "amber",
-   "bbb_spread": "amber",
+   "bbb_spread": "green",
    "bizd": "amber",
    "breakeven": "green",
    "btc_ma": "green",
@@ -376,7 +376,7 @@
    "funding": "amber",
    "hike_pricing": "amber",
    "hikes_out": "amber",
-   "hy_spread": "amber",
+   "hy_spread": "green",
    "kre": "amber",
    "liquidity": "amber",
    "lth_sopr": "amber",
