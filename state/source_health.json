@@ -2,12 +2,12 @@
  "bitview": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "coinalyze": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "coinbase": {
   "fails": 0,
@@ -17,7 +17,7 @@
  "coingecko": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "coinmetrics": {
   "fails": 0,
@@ -27,7 +27,7 @@
  "defillama": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "defillama_fees": {
   "fails": 0,
@@ -42,7 +42,7 @@
  "ecb": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "finra": {
   "fails": 0,
@@ -52,10 +52,10 @@
  "fred": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "nasdaq": {
-  "fails": 645,
+  "fails": 646,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
