@@ -22,7 +22,7 @@
  "coinmetrics": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "defillama": {
   "fails": 0,
@@ -32,7 +32,7 @@
  "defillama_fees": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "dxycheck": {
   "fails": 0,
@@ -55,7 +55,7 @@
   "last_ok": "2026-12-24"
  },
  "nasdaq": {
-  "fails": 663,
+  "fails": 664,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
