@@ -37,7 +37,7 @@
  "dxycheck": {
   "fails": 0,
   "last_error": "",
-  "last_ok": "2026-12-25"
+  "last_ok": "2026-12-26"
  },
  "ecb": {
   "fails": 0,
@@ -55,7 +55,7 @@
   "last_ok": "2026-12-26"
  },
  "nasdaq": {
-  "fails": 852,
+  "fails": 853,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
