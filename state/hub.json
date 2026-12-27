@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 1.0015702175667913
+    "ratio_to_realised": 1.003009667883523
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -343,7 +343,7 @@
   "nasdaq"
  ],
  "last_digest": "2026-12-27",
- "last_run": "2026-12-27T08:00:59Z",
+ "last_run": "2026-12-27T08:15:42Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
