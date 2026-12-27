@@ -1,8 +1,8 @@
 {
  "enabled": true,
  "version": 1,
- "generated_at": "2026-12-20T17:27:11Z",
- "week_end": "2026-12-20",
+ "generated_at": "2026-12-27T13:57:11Z",
+ "week_end": "2026-12-27",
  "note": "Context only: what these people said this week. It never changes the buy / hold reading, a dial or a rule, except Coutts' stated levels under the owner's 15% rule.",
  "topics": {
   "liquidity": "Liquidity",
@@ -25,9 +25,9 @@
      "at": null
     }
    },
-   "records_this_week": 7,
-   "uncertain_this_week": 0,
-   "last_seen": "2026-12-20",
+   "records_this_week": 8,
+   "uncertain_this_week": 3,
+   "last_seen": "2026-12-27",
    "changed": []
   },
   {
@@ -55,11 +55,11 @@
     },
     "crypto": {
      "stance": "positive",
-     "week_end": "2026-12-20",
-     "date": "2026-12-17",
-     "quote": "my thesis is still the same thesis is that, you know, the crypto rails, the AI trade, that all continues.",
-     "url": "https://www.podtrac.com/pts/redirect.mp3/chrt.fm/track/1B146C/pscrb.fm/rss/p/traffic.megaphone.fm/ADV2312314686.mp3",
-     "at": "11:33"
+     "week_end": "2026-12-27",
+     "date": "2026-12-27",
+     "quote": "Crypto does.",
+     "url": "https://x.com/RaoulGMI/status/2137164390109433947",
+     "at": null
     },
     "ai_spending": {
      "stance": "positive",
@@ -70,9 +70,9 @@
      "at": "11:33"
     }
    },
-   "records_this_week": 4,
+   "records_this_week": 3,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-27",
    "changed": []
   },
   {
@@ -99,7 +99,7 @@
    },
    "records_this_week": 1,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-26",
    "changed": []
   },
   {
@@ -124,7 +124,7 @@
      "at": null
     }
    },
-   "records_this_week": 3,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-17",
    "changed": []
@@ -144,11 +144,11 @@
     },
     "crypto": {
      "stance": "positive",
-     "week_end": "2026-12-20",
-     "date": "2026-12-19",
-     "quote": "As long as fiat assets are growing at the pace that they have, nobody needs tokenization. No one needs crypto. No one needs this. I think that's all ending because of agent swarms. And what do agent swarms need? They need tokenization. They need Bitcoin. They need stable coins. They need all of this.",
-     "url": "https://podcasts.apple.com/us/podcast/bitcoin-ai-swarms-the-10x-acceleration-coming-in-2027/id1434060078?i=1000808388577&uo=4",
-     "at": "1:04"
+     "week_end": "2026-12-27",
+     "date": "2026-12-27",
+     "quote": "This is why I believe the Bankpocalypse will become one of the defining investment themes of 2027 and why the transition to blockchain will accelerate faster than Wall Street expects.",
+     "url": "https://x.com/jvisserlabs/status/2137179190164095281",
+     "at": null
     },
     "ai_spending": {
      "stance": "positive",
@@ -160,20 +160,17 @@
     },
     "credit_risk": {
      "stance": "negative",
-     "week_end": "2026-12-13",
-     "date": "2026-12-10",
-     "quote": "I do believe that will be a story next year",
-     "url": "https://podcasts.apple.com/us/podcast/jordi-visser-bitcoins-quantum-threat-satoshis-coins/id1569130932?i=1000806856808&uo=4",
-     "at": "0:31"
+     "week_end": "2026-12-27",
+     "date": "2026-12-27",
+     "quote": "AI-powered cyberattacks are accelerating. Banks are spending more to defend themselves. Governments and central banks will do everything in their power to prevent a breakdown in trust. But every time they put out one fire, AI will be capable of starting ten more.",
+     "url": "https://x.com/jvisserlabs/status/2137179190164095281",
+     "at": null
     }
    },
-   "records_this_week": 8,
+   "records_this_week": 3,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-20",
-   "changed": [
-    "liquidity",
-    "ai_spending"
-   ]
+   "last_seen": "2026-12-27",
+   "changed": []
   },
   {
    "id": "yahya",
@@ -192,16 +189,24 @@
    "latest": {
     "crypto": {
      "stance": "positive",
-     "week_end": "2026-12-13",
-     "date": "2026-12-08",
-     "quote": "I think tokenized stocks specifically are doing really well. And they're just starting.",
-     "url": "https://podcasts.apple.com/us/podcast/is-the-crypto-market-ready-for-a-new-privacy-era-mert-mumtaz/id1743669141?i=1000806382233&uo=4",
-     "at": "4:06"
+     "week_end": "2026-12-27",
+     "date": "2026-12-26",
+     "quote": "so it seems entirely likely to me that there's a window in which, if self-custody can execute, it can come out relatively more secure than banks for a large portion of the market (i.e those without tier-1 banking infra)",
+     "url": "https://x.com/mert/status/2136879306211049939",
+     "at": null
+    },
+    "credit_risk": {
+     "stance": "negative",
+     "week_end": "2026-12-27",
+     "date": "2026-12-26",
+     "quote": "i) AI excels at exploiting complex systems that had relied on the cognitive limitations of humans ... vii) so it seems entirely likely to me that there's a window in which, if self-custody can execute, it can come out relatively more secure than banks",
+     "url": "https://x.com/mert/status/2136879306211049939",
+     "at": null
     }
    },
-   "records_this_week": 0,
+   "records_this_week": 1,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-26",
    "changed": []
   },
   {
@@ -218,7 +223,7 @@
      "at": "0:58"
     }
    },
-   "records_this_week": 3,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-16",
    "changed": []
@@ -240,11 +245,11 @@
    "latest": {
     "liquidity": {
      "stance": "positive",
-     "week_end": "2026-12-13",
-     "date": "2026-12-11",
-     "quote": "Liquidity has been tighter recently which is historically not great for bitcoin.",
-     "url": "https://x.com/LynAldenContact/status/2131508876935922039",
-     "at": null
+     "week_end": "2026-12-27",
+     "date": "2026-12-24",
+     "quote": "they announced this billion in new Treasury bill purchases",
+     "url": "https://podcasts.apple.com/us/podcast/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets/id1459884105?i=1000809307725&uo=4",
+     "at": "9:51"
     },
     "crypto": {
      "stance": "negative",
@@ -271,9 +276,9 @@
      "at": "15:57"
     }
    },
-   "records_this_week": 0,
+   "records_this_week": 1,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-24",
    "changed": []
   },
   {
@@ -283,10 +288,10 @@
    "latest": {
     "liquidity": {
      "stance": "negative",
-     "week_end": "2026-12-20",
-     "date": "2026-12-20",
-     "quote": "Despite the FOMC's bluster, our daily #Fed #Liquidity index remains elevated. Are policy makers trying NOT to tighten?",
-     "url": "https://x.com/crossbordercap/status/2134684053458538808",
+     "week_end": "2026-12-27",
+     "date": "2026-12-22",
+     "quote": "Strong Dollar Weighs On Global Liquidity",
+     "url": "https://capitalwars.substack.com/p/global-liquidity-watch-weekly-update-2de",
      "at": null
     },
     "crypto": {
@@ -314,12 +319,10 @@
      "at": null
     }
    },
-   "records_this_week": 14,
+   "records_this_week": 2,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-20",
-   "changed": [
-    "ai_spending"
-   ]
+   "last_seen": "2026-12-24",
+   "changed": []
   },
   {
    "id": "garg",
@@ -361,12 +364,10 @@
      "at": null
     }
    },
-   "records_this_week": 1,
-   "uncertain_this_week": 0,
-   "last_seen": "2026-12-17",
-   "changed": [
-    "crypto"
-   ]
+   "records_this_week": 6,
+   "uncertain_this_week": 6,
+   "last_seen": "2026-12-25",
+   "changed": []
   },
   {
    "id": "diamandis",
@@ -382,7 +383,7 @@
      "at": "0:24"
     }
    },
-   "records_this_week": 2,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-18",
    "changed": []
@@ -438,8 +439,8 @@
      "at": "3:18"
     }
    },
-   "records_this_week": 2,
-   "uncertain_this_week": 1,
+   "records_this_week": 0,
+   "uncertain_this_week": 0,
    "last_seen": "2026-12-17",
    "changed": []
   },
@@ -465,7 +466,7 @@
      "at": "9:50"
     }
    },
-   "records_this_week": 6,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-16",
    "changed": []
@@ -475,7 +476,7 @@
    "name": "Dan Rasmussen",
    "balancing": true,
    "latest": {},
-   "records_this_week": 2,
+   "records_this_week": 0,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-14",
    "changed": []
@@ -503,156 +504,25 @@
   "credit_risk": {
    "positive": 0,
    "neutral": 0,
-   "negative": 4,
+   "negative": 5,
    "mixed": 0
   }
  },
- "changes": [
-  {
-   "person_id": "visser",
-   "topic": "liquidity",
-   "from": "negative",
-   "to": "positive",
-   "from_date": "2026-12-13",
-   "to_date": "2026-12-15",
-   "from_quote": "The Fed and accelerating AI uncertainty are creating two very different liquidity headwinds.",
-   "to_quote": "I think rates, inflation is going to come down sharply next year.",
-   "url": "https://podcasts.apple.com/us/podcast/jordi-visser-why-bitcoin-wins-when-ai-makes-stocks/id6827729026?i=1000807624425&uo=4",
-   "old_url": "https://x.com/jvisserlabs/status/2132105762793304548",
-   "person": "Jordi Visser"
-  },
-  {
-   "person_id": "visser",
-   "topic": "ai_spending",
-   "from": "negative",
-   "to": "positive",
-   "from_date": "2026-12-07",
-   "to_date": "2026-12-20",
-   "from_quote": "by 2030, I don't think there will be growth in any companies or you won't be able to forecast growth in any companies because of the competition from AI",
-   "to_quote": "The pace of acceleration has gotten so fast that markets and individuals, their sentiment has, I would say, gotten worried. So we've entered a period of fear. The fear is around how fast the technology is going, and I think everyone should expect that it's only going to get faster.",
-   "url": "https://podcasts.apple.com/us/podcast/jordi-visser-disruption-deflation-then-abundance-ep-554/id1405950854?i=1000808512100&uo=4",
-   "old_url": "https://podcasts.apple.com/us/podcast/bitcoins-record-panic-has-a-surprising-twist-jordi-visser/id1500066831?i=1000806212179&uo=4",
-   "person": "Jordi Visser"
-  },
-  {
-   "person_id": "howell",
-   "topic": "ai_spending",
-   "from": "negative",
-   "to": "positive",
-   "from_date": "2026-12-04",
-   "to_date": "2026-12-17",
-   "from_quote": "We use Henry\u2019s credit-cycle lens to ask whether the AI boom can sustain itself in 2027.",
-   "to_quote": "the appetite of the real economy is actually getting big. And that's things like the AI CapEx build out",
-   "url": "https://podcasts.apple.com/us/podcast/michael-howell-ai-capex-is-sucking-global-liquidity/id1769093906?i=1000808056452&uo=4",
-   "old_url": "https://capitalwars.substack.com/p/the-other-warren-buffett",
-   "person": "Michael Howell"
-  },
-  {
-   "person_id": "follonier",
-   "topic": "crypto",
-   "from": "positive",
-   "to": "negative",
-   "from_date": "2026-12-06",
-   "to_date": "2026-12-17",
-   "from_quote": "For Zcash and NIR, I think it's stronger than ever before. And they are two out of the four or five cryptos that I'm betting all in, basically, for this cycle.",
-   "to_quote": "it\u2019s more likely to stay down for a long time and give you time to accumulate",
-   "url": "https://theshiftwithkevin.substack.com/p/make-the-shift",
-   "old_url": "https://podcasts.apple.com/us/podcast/bitcoin-got-crushed-hes-more-bullish-than-ever-kevin/id1500066831?i=1000806009668&uo=4",
-   "person": "Kevin Follonier"
-  }
- ],
+ "changes": [],
  "cited": [
-  {
-   "key": "ai_capex",
-   "label": "AI capital spending",
-   "people": [
-    "howell",
-    "kedrosky",
-    "oddlots",
-    "steno"
-   ],
-   "count": 4,
-   "tracked_by_hub": false,
-   "example": {
-    "quote": "Tokens got 12% cheaper in a month. Spend on them rose 22% in a WEEK. Jevons says hello.. cheaper AI has never meant less AI.",
-    "url": "https://x.com/AndreasSteno/status/2134608542615093588",
-    "person_id": "steno"
-   }
-  },
   {
    "key": "btc_price",
    "label": "Bitcoin price",
    "people": [
     "follonier",
-    "howell",
-    "visser"
-   ],
-   "count": 3,
-   "tracked_by_hub": true,
-   "example": {
-    "quote": "I don\u2019t think Bitcoin or crypto will just pump or go straight back up. Instead, it\u2019s more likely to stay down for a long time and give you time to accumulate",
-    "url": "https://theshiftwithkevin.substack.com/p/make-the-shift",
-    "person_id": "follonier"
-   }
-  },
-  {
-   "key": "dxy",
-   "label": "Dollar index",
-   "people": [
-    "pal",
-    "steno"
-   ],
-   "count": 2,
-   "tracked_by_hub": true,
-   "example": {
-    "quote": "Hawkish dots this late in the cycle have marked the dollar PEAK before..",
-    "url": "https://x.com/AndreasSteno/status/2134627714011164944",
-    "person_id": "steno"
-   }
-  },
-  {
-   "key": "fed_funds",
-   "label": "Fed funds rate",
-   "people": [
-    "steno",
     "visser"
    ],
    "count": 2,
    "tracked_by_hub": true,
    "example": {
-    "quote": "They talk 90bp of hikes. The swaps say they are DONE..",
-    "url": "https://x.com/AndreasSteno/status/2134559811891040505",
-    "person_id": "steno"
-   }
-  },
-  {
-   "key": "global_liquidity",
-   "label": "Global liquidity",
-   "people": [
-    "bittel",
-    "howell"
-   ],
-   "count": 2,
-   "tracked_by_hub": true,
-   "example": {
-    "quote": "Bitcoin doesn't have a 4-year cycle. Liquidity does. Bitcoin just follows it.",
-    "url": "https://x.com/BittelJulien/status/2132773717038059723",
-    "person_id": "bittel"
-   }
-  },
-  {
-   "key": "equity_valuation",
-   "label": "Stock valuation multiples",
-   "people": [
-    "baker",
-    "rasmussen"
-   ],
-   "count": 2,
-   "tracked_by_hub": false,
-   "example": {
-    "quote": "Lowest relative multiple for tech in the last 10 years.",
-    "url": "https://x.com/GavinSBaker/status/2133192364982141297",
-    "person_id": "baker"
+    "quote": "Bitcoin went from about $58,900 to $43,000 in three days.",
+    "url": "https://visserlabs.substack.com/p/you-cannot-print-trust-bitcoin-at",
+    "person_id": "visser"
    }
   }
  ],
@@ -910,6 +780,46 @@
   },
   {
    "person_id": "pal",
+   "made": "2026-12-25",
+   "by": "2027-12-31",
+   "text": "2027 will be one of the most extraordinary years any of us have ever lived through",
+   "url": "https://x.com/RaoulGMI/status/2136539020414918772",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
+   "person_id": "follonier",
+   "made": "2026-12-25",
+   "by": "2027-12-31",
+   "text": "another leg higher to go in first quarter of next year",
+   "url": "https://podcasters.spotify.com/pod/show/when-shift-happens/episodes/E200-Arthur-Hayes-Crypto-Is-About-to-Have-One-Last-Rally-Before-AI-Crashes-Everything-e3v06ni",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": false
+  },
+  {
+   "person_id": "follonier",
+   "made": "2026-12-25",
+   "by": "2027-12-31",
+   "text": "maybe we rallied uh no between 70 to 80 000 90 000 and bitcoin and some first quarter of next year",
+   "url": "https://podcasters.spotify.com/pod/show/when-shift-happens/episodes/E200-Arthur-Hayes-Crypto-Is-About-to-Have-One-Last-Rally-Before-AI-Crashes-Everything-e3v06ni",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": false
+  },
+  {
+   "person_id": "follonier",
+   "made": "2026-12-25",
+   "by": "2028-12-31",
+   "text": "for a five x over the next maybe three years i probably go half crypto half gold",
+   "url": "https://podcasters.spotify.com/pod/show/when-shift-happens/episodes/E200-Arthur-Hayes-Crypto-Is-About-to-Have-One-Last-Rally-Before-AI-Crashes-Everything-e3v06ni",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": false
+  },
+  {
+   "person_id": "pal",
    "made": "2026-11-26",
    "by": "2030-12-31",
    "text": "by 2030 that's where we're going to be",
@@ -949,28 +859,7 @@
    "speaker_certain": true
   }
  ],
- "proposals": [
-  {
-   "key": "ai_capex",
-   "label": "AI capital spending",
-   "weeks": [
-    "2026-11-26",
-    "2026-12-20"
-   ],
-   "people": [
-    "alden",
-    "baker",
-    "bittel",
-    "coutts",
-    "diamandis",
-    "howell",
-    "kedrosky",
-    "oddlots",
-    "steno"
-   ],
-   "status": "proposal only: nothing is built"
-  }
- ],
+ "proposals": [],
  "levels": {
   "values": {},
   "log": [],
@@ -990,21 +879,21 @@
   ]
  },
  "run": {
-  "time_utc": "2026-12-20T17:27Z",
-  "cost_usd": 0.8978,
-  "month_to_date_usd": 8.88,
+  "time_utc": "2026-12-27T13:57Z",
+  "cost_usd": 1.5103,
+  "month_to_date_usd": 10.39,
   "budget_usd": 20.0,
   "counts": {
-   "x_posts": 76,
-   "audio_s": 0,
+   "x_posts": 130,
+   "audio_s": 25784.30013,
    "video_s": 0,
-   "episodes": 0,
+   "episodes": 12,
    "videos": 0,
    "newsletter_posts": 2
   },
-  "records": 53,
+  "records": 25,
   "gemini_on": false,
-  "waiting_for_gemini": 29,
+  "waiting_for_gemini": 12,
   "left_out_for_budget": 0
  },
  "names": {

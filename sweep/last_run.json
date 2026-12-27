@@ -1,221 +1,132 @@
 {
  "window": [
-  "2026-12-13T17:12:51+00:00",
-  "2026-12-20T17:12:51+00:00"
+  "2026-12-20T13:37:50+00:00",
+  "2026-12-27T13:37:50+00:00"
  ],
  "counts": {
-  "x_posts": 76,
-  "audio_s": 0,
+  "x_posts": 130,
+  "audio_s": 25784.30013,
   "video_s": 0,
-  "episodes": 0,
+  "episodes": 12,
   "videos": 0,
   "newsletter_posts": 2
  },
  "costs": {
-  "xai": 0.8978,
-  "groq": 0.0,
+  "xai": 1.2238,
+  "groq": 0.2865,
   "gemini": 0.0,
-  "total": 0.8978
+  "total": 1.5103
  },
- "month_before": 7.9858,
+ "month_before": 8.8836,
  "budget_refused": [],
  "waiting_for_gemini": [
   {
    "person": "Mikkel Rosenvold",
-   "title": "Trump, Xi, and the Battle for AI Dominance w/ Jacob Shapiro & Mikkel Rosenvold | Geopolitical Edge",
-   "url": "https://www.youtube.com/watch?v=frAorOPHc9k",
-   "how": "name search"
-  },
-  {
-   "person": "Mikkel Rosenvold",
-   "title": "Macro Mondays LIVE @10am ET with Andreas Steno & Mikkel Rosenvold",
+   "title": "Is Nvidia the Central Bank of AI? w/ Andreas Steno & Mikkel Rosenvold | Macro Mondays",
    "url": "https://www.youtube.com/watch?v=6NO32C9-D9o",
    "how": "name search"
   },
   {
    "person": "Raoul Pal",
-   "title": "The Fed Is Hiking Into a Disaster, Warns Chris Sullivan",
-   "url": "https://www.youtube.com/watch?v=rMgdhDYjp6s",
+   "title": "The Market Sell-Off Could Finally Be Over",
+   "url": "https://www.youtube.com/watch?v=etmOT6Ga8cQ",
    "how": "own channel"
   },
   {
    "person": "Raoul Pal",
-   "title": "From Xbox to Liverpool: The Next Digital Revolution | Peter Moore at Breakpoint 2026 in London",
-   "url": "https://www.youtube.com/watch?v=kH-BzY0UL50",
+   "title": "Everyone Is Bearish. Jordi Visser Sees a Different 2027",
+   "url": "https://www.youtube.com/watch?v=Li7bEjBgDZ4",
    "how": "own channel"
   },
   {
    "person": "Raoul Pal",
-   "title": "Trading the Markets: A Christmas Bitcoin Massacre? | w/ Kris Bullock and Bijan Maleki",
-   "url": "https://www.youtube.com/watch?v=DekYzRoXn1I",
-   "how": "own channel"
-  },
-  {
-   "person": "Raoul Pal",
-   "title": "Inflation, Fed Cuts, Recession: What\u2019s Mispriced? w/ Andreas Steno and Mikkel Rosenvold",
-   "url": "https://www.youtube.com/watch?v=OiVe5FP-4VU",
-   "how": "own channel"
-  },
-  {
-   "person": "Raoul Pal",
-   "title": "The Fed Turns Hawkish. Markets Aren\u2019t Buying It!",
-   "url": "https://www.youtube.com/watch?v=KLKqIwPnaB0",
-   "how": "own channel"
-  },
-  {
-   "person": "Raoul Pal",
-   "title": "Why Bitcoin Could Collapse Within 10 Years with Justin Bons at Breakpoint 2026 in London",
-   "url": "https://www.youtube.com/watch?v=UQVvJEavfKs",
-   "how": "own channel"
-  },
-  {
-   "person": "Raoul Pal",
-   "title": "What\u2019s next for the Dollar? With Andreas Steno | Macro Mondays",
-   "url": "https://www.youtube.com/watch?v=p1fFXlVzXOs",
-   "how": "own channel"
-  },
-  {
-   "person": "Raoul Pal",
-   "title": "Why 2027 Could Change Everything For Markets | Raoul Pal The Journey Man",
-   "url": "https://www.youtube.com/watch?v=OTXyqImjX1E",
+   "title": "Raoul Pal: What Happens When AI Becomes 100x Smarter?",
+   "url": "https://www.youtube.com/watch?v=WhoRbfzG4Ic",
    "how": "name search"
   },
   {
    "person": "Jordi Visser",
-   "title": "Agent Swarm Panic: This Washout Signal Says the Bottom is In",
-   "url": "https://www.youtube.com/watch?v=q24b0582Hww",
-   "how": "own channel"
-  },
-  {
-   "person": "Jordi Visser",
-   "title": "Jordi Visser: Bitcoin's BIG Year Is 2027",
-   "url": "https://www.youtube.com/watch?v=YwXHAtf4vLE",
-   "how": "name search"
-  },
-  {
-   "person": "Lyn Alden",
-   "title": "MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
-   "url": "https://www.youtube.com/watch?v=IBj9xSl1xuQ",
-   "how": "name search"
-  },
-  {
-   "person": "Michael Howell",
-   "title": "Michael Howell: AI Capex Is Draining Global Liquidity. It Bottoms in Q2 2027",
-   "url": "https://www.youtube.com/watch?v=kFrsFcflfrQ",
-   "how": "name search"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "NVIDIA Will Rent Its GPUs | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=UXbj_8N1_tM",
+   "title": "You Can Print Money. You Can't Print Trust: The Banking Crisis Ahead",
+   "url": "https://www.youtube.com/watch?v=yTqNfu_aC3c",
    "how": "own channel"
   },
   {
    "person": "Peter Diamandis",
-   "title": "Meta's Universal Brain Model and the Path to Mind Uploading | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=9jkRWJUtGgc",
+   "title": "Claude Finds a New Dwarf Planet Candidate | MOONSHOTS",
+   "url": "https://www.youtube.com/watch?v=_Jz7Uws6puE",
    "how": "own channel"
   },
   {
    "person": "Peter Diamandis",
-   "title": "Mustafa Suleyman on AI We Can't Control | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=CbGpkOjGwLE",
+   "title": "OpenAI Released GPT-6.3 Astra | MOONSHOTS",
+   "url": "https://www.youtube.com/watch?v=jkqo-b-0Mvk",
    "how": "own channel"
   },
   {
    "person": "Peter Diamandis",
-   "title": "The CIA Is Sharing Intel With U.S. AI Labs | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=b2UXCTuvQII",
+   "title": "GPT-5 Spent Its Last Day Watching a Moth | MOONSHOTS",
+   "url": "https://www.youtube.com/watch?v=zVb-4zB00fE",
    "how": "own channel"
   },
   {
    "person": "Peter Diamandis",
-   "title": "The Mass Shift to Cheap Chinese Models | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=hfIkc1qU_X0",
+   "title": "The Push to Secure the AI Labs | MOONSHOTS",
+   "url": "https://www.youtube.com/watch?v=-6pz_-LQasI",
    "how": "own channel"
   },
   {
    "person": "Peter Diamandis",
-   "title": "Should All AI Companies Merge Into One? | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=w85Qz4AUMes",
+   "title": "OpenAI Unveiled Skydive | MOONSHOTS",
+   "url": "https://www.youtube.com/watch?v=lBnsMBat0d8",
    "how": "own channel"
   },
   {
    "person": "Peter Diamandis",
-   "title": "Time's 2026 Person of the Year | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=lQ2dfK9ITBI",
+   "title": "AI Is Sparking a Copernican Revolution | MOONSHOTS",
+   "url": "https://www.youtube.com/watch?v=kVfNj9q3_CE",
    "how": "own channel"
   },
   {
    "person": "Peter Diamandis",
-   "title": "AI Found 65,000 Flagged Faults in US Law | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=GV4svNsjQiI",
-   "how": "own channel"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "Three AI Models Tried to Run Businesses | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=MO4MJSDNs-A",
-   "how": "own channel"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "New Law Speeds Up Energy Projects | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=0V3zvwMfp-I",
-   "how": "own channel"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "Cyberattacks Hit Four Continents in One Week | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=Dr1A4TSC2GE",
-   "how": "own channel"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "AI Models Know When They're Being Tested | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=lCmwLySifo4",
-   "how": "own channel"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "OpenAI Makes Revenue Its Top Priority | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=7Pb4Xdh5Ay0",
-   "how": "own channel"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "Predictions for the Early 2030s | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=5Zv1_I2z2ZI",
-   "how": "own channel"
-  },
-  {
-   "person": "Peter Diamandis",
-   "title": "Tesla and SpaceX Called Off Their Merger | MOONSHOTS",
-   "url": "https://www.youtube.com/watch?v=Kvk5O0f9QCY",
+   "title": "Who Owns the AI Economy? | MOONSHOTS",
+   "url": "https://www.youtube.com/watch?v=_n0XDpHkxwE",
    "how": "own channel"
   }
  ],
  "gemini_on": false,
  "log": [
-  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 0 records, 0 dropped, None posts, $0.008",
-  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 0 records, 0 dropped, 27 posts, $0.153",
-  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 6 records, 0 dropped, 49 posts, $0.272",
-  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, None posts, $0.008",
+  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 9 records, 0 dropped, 37 posts, $0.212",
+  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 2 records, 0 dropped, 25 posts, $0.150",
+  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 3 records, 0 dropped, 34 posts, $0.200",
+  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, 34 posts, $0.186",
   "Andreas Steno Larsen: https://andreassteno.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Raoul Pal: https://raoulpal.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
-  "Jordi Visser: https://visserlabs.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
+  "Jordi Visser: https://visserlabs.substack.com/feed: blocked (403); read through xAI web search, 1 posts this week",
   "Marc Andreessen: https://pmarca.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
-  "Lyn Alden: https://www.lynalden.com/feed/: blocked (202); read through xAI web search, 0 posts this week",
-  "Michael Howell: https://capitalwars.substack.com/feed: blocked (403); read through xAI web search, 4 posts this week",
-  "Kevin Follonier: https://theshiftwithkevin.substack.com/feed: blocked (403); read through xAI web search, 2 posts this week",
+  "Lyn Alden: https://www.lynalden.com/feed/: blocked (error ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without); read through xAI web search, 0 posts this week",
+  "Michael Howell: https://capitalwars.substack.com/feed: blocked (403); read through xAI web search, 1 posts this week",
+  "Kevin Follonier: https://theshiftwithkevin.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Peter Diamandis: https://www.diamandis.com/blog/rss.xml: feed, 0 posts this week",
   "Emad Mostaque: https://intelligentinternet.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Paul Kedrosky: https://pkedrosky.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
   "Dan Rasmussen: https://verdadcap.com/archive?format=rss: feed, 0 posts this week",
-  "Andreas Steno Larsen: download failed (403): What\u2019s next for the Dollar?",
+  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Danny Meyer on What It Takes to Scale a Restaurant' (own show): 54 min, 0 records, 0 dropped",
+  "Kevin Follonier: podcast 'E200: Arthur Hayes: Crypto Is About to Have One Last Rally B' (own show): 49 min, 6 records, 0 dropped",
+  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'How Pablo Torre Transformed Sports Media' (own show): 29 min, 0 records, 0 dropped",
+  "Paul Kedrosky: podcast 'The Singularity Already Happened and Nobody Noticed...' (own show): 44 min, 0 records, 0 dropped",
+  "Andreas Steno Larsen: download failed (403): Forget the Fed! Why You Have To Watch Nvidia",
+  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Adam Tooze on the 20th Anniversary of Wages of Destruction' (own show): 38 min, 0 records, 0 dropped",
   "Stan Druckenmiller: skipped, looks like an older talk re-published: Robin Hood NYC 2023 Fireside Chat Stan Druckenmiller and Paul Tudor Jo",
-  "Stan Druckenmiller: skipped, looks like an older talk re-published: Billionaire Investor Stan Druckenmiller 2018 Full Interview"
+  "Stan Druckenmiller: skipped, looks like an older talk re-published: Billionaire Investor Stan Druckenmiller 2018 Full Interview",
+  "Lyn Alden: podcast 'Lyn Alden on Bitcoin & AI Hacking\u2019s Threat to Markets' (name search): 24 min, 1 records, 2 dropped",
+  "Ali Yahya: podcast 'Yahya et Hussein (a) : Quel est le lien entre leurs martyres' (name search): 11 min, 0 records, 0 dropped",
+  "Michael Howell: podcast 'Michael Howell: Respec' (name search): 51 min, 0 records, 0 dropped",
+  "Marc Andreessen: skipped, looks like an older talk re-published: REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16,",
+  "Michael Howell: podcast 'Demanding Government Transparency' (name search): 33 min, 0 records, 0 dropped",
+  "Lyn Alden: podcast 'Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins,' (name search): 34 min, 0 records, 0 dropped",
+  "Gavin Baker: podcast '#875.\u9ec4\u4ec1\u52cb&Gavin baker\uff1a\u4e3a\u4ec0\u4e48\u82f1\u4f1f\u8fbe\u4e0d\u518d\u76f4\u63a5\u5356\u82af\u7247\uff1f' (name search): 33 min, 0 records, 0 dropped",
+  "Mikkel Rosenvold: podcast 'Forget the Fed! Why You Have To Watch Nvidia w/ Andreas Sten' (name search): 30 min, 3 records, 2 dropped"
  ],
- "records": 3,
- "seconds": 831
+ "records": 25,
+ "seconds": 1122
 }
