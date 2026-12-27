@@ -1,7 +1,7 @@
 {
  "enabled": true,
  "version": 1,
- "generated_at": "2026-12-27T13:57:11Z",
+ "generated_at": "2026-12-27T18:04:26Z",
  "week_end": "2026-12-27",
  "note": "Context only: what these people said this week. It never changes the buy / hold reading, a dial or a rule, except Coutts' stated levels under the owner's 15% rule.",
  "topics": {
@@ -25,7 +25,7 @@
      "at": null
     }
    },
-   "records_this_week": 8,
+   "records_this_week": 9,
    "uncertain_this_week": 3,
    "last_seen": "2026-12-27",
    "changed": []
@@ -167,7 +167,7 @@
      "at": null
     }
    },
-   "records_this_week": 3,
+   "records_this_week": 5,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-27",
    "changed": []
@@ -223,9 +223,9 @@
      "at": "0:58"
     }
    },
-   "records_this_week": 0,
+   "records_this_week": 1,
    "uncertain_this_week": 0,
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
    "changed": []
   },
   {
@@ -252,12 +252,12 @@
      "at": "9:51"
     },
     "crypto": {
-     "stance": "negative",
-     "week_end": "2026-12-13",
-     "date": "2026-12-11",
-     "quote": "Liquidity has been tighter recently which is historically not great for bitcoin.",
-     "url": "https://x.com/LynAldenContact/status/2131508876935922039",
-     "at": null
+     "stance": "neutral",
+     "week_end": "2026-12-27",
+     "date": "2026-12-23",
+     "quote": "Bitcoin, I was expecting as a base case to see that the $58K level was the low",
+     "url": "https://podcasts.apple.com/us/podcast/december-21-lyn-alden-predicts-whats-coming-for-the/id6803258369?i=1000809081471&uo=4",
+     "at": "5:42"
     },
     "ai_spending": {
      "stance": "positive",
@@ -276,10 +276,12 @@
      "at": "15:57"
     }
    },
-   "records_this_week": 1,
+   "records_this_week": 4,
    "uncertain_this_week": 0,
    "last_seen": "2026-12-24",
-   "changed": []
+   "changed": [
+    "crypto"
+   ]
   },
   {
    "id": "howell",
@@ -491,8 +493,8 @@
   },
   "crypto": {
    "positive": 3,
-   "neutral": 1,
-   "negative": 6,
+   "neutral": 2,
+   "negative": 5,
    "mixed": 0
   },
   "ai_spending": {
@@ -508,21 +510,66 @@
    "mixed": 0
   }
  },
- "changes": [],
+ "changes": [
+  {
+   "person_id": "alden",
+   "topic": "crypto",
+   "from": "negative",
+   "to": "neutral",
+   "from_date": "2026-12-11",
+   "to_date": "2026-12-23",
+   "from_quote": "Liquidity has been tighter recently which is historically not great for bitcoin.",
+   "to_quote": "Bitcoin, I was expecting as a base case to see that the $58K level was the low",
+   "url": "https://podcasts.apple.com/us/podcast/december-21-lyn-alden-predicts-whats-coming-for-the/id6803258369?i=1000809081471&uo=4",
+   "old_url": "https://x.com/LynAldenContact/status/2131508876935922039",
+   "person": "Lyn Alden"
+  }
+ ],
  "cited": [
   {
    "key": "btc_price",
    "label": "Bitcoin price",
    "people": [
+    "alden",
     "follonier",
     "visser"
    ],
-   "count": 2,
+   "count": 3,
    "tracked_by_hub": true,
    "example": {
     "quote": "Bitcoin went from about $58,900 to $43,000 in three days.",
     "url": "https://visserlabs.substack.com/p/you-cannot-print-trust-bitcoin-at",
     "person_id": "visser"
+   }
+  },
+  {
+   "key": "ai_capex",
+   "label": "AI capital spending",
+   "people": [
+    "follonier",
+    "steno"
+   ],
+   "count": 2,
+   "tracked_by_hub": false,
+   "example": {
+    "quote": "the largest two most influential and technologically advanced labs developing these models cannot make money.",
+    "url": "https://podcasters.spotify.com/pod/show/when-shift-happens/episodes/E200-Arthur-Hayes-Crypto-Is-About-to-Have-One-Last-Rally-Before-AI-Crashes-Everything-e3v06ni",
+    "person_id": "follonier"
+   }
+  },
+  {
+   "key": "dxy",
+   "label": "Dollar index",
+   "people": [
+    "alden",
+    "steno"
+   ],
+   "count": 2,
+   "tracked_by_hub": true,
+   "example": {
+    "quote": "The dollar rose 23% in the last productivity boom. Then it gave back ALL of it..",
+    "url": "https://x.com/AndreasSteno/status/2137157435127161099",
+    "person_id": "steno"
    }
   }
  ],
@@ -809,6 +856,16 @@
    "speaker_certain": false
   },
   {
+   "person_id": "alden",
+   "made": "2026-12-23",
+   "by": "2027-12-31",
+   "text": "dollar index to be roughly flat or maybe slightly down",
+   "url": "https://podcasts.apple.com/us/podcast/december-21-lyn-alden-predicts-whats-coming-for-the/id6803258369?i=1000809081471&uo=4",
+   "status": "open",
+   "outcome": null,
+   "speaker_certain": true
+  },
+  {
    "person_id": "follonier",
    "made": "2026-12-25",
    "by": "2028-12-31",
@@ -879,21 +936,21 @@
   ]
  },
  "run": {
-  "time_utc": "2026-12-27T13:57Z",
-  "cost_usd": 1.5103,
-  "month_to_date_usd": 10.39,
+  "time_utc": "2026-12-27T18:04Z",
+  "cost_usd": 0.8169,
+  "month_to_date_usd": 11.21,
   "budget_usd": 20.0,
   "counts": {
-   "x_posts": 130,
-   "audio_s": 25784.30013,
+   "x_posts": 120,
+   "audio_s": 3270.777063,
    "video_s": 0,
-   "episodes": 12,
+   "episodes": 1,
    "videos": 0,
-   "newsletter_posts": 2
+   "newsletter_posts": 0
   },
-  "records": 25,
+  "records": 32,
   "gemini_on": false,
-  "waiting_for_gemini": 12,
+  "waiting_for_gemini": 16,
   "left_out_for_budget": 0
  },
  "names": {

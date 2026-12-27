@@ -1,30 +1,42 @@
 {
  "window": [
-  "2026-12-20T13:37:50+00:00",
-  "2026-12-27T13:37:50+00:00"
+  "2026-12-20T17:59:45+00:00",
+  "2026-12-27T17:59:45+00:00"
  ],
  "counts": {
-  "x_posts": 130,
-  "audio_s": 25784.30013,
+  "x_posts": 120,
+  "audio_s": 3270.777063,
   "video_s": 0,
-  "episodes": 12,
+  "episodes": 1,
   "videos": 0,
-  "newsletter_posts": 2
+  "newsletter_posts": 0
  },
  "costs": {
-  "xai": 1.2238,
-  "groq": 0.2865,
+  "xai": 0.7805,
+  "groq": 0.0363,
   "gemini": 0.0,
-  "total": 1.5103
+  "total": 0.8169
  },
- "month_before": 8.8836,
+ "month_before": 10.3939,
  "budget_refused": [],
  "waiting_for_gemini": [
+  {
+   "person": "Mikkel Rosenvold",
+   "title": "Trump's Next Target? Mikkel Rosenvold's 2027 Geopolitical Outlook",
+   "url": "https://www.youtube.com/watch?v=xkz6UKpzOG8",
+   "how": "name search"
+  },
   {
    "person": "Mikkel Rosenvold",
    "title": "Is Nvidia the Central Bank of AI? w/ Andreas Steno & Mikkel Rosenvold | Macro Mondays",
    "url": "https://www.youtube.com/watch?v=6NO32C9-D9o",
    "how": "name search"
+  },
+  {
+   "person": "Raoul Pal",
+   "title": "Bitcoin Could \"Collapse Within Six Years\" Because of Its Design",
+   "url": "https://www.youtube.com/watch?v=BAseJvsXYjs",
+   "how": "own channel"
   },
   {
    "person": "Raoul Pal",
@@ -49,6 +61,18 @@
    "title": "You Can Print Money. You Can't Print Trust: The Banking Crisis Ahead",
    "url": "https://www.youtube.com/watch?v=yTqNfu_aC3c",
    "how": "own channel"
+  },
+  {
+   "person": "Jordi Visser",
+   "title": "Jordi Visser: When My 90-Year-Old Stepdad PANICS, Stocks Bottom",
+   "url": "https://www.youtube.com/watch?v=5qQopDw_i6I",
+   "how": "name search"
+  },
+  {
+   "person": "Jordi Visser",
+   "title": "Jordi Visser: 2027 Will Make This Year Look SLOW",
+   "url": "https://www.youtube.com/watch?v=nuOkMCJTRNY",
+   "how": "name search"
   },
   {
    "person": "Peter Diamandis",
@@ -95,38 +119,27 @@
  ],
  "gemini_on": false,
  "log": [
-  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 9 records, 0 dropped, 37 posts, $0.212",
-  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 2 records, 0 dropped, 25 posts, $0.150",
-  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 3 records, 0 dropped, 34 posts, $0.200",
-  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, 34 posts, $0.186",
-  "Andreas Steno Larsen: https://andreassteno.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
-  "Raoul Pal: https://raoulpal.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
-  "Jordi Visser: https://visserlabs.substack.com/feed: blocked (403); read through xAI web search, 1 posts this week",
-  "Marc Andreessen: https://pmarca.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
+  "X @AndreasSteno, @RosenvoldGeo, @RaoulGMI, @Jamie1Coutts, @BittelJulien: 4 records, 0 dropped, 37 posts, $0.209",
+  "X @jvisserlabs, @alive_, @mert, @GavinSBaker, @pmarca: 4 records, 0 dropped, 25 posts, $0.157",
+  "X @LynAldenContact, @crossbordercap, @avichal, @KevinWSHPod, @PeterDiamandis: 2 records, 0 dropped, 34 posts, $0.197",
+  "X @standuquesne, @EMostaque, @tracyalloway, @TheStalwart, @pkedrosky: 0 records, 0 dropped, 24 posts, $0.133",
+  "Andreas Steno Larsen: https://andreassteno.substack.com/feed: feed, 0 posts this week",
+  "Raoul Pal: https://raoulpal.substack.com/feed: feed, 0 posts this week",
+  "Jordi Visser: https://visserlabs.substack.com/feed: feed, 1 posts this week",
+  "Marc Andreessen: https://pmarca.substack.com/feed: feed, 0 posts this week",
   "Lyn Alden: https://www.lynalden.com/feed/: blocked (error ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without); read through xAI web search, 0 posts this week",
-  "Michael Howell: https://capitalwars.substack.com/feed: blocked (403); read through xAI web search, 1 posts this week",
-  "Kevin Follonier: https://theshiftwithkevin.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
+  "Michael Howell: https://capitalwars.substack.com/feed: feed, 1 posts this week",
+  "Kevin Follonier: https://theshiftwithkevin.substack.com/feed: feed, 0 posts this week",
   "Peter Diamandis: https://www.diamandis.com/blog/rss.xml: feed, 0 posts this week",
-  "Emad Mostaque: https://intelligentinternet.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
-  "Paul Kedrosky: https://pkedrosky.substack.com/feed: blocked (403); read through xAI web search, 0 posts this week",
+  "Emad Mostaque: https://intelligentinternet.substack.com/feed: feed, 0 posts this week",
+  "Paul Kedrosky: https://pkedrosky.substack.com/feed: feed, 0 posts this week",
   "Dan Rasmussen: https://verdadcap.com/archive?format=rss: feed, 0 posts this week",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Danny Meyer on What It Takes to Scale a Restaurant' (own show): 54 min, 0 records, 0 dropped",
-  "Kevin Follonier: podcast 'E200: Arthur Hayes: Crypto Is About to Have One Last Rally B' (own show): 49 min, 6 records, 0 dropped",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'How Pablo Torre Transformed Sports Media' (own show): 29 min, 0 records, 0 dropped",
-  "Paul Kedrosky: podcast 'The Singularity Already Happened and Nobody Noticed...' (own show): 44 min, 0 records, 0 dropped",
   "Andreas Steno Larsen: download failed (403): Forget the Fed! Why You Have To Watch Nvidia",
-  "Odd Lots (Tracy Alloway and Joe Weisenthal): podcast 'Adam Tooze on the 20th Anniversary of Wages of Destruction' (own show): 38 min, 0 records, 0 dropped",
   "Stan Druckenmiller: skipped, looks like an older talk re-published: Robin Hood NYC 2023 Fireside Chat Stan Druckenmiller and Paul Tudor Jo",
   "Stan Druckenmiller: skipped, looks like an older talk re-published: Billionaire Investor Stan Druckenmiller 2018 Full Interview",
-  "Lyn Alden: podcast 'Lyn Alden on Bitcoin & AI Hacking\u2019s Threat to Markets' (name search): 24 min, 1 records, 2 dropped",
-  "Ali Yahya: podcast 'Yahya et Hussein (a) : Quel est le lien entre leurs martyres' (name search): 11 min, 0 records, 0 dropped",
-  "Michael Howell: podcast 'Michael Howell: Respec' (name search): 51 min, 0 records, 0 dropped",
   "Marc Andreessen: skipped, looks like an older talk re-published: REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16,",
-  "Michael Howell: podcast 'Demanding Government Transparency' (name search): 33 min, 0 records, 0 dropped",
-  "Lyn Alden: podcast 'Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins,' (name search): 34 min, 0 records, 0 dropped",
-  "Gavin Baker: podcast '#875.\u9ec4\u4ec1\u52cb&Gavin baker\uff1a\u4e3a\u4ec0\u4e48\u82f1\u4f1f\u8fbe\u4e0d\u518d\u76f4\u63a5\u5356\u82af\u7247\uff1f' (name search): 33 min, 0 records, 0 dropped",
-  "Mikkel Rosenvold: podcast 'Forget the Fed! Why You Have To Watch Nvidia w/ Andreas Sten' (name search): 30 min, 3 records, 2 dropped"
+  "Lyn Alden: podcast 'December 21: Lyn Alden Predicts What's Coming for the Fed, t' (name search): 55 min, 3 records, 1 dropped"
  ],
- "records": 25,
- "seconds": 1122
+ "records": 7,
+ "seconds": 251
 }
