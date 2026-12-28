@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9831513908854677
+    "ratio_to_realised": 0.9820873873538815
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -129,9 +129,9 @@
   "discount_window": {
    "baseline": false,
    "colour": "green",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "amber",
    "since": "2026-10-23 23:59:00"
   },
   "dollar": {
@@ -343,7 +343,7 @@
   "nasdaq"
  ],
  "last_digest": "2026-12-28",
- "last_run": "2026-12-28T22:00:57Z",
+ "last_run": "2026-12-28T22:15:46Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-08T14:00Z",
@@ -401,12 +401,7 @@
   "stale": [
    "ai_basket",
    "bizd",
-   "front_end",
-   "hike_pricing",
-   "hikes_out",
-   "kre",
-   "y10_chg",
-   "y2_chg"
+   "kre"
   ],
   "trend_exit": "RISK-OFF"
  }
