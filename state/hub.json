@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9944154809984683
+    "ratio_to_realised": 0.9900537029106422
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -113,9 +113,9 @@
   "ccc_bb": {
    "baseline": false,
    "colour": "amber",
-   "count": 0,
+   "count": 1,
    "extra": {},
-   "pending": null,
+   "pending": "green",
    "since": "2026-11-27 18:15:38"
   },
   "cpi_mom": {
@@ -343,7 +343,7 @@
   "nasdaq"
  ],
  "last_digest": "2026-12-30",
- "last_run": "2026-12-30T15:00:59Z",
+ "last_run": "2026-12-30T15:15:40Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-30T13:30Z",
