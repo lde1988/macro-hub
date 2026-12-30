@@ -80,3 +80,4 @@ time_utc,dial,from,to,reading
 2026-12-24T18:30:49Z,bbb_spread,amber,green,+22bp in 3 months · now 1.21%
 2026-12-28T22:30:49Z,discount_window,green,amber,$10.3bn · +1.4bn in 4 weeks
 2026-12-30T00:15:36Z,buybacks,amber,red,0.4x · $7.8bn in 4 weeks vs $18.9bn average · cash-management $25.0bn · last operation 22 Dec 2026
+2026-12-30T13:30:50Z,sofr_iorb,amber,red,+6bp (5-day median)

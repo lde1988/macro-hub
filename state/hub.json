@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9843962207516543
+    "ratio_to_realised": 0.9836051785195654
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -258,11 +258,11 @@
   },
   "sofr_iorb": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "red",
+   "count": 0,
    "extra": {},
-   "pending": "red",
-   "since": "2026-12-18 14:12:25"
+   "pending": null,
+   "since": "2026-12-30 13:30:50"
   },
   "sp500": {
    "baseline": false,
@@ -343,10 +343,10 @@
   "nasdaq"
  ],
  "last_digest": "2026-12-30",
- "last_run": "2026-12-30T13:15:47Z",
+ "last_run": "2026-12-30T13:30:50Z",
  "outbox": [],
  "since": {
-  "reading": "2026-12-08T14:00Z",
+  "reading": "2026-12-30T13:30Z",
   "regime": "2026-11-16",
   "trend_exit": "2026-11-16"
  },
@@ -383,7 +383,7 @@
    "margin_debt": "red",
    "net_loss": "green",
    "nfci": "green",
-   "sofr_iorb": "amber",
+   "sofr_iorb": "red",
    "sp500": "red",
    "srf": "green",
    "stable_30d": "amber",
@@ -394,9 +394,9 @@
    "y10_chg": "amber",
    "y2_chg": "amber"
   },
-  "label": "BUY",
-  "light": "BUY",
-  "reading": "Buy (staged)",
+  "label": "HOLD",
+  "light": "HOLD",
+  "reading": "Hold: cheap, but fresh stress in money-market funding (SOFR minus IORB)",
   "regime": "BREAK",
   "stale": [
    "ai_basket",
