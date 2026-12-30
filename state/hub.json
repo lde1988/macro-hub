@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9900537029106422
+    "ratio_to_realised": 0.9898587291398839
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -112,11 +112,11 @@
   },
   "ccc_bb": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "green",
+   "count": 0,
    "extra": {},
-   "pending": "green",
-   "since": "2026-11-27 18:15:38"
+   "pending": null,
+   "since": "2026-12-30 15:30:53"
   },
   "cpi_mom": {
    "baseline": false,
@@ -343,7 +343,7 @@
   "nasdaq"
  ],
  "last_digest": "2026-12-30",
- "last_run": "2026-12-30T15:15:40Z",
+ "last_run": "2026-12-30T15:30:53Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-30T13:30Z",
@@ -365,7 +365,7 @@
    "btc_price": "green",
    "btc_weekly": "red",
    "buybacks": "red",
-   "ccc_bb": "amber",
+   "ccc_bb": "green",
    "cpi_mom": "green",
    "discount_window": "amber",
    "dollar": "red",
