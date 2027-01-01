@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T02:37:14Z",
+ "generated_at": "2027-01-01T07:42:33Z",
  "day": "2026-12-31",
  "regime": {
   "on": false,
@@ -20,10 +20,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 989778835602,
+   "market_cap": 992463475784,
    "price": 49262.8546198422,
    "price_date": "2026-12-31",
-   "change_7d": -0.3597,
+   "change_7d": -0.6596,
    "pct_since_signal": -1.2,
    "own": {
     "state": "Bear",
@@ -79,10 +79,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 194387201954,
+   "market_cap": 195292393444,
    "price": 1595.68964701344,
    "price_date": "2026-12-31",
-   "change_7d": 1.7283,
+   "change_7d": 1.7679,
    "pct_since_signal": -20.9,
    "own": {
     "state": "Strong Bear",
@@ -122,13 +122,13 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 20216287.0,
-    "revenue_growth": 1.0947768409419028,
+    "revenue_90d": 20216237.0,
+    "revenue_growth": 1.090975070151722,
     "revenue_fixed": "good",
     "revenue_rank": 1,
     "revenue_of": 24,
     "revenue_relative": "good",
-    "supply_growth": 0.00821838845220757,
+    "supply_growth": 0.00821838763267091,
     "float_share": 1.0,
     "dilution": "good",
     "holders_share": 1.0,
@@ -146,10 +146,10 @@
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 60782931103,
+   "market_cap": 60718319801,
    "price": 462.478319448805,
    "price_date": "2026-12-31",
-   "change_7d": -0.2876,
+   "change_7d": -0.8895,
    "pct_since_signal": 0.1,
    "own": {
     "state": "Bear",
@@ -189,14 +189,14 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 3212700.0,
-    "revenue_growth": -0.35406119921804546,
+    "revenue_90d": 3212041.0,
+    "revenue_growth": -0.35419369639167375,
     "revenue_fixed": "bad",
     "revenue_rank": 21,
     "revenue_of": 24,
     "revenue_relative": "bad",
-    "supply_growth": -0.045209195896176335,
-    "float_share": 0.6575375045499999,
+    "supply_growth": -0.045209275251828385,
+    "float_share": 0.6575374499000001,
     "dilution": "good",
     "holders_share": 1.0,
     "accrual": "good",
@@ -213,10 +213,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 47167989688,
+   "market_cap": 47253393608,
    "price": 0.738277418267054,
    "price_date": "2026-12-31",
-   "change_7d": -8.8558,
+   "change_7d": -9.1494,
    "pct_since_signal": -2.3,
    "own": {
     "state": "Bear",
@@ -256,7 +256,7 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 96618.0,
+    "revenue_90d": 96544.0,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
@@ -265,7 +265,7 @@
     "supply_growth": 0.05059992366455712,
     "float_share": 0.63746614746,
     "dilution": "neutral",
-    "holders_share": 0.5492765323231696,
+    "holders_share": 0.5488171196552867,
     "accrual": "good",
     "pass": true,
     "parts_scored": 2
@@ -280,10 +280,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 35688063151,
+   "market_cap": 35866347860,
    "price": 59.6738931251722,
    "price_date": "2026-12-31",
-   "change_7d": -2.8107,
+   "change_7d": -2.5677,
    "pct_since_signal": -0.4,
    "own": {
     "state": "Bear",
@@ -329,8 +329,8 @@
     "revenue_rank": 22,
     "revenue_of": 24,
     "revenue_relative": "bad",
-    "supply_growth": 0.05954134926929977,
-    "float_share": 0.9324100863263229,
+    "supply_growth": 0.05954073608313659,
+    "float_share": 0.9324096846648949,
     "dilution": "neutral",
     "holders_share": 1.0,
     "accrual": "good",
@@ -347,10 +347,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 27200147988,
+   "market_cap": 27208269661,
    "price": 0.285996179773028,
    "price_date": "2026-12-31",
-   "change_7d": 0.0629,
+   "change_7d": 0.0763,
    "pct_since_signal": 0.5,
    "own": {
     "state": "Neutral",
@@ -397,7 +397,7 @@
     "revenue_of": 24,
     "revenue_relative": "neutral",
     "supply_growth": 0.004334245233275746,
-    "float_share": 0.9999924217168489,
+    "float_share": 0.9999895846803376,
     "dilution": "good",
     "holders_share": 1.0,
     "accrual": "good",
@@ -414,10 +414,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 16862354926,
+   "market_cap": 17365132834,
    "price": 1010.17700595554,
    "price_date": "2026-12-31",
-   "change_7d": 21.5914,
+   "change_7d": 25.0948,
    "pct_since_signal": 16.9,
    "own": {
     "state": "Neutral",
@@ -481,10 +481,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 16420442685,
+   "market_cap": 16500551505,
    "price": 69.9690334091303,
    "price_date": "2026-12-31",
-   "change_7d": -0.4499,
+   "change_7d": -0.6156,
    "pct_since_signal": 2.0,
    "own": {
     "state": "Neutral",
@@ -524,14 +524,14 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 2379361.0,
-    "revenue_growth": -0.1035601985356227,
+    "revenue_90d": 2376854.0,
+    "revenue_growth": -0.10450472716422143,
     "revenue_fixed": "neutral",
     "revenue_rank": 11,
     "revenue_of": 24,
     "revenue_relative": "neutral",
-    "supply_growth": -0.015121810985128215,
-    "float_share": 0.23478049826465286,
+    "supply_growth": -0.015184172628254222,
+    "float_share": 0.23476563216465282,
     "dilution": "bad",
     "holders_share": 1.0,
     "accrual": "good",
@@ -548,10 +548,10 @@
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 8339886782,
+   "market_cap": 8366917284,
    "price": 9.10180195345132,
    "price_date": "2026-12-31",
-   "change_7d": 1.96,
+   "change_7d": 2.0761,
    "pct_since_signal": -2.5,
    "own": {
     "state": "Neutral",
@@ -615,10 +615,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 7482218198,
+   "market_cap": 7523897496,
    "price": 395.586108437076,
    "price_date": "2026-12-31",
-   "change_7d": 2.6113,
+   "change_7d": 1.67,
    "pct_since_signal": 5.3,
    "own": {
     "state": "Bear",
@@ -664,7 +664,7 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.02193749573979109,
+    "supply_growth": 0.02194143139321003,
     "float_share": 1.0,
     "dilution": "neutral",
     "holders_share": null,
@@ -682,10 +682,10 @@
    "meme": true,
    "exchange": false,
    "owner": false,
-   "market_cap": 7242243345,
+   "market_cap": 7291168468,
    "price": 0.0460646557846209,
    "price_date": "2026-12-31",
-   "change_7d": -8.0191,
+   "change_7d": -7.9833,
    "pct_since_signal": -1.7,
    "own": {
     "state": "Bear",
@@ -732,7 +732,7 @@
     "revenue_of": 24,
     "revenue_relative": null,
     "supply_growth": 0.0309859490248805,
-    "float_share": 0.9987970309933725,
+    "float_share": 0.9987792629495804,
     "dilution": "neutral",
     "holders_share": null,
     "accrual": null,
@@ -749,10 +749,10 @@
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 5927407226,
+   "market_cap": 5946955151,
    "price": 50.22189455904784,
    "price_date": "2026-12-31",
-   "change_7d": -0.5744,
+   "change_7d": -0.7037,
    "pct_since_signal": -1.2,
    "own": {
     "state": "Bear",
@@ -816,10 +816,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 5745219263,
+   "market_cap": 5772244187,
    "price": 7.39910779457776,
    "price_date": "2026-12-31",
-   "change_7d": -7.0951,
+   "change_7d": -6.2894,
    "pct_since_signal": -5.3,
    "own": {
     "state": "Bear",
@@ -883,10 +883,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 4650837320,
+   "market_cap": 4721446477,
    "price": 0.124577948431265,
    "price_date": "2026-12-31",
-   "change_7d": -5.4406,
+   "change_7d": -5.3293,
    "pct_since_signal": -1.9,
    "own": {
     "state": "Bear",
@@ -926,7 +926,7 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 42351.0,
+    "revenue_90d": 42330.0,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
@@ -950,10 +950,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 4225365393,
+   "market_cap": 4211392295,
    "price": 0.107717758872399,
    "price_date": "2026-12-31",
-   "change_7d": 25.4859,
+   "change_7d": 22.8637,
    "pct_since_signal": 22.2,
    "own": {
     "state": "Neutral",
@@ -999,7 +999,7 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.08891595515249762,
+    "supply_growth": 0.08895750503822986,
     "float_share": 1.0,
     "dilution": "neutral",
     "holders_share": null,
@@ -1017,10 +1017,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 3802537062,
+   "market_cap": 3813211906,
    "price": 0.106096850565815,
    "price_date": "2026-12-31",
-   "change_7d": -11.2125,
+   "change_7d": -11.4703,
    "pct_since_signal": -14.2,
    "own": {
     "state": "Bear",
@@ -1066,8 +1066,8 @@
     "revenue_rank": 18,
     "revenue_of": 24,
     "revenue_relative": "bad",
-    "supply_growth": 0.10384317085679617,
-    "float_share": 0.7155465624966952,
+    "supply_growth": 0.10384313145562674,
+    "float_share": 0.7155465369555928,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -1084,10 +1084,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 3686258416,
+   "market_cap": 3704291720,
    "price": 183.233622088359,
    "price_date": "2026-12-31",
-   "change_7d": -0.9043,
+   "change_7d": -1.1768,
    "pct_since_signal": -14.2,
    "own": {
     "state": "Bear",
@@ -1133,8 +1133,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.008049644128144573,
-    "float_share": 0.9589529712690839,
+    "supply_growth": 0.00805840411320391,
+    "float_share": 0.9589613046024172,
     "dilution": "good",
     "holders_share": null,
     "accrual": null,
@@ -1151,10 +1151,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 3256869164,
+   "market_cap": 3373334286,
    "price": 2.50668609734809,
    "price_date": "2026-12-31",
-   "change_7d": 9.5551,
+   "change_7d": 14.579,
    "pct_since_signal": 11.5,
    "own": {
     "state": "Strong Bear",
@@ -1200,8 +1200,8 @@
     "revenue_rank": 3,
     "revenue_of": 24,
     "revenue_relative": "good",
-    "supply_growth": 0.02453383172206114,
-    "float_share": 0.9999999946804319,
+    "supply_growth": 0.024554510873527224,
+    "float_share": 0.9999999901210015,
     "dilution": "neutral",
     "holders_share": 1.0,
     "accrual": "good",
@@ -1218,10 +1218,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 3113779715,
+   "market_cap": 3087539392,
    "price": 39.9334253316719,
    "price_date": "2026-12-31",
-   "change_7d": -6.2086,
+   "change_7d": -6.4398,
    "pct_since_signal": -5.2,
    "own": {
     "state": "Neutral",
@@ -1285,10 +1285,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 2899291922,
+   "market_cap": 2900723016,
    "price": 4.79272235288292,
    "price_date": "2026-12-31",
-   "change_7d": 7.2434,
+   "change_7d": 6.8184,
    "pct_since_signal": 0.0,
    "own": {
     "state": "Neutral",
@@ -1352,10 +1352,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 2457394523,
+   "market_cap": 2475627475,
    "price": 5.50372340454234,
    "price_date": "2026-12-31",
-   "change_7d": -7.6918,
+   "change_7d": -7.3723,
    "pct_since_signal": -7.8,
    "own": {
     "state": "Bear",
@@ -1395,14 +1395,14 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 1078657.0,
-    "revenue_growth": 1.0011743708859915,
+    "revenue_90d": 1078005.0,
+    "revenue_growth": 0.9999647503209577,
     "revenue_fixed": "good",
     "revenue_rank": 2,
     "revenue_of": 24,
     "revenue_relative": "good",
-    "supply_growth": 0.03938057484700486,
-    "float_share": 0.621064313491189,
+    "supply_growth": 0.039382559842040754,
+    "float_share": 0.6210654995914577,
     "dilution": "neutral",
     "holders_share": 1.0,
     "accrual": "good",
@@ -1419,10 +1419,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 2283344048,
+   "market_cap": 2295045241,
    "price": 0.547686107222447,
    "price_date": "2026-12-31",
-   "change_7d": -6.0875,
+   "change_7d": -6.2264,
    "pct_since_signal": -0.7,
    "own": {
     "state": "Bear",
@@ -1478,85 +1478,18 @@
    }
   },
   {
-   "id": "hedera-hashgraph",
-   "symbol": "HBAR",
-   "name": "Hedera",
-   "rank": 38,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 1914033106,
-   "price": 0.0430880331529031,
-   "price_date": "2026-12-31",
-   "change_7d": -9.6891,
-   "pct_since_signal": -11.5,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-09",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -13.8,
-     "average_change_pct": -8.1,
-     "momentum": -0.45
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-12-29",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": 1,
-     "momentum": -1
-    },
-    "detail": {
-     "vs_average_pct": -7.2,
-     "average_change_pct": 1.0,
-     "momentum": -0.77
-    }
-   },
-   "days_since": 3,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 58566407.96065156,
-   "history_days": 2662,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": "fees",
-    "revenue_90d": 44509.0,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.03700118626740778,
-    "float_share": 0.8875306889554251,
-    "dilution": "neutral",
-    "holders_share": null,
-    "accrual": null,
-    "pass": true,
-    "parts_scored": 1
-   }
-  },
-  {
    "id": "okb",
    "symbol": "OKB",
    "name": "OKB",
-   "rank": 39,
+   "rank": 38,
    "sector": "Exchange",
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 1886082453,
+   "market_cap": 1927370824,
    "price": 90.8094036661804,
    "price_date": "2026-12-31",
-   "change_7d": 8.3097,
+   "change_7d": 10.0349,
    "pct_since_signal": 4.5,
    "own": {
     "state": "Neutral",
@@ -1612,6 +1545,73 @@
    }
   },
   {
+   "id": "hedera-hashgraph",
+   "symbol": "HBAR",
+   "name": "Hedera",
+   "rank": 39,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 1923042055,
+   "price": 0.0430880331529031,
+   "price_date": "2026-12-31",
+   "change_7d": -9.9051,
+   "pct_since_signal": -11.5,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-09",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -13.8,
+     "average_change_pct": -8.1,
+     "momentum": -0.45
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-12-29",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": 1,
+     "momentum": -1
+    },
+    "detail": {
+     "vs_average_pct": -7.2,
+     "average_change_pct": 1.0,
+     "momentum": -0.77
+    }
+   },
+   "days_since": 3,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 58566407.96065156,
+   "history_days": 2662,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": "fees",
+    "revenue_90d": 44455.0,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.03700118627599802,
+    "float_share": 0.8875306889627771,
+    "dilution": "neutral",
+    "holders_share": null,
+    "accrual": null,
+    "pass": true,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "the-open-network",
    "symbol": "GRAM",
    "name": "Gram (prev. Toncoin)",
@@ -1620,10 +1620,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 1872383173,
+   "market_cap": 1886538243,
    "price": 0.689719055338085,
    "price_date": "2026-12-31",
-   "change_7d": -6.6517,
+   "change_7d": -5.2741,
    "pct_since_signal": -2.6,
    "own": {
     "state": "Bear",
@@ -1669,8 +1669,8 @@
     "revenue_rank": 14,
     "revenue_of": 24,
     "revenue_relative": "neutral",
-    "supply_growth": 0.12011338648006276,
-    "float_share": 0.5096715896031193,
+    "supply_growth": 0.12016309991095375,
+    "float_share": 0.5096828314670725,
     "dilution": "bad",
     "holders_share": 1.0,
     "accrual": "good",
@@ -1687,10 +1687,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 1826723940,
+   "market_cap": 1814014305,
    "price": 156.17859677218402,
    "price_date": "2026-12-31",
-   "change_7d": -8.1157,
+   "change_7d": -8.3434,
    "pct_since_signal": -11.9,
    "own": {
     "state": "Neutral",
@@ -1746,18 +1746,85 @@
    }
   },
   {
+   "id": "venice-token",
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "rank": 43,
+   "sector": "AI",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 1759725093,
+   "price": 34.7940958914443,
+   "price_date": "2026-12-31",
+   "change_7d": 7.4015,
+   "pct_since_signal": 5.2,
+   "own": {
+    "state": "Strong Bull",
+    "since": "2026-12-26",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 1
+    },
+    "detail": {
+     "vs_average_pct": 35.0,
+     "average_change_pct": 11.0,
+     "momentum": 1.65
+    }
+   },
+   "vs_btc": {
+    "state": "Strong Bull",
+    "since": "2026-11-27",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 1
+    },
+    "detail": {
+     "vs_average_pct": 42.3,
+     "average_change_pct": 20.0,
+     "momentum": 1.54
+    }
+   },
+   "days_since": 6,
+   "dual_bull": true,
+   "eligible": true,
+   "avg_volume_30d": 43338953.27824928,
+   "history_days": 644,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.15752273279636464,
+    "float_share": 0.6122700393308266,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "shiba-inu",
    "symbol": "SHIB",
    "name": "Shiba Inu",
-   "rank": 43,
+   "rank": 44,
    "sector": "Meme",
    "meme": true,
    "exchange": false,
    "owner": false,
-   "market_cap": 1752022022,
+   "market_cap": 1756808893,
    "price": 2.9573685831255e-06,
    "price_date": "2026-12-31",
-   "change_7d": -7.7312,
+   "change_7d": -8.2203,
    "pct_since_signal": -6.7,
    "own": {
     "state": "Bear",
@@ -1813,89 +1880,22 @@
    }
   },
   {
-   "id": "venice-token",
-   "symbol": "VVV",
-   "name": "Venice Token",
-   "rank": 44,
-   "sector": "AI",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 1728117766,
-   "price": 34.7940958914443,
-   "price_date": "2026-12-31",
-   "change_7d": 3.2963,
-   "pct_since_signal": 5.2,
-   "own": {
-    "state": "Strong Bull",
-    "since": "2026-12-26",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 1
-    },
-    "detail": {
-     "vs_average_pct": 35.0,
-     "average_change_pct": 11.0,
-     "momentum": 1.65
-    }
-   },
-   "vs_btc": {
-    "state": "Strong Bull",
-    "since": "2026-11-27",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 1
-    },
-    "detail": {
-     "vs_average_pct": 42.3,
-     "average_change_pct": 20.0,
-     "momentum": 1.54
-    }
-   },
-   "days_since": 6,
-   "dual_bull": true,
-   "eligible": true,
-   "avg_volume_30d": 43338953.27824928,
-   "history_days": 644,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.1575039410403134,
-    "float_share": 0.6122666452359312,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 1
-   }
-  },
-  {
-   "id": "quant-network",
-   "symbol": "QNT",
-   "name": "Quant",
+   "id": "crypto-com-chain",
+   "symbol": "CRO",
+   "name": "Cronos",
    "rank": 45,
-   "sector": "Infrastructure",
+   "sector": "Exchange",
    "meme": false,
-   "exchange": false,
+   "exchange": true,
    "owner": false,
-   "market_cap": 1661513789,
-   "price": 114.339815395047,
+   "market_cap": 1654067772,
+   "price": 0.0310728690930931,
    "price_date": "2026-12-31",
-   "change_7d": -4.7188,
-   "pct_since_signal": -22.6,
+   "change_7d": -6.0086,
+   "pct_since_signal": -4.0,
    "own": {
     "state": "Bear",
-    "since": "2026-11-26",
+    "since": "2026-12-27",
     "why": null,
     "tests": {
      "position": -1,
@@ -1903,46 +1903,46 @@
      "momentum": 0
     },
     "detail": {
-     "vs_average_pct": -12.5,
-     "average_change_pct": -10.1,
-     "momentum": 0.01
+     "vs_average_pct": -15.4,
+     "average_change_pct": -8.5,
+     "momentum": -0.68
     }
    },
    "vs_btc": {
     "state": "Neutral",
-    "since": "2026-11-14",
+    "since": "2026-12-26",
     "why": null,
     "tests": {
      "position": -1,
      "direction": 0,
-     "momentum": 0
+     "momentum": -1
     },
     "detail": {
-     "vs_average_pct": -5.3,
-     "average_change_pct": -0.8,
-     "momentum": -0.3
+     "vs_average_pct": -8.5,
+     "average_change_pct": 0.3,
+     "momentum": -1.25
     }
    },
-   "days_since": 36,
+   "days_since": 5,
    "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 63343986.71676317,
-   "history_days": 2848,
-   "not_eligible_why": null,
+   "eligible": false,
+   "avg_volume_30d": 5640861.782464679,
+   "history_days": 2844,
+   "not_eligible_why": "too thin: $5.6M a day on average over 30 days (needs $20M)",
    "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
+    "revenue_kind": "fees",
+    "revenue_90d": 35845.39,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.005548467563007531,
-    "float_share": 0.9961461171670827,
-    "dilution": "good",
+    "supply_growth": 0.3782774064761927,
+    "float_share": 0.5318997275798849,
+    "dilution": "bad",
     "holders_share": null,
     "accrual": null,
-    "pass": true,
+    "pass": false,
     "parts_scored": 1
    }
   },
@@ -1955,10 +1955,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 1657225646,
+   "market_cap": 1653716417,
    "price": 0.122312867727899,
    "price_date": "2026-12-31",
-   "change_7d": -7.0754,
+   "change_7d": -9.8537,
    "pct_since_signal": -0.1,
    "own": {
     "state": "Neutral",
@@ -2014,22 +2014,22 @@
    }
   },
   {
-   "id": "crypto-com-chain",
-   "symbol": "CRO",
-   "name": "Cronos",
+   "id": "quant-network",
+   "symbol": "QNT",
+   "name": "Quant",
    "rank": 47,
-   "sector": "Exchange",
+   "sector": "Infrastructure",
    "meme": false,
-   "exchange": true,
+   "exchange": false,
    "owner": false,
-   "market_cap": 1650726171,
-   "price": 0.0310728690930931,
+   "market_cap": 1652202940,
+   "price": 114.339815395047,
    "price_date": "2026-12-31",
-   "change_7d": -6.0,
-   "pct_since_signal": -4.0,
+   "change_7d": -5.9952,
+   "pct_since_signal": -22.6,
    "own": {
     "state": "Bear",
-    "since": "2026-12-27",
+    "since": "2026-11-26",
     "why": null,
     "tests": {
      "position": -1,
@@ -2037,46 +2037,46 @@
      "momentum": 0
     },
     "detail": {
-     "vs_average_pct": -15.4,
-     "average_change_pct": -8.5,
-     "momentum": -0.68
+     "vs_average_pct": -12.5,
+     "average_change_pct": -10.1,
+     "momentum": 0.01
     }
    },
    "vs_btc": {
     "state": "Neutral",
-    "since": "2026-12-26",
+    "since": "2026-11-14",
     "why": null,
     "tests": {
      "position": -1,
      "direction": 0,
-     "momentum": -1
+     "momentum": 0
     },
     "detail": {
-     "vs_average_pct": -8.5,
-     "average_change_pct": 0.3,
-     "momentum": -1.25
+     "vs_average_pct": -5.3,
+     "average_change_pct": -0.8,
+     "momentum": -0.3
     }
    },
-   "days_since": 5,
+   "days_since": 36,
    "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 5640861.782464679,
-   "history_days": 2844,
-   "not_eligible_why": "too thin: $5.6M a day on average over 30 days (needs $20M)",
+   "eligible": true,
+   "avg_volume_30d": 63343986.71676317,
+   "history_days": 2848,
+   "not_eligible_why": null,
    "quality": {
-    "revenue_kind": "fees",
-    "revenue_90d": 35853.39,
+    "revenue_kind": null,
+    "revenue_90d": null,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.3782687432690013,
-    "float_share": 0.5318963843069535,
-    "dilution": "bad",
+    "supply_growth": 0.005548467563007531,
+    "float_share": 0.9961461171670827,
+    "dilution": "good",
     "holders_share": null,
     "accrual": null,
-    "pass": false,
+    "pass": true,
     "parts_scored": 1
    }
   },
@@ -2089,10 +2089,10 @@
    "meme": true,
    "exchange": false,
    "owner": false,
-   "market_cap": 1566112314,
+   "market_cap": 1581730520,
    "price": 3.71797900740202e-06,
    "price_date": "2026-12-31",
-   "change_7d": -4.4093,
+   "change_7d": -4.0377,
    "pct_since_signal": -7.4,
    "own": {
     "state": "Neutral",
@@ -2156,10 +2156,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 1451571761,
+   "market_cap": 1452015309,
    "price": 94.3791941614357,
    "price_date": "2026-12-31",
-   "change_7d": -0.8863,
+   "change_7d": -0.7219,
    "pct_since_signal": 4.7,
    "own": {
     "state": "Bear",
@@ -2205,8 +2205,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.01780741334128466,
-    "float_share": 0.9657443810620289,
+    "supply_growth": 0.017807549630093567,
+    "float_share": 0.9657445103793728,
     "dilution": "good",
     "holders_share": null,
     "accrual": null,
@@ -2223,10 +2223,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 1258055101,
+   "market_cap": 1243941270,
    "price": 0.00367391978692271,
    "price_date": "2026-12-31",
-   "change_7d": 12.3363,
+   "change_7d": 16.4862,
    "pct_since_signal": 9.6,
    "own": {
     "state": "Neutral",
@@ -2272,8 +2272,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.19599201526262355,
-    "float_share": 0.3465128842783787,
+    "supply_growth": 0.19591422972529848,
+    "float_share": 0.34649034759707165,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -2282,85 +2282,18 @@
    }
   },
   {
-   "id": "just",
-   "symbol": "JST",
-   "name": "JUST",
-   "rank": 57,
-   "sector": "DeFi",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 1176693327,
-   "price": 0.175610214559725,
-   "price_date": "2026-12-31",
-   "change_7d": 2.9891,
-   "pct_since_signal": 4.0,
-   "own": {
-    "state": "Strong Bull",
-    "since": "2026-12-27",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 1
-    },
-    "detail": {
-     "vs_average_pct": 13.8,
-     "average_change_pct": 4.1,
-     "momentum": 1.25
-    }
-   },
-   "vs_btc": {
-    "state": "Strong Bull",
-    "since": "2026-11-13",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 20.7,
-     "average_change_pct": 12.7,
-     "momentum": 0.7
-    }
-   },
-   "days_since": 5,
-   "dual_bull": true,
-   "eligible": true,
-   "avg_volume_30d": 25746375.53333767,
-   "history_days": 2334,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": -0.32615959377620596,
-    "float_share": 0.673840406223794,
-    "dilution": "good",
-    "holders_share": null,
-    "accrual": null,
-    "pass": true,
-    "parts_scored": 1
-   }
-  },
-  {
    "id": "htx-dao",
    "symbol": "HTX",
    "name": "HTX DAO",
-   "rank": 58,
+   "rank": 57,
    "sector": "Exchange",
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 1164699558,
+   "market_cap": 1167008531,
    "price": 1.30505754299497e-06,
    "price_date": "2026-12-31",
-   "change_7d": 0.2988,
+   "change_7d": 0.0633,
    "pct_since_signal": -0.2,
    "own": {
     "state": "Bear",
@@ -2416,85 +2349,18 @@
    }
   },
   {
-   "id": "pieverse",
-   "symbol": "PIEVERSE",
-   "name": "Pieverse",
-   "rank": 59,
-   "sector": "AI",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 1158845937,
-   "price": 4.14388156549301,
-   "price_date": "2026-12-31",
-   "change_7d": 7.2332,
-   "pct_since_signal": 15.7,
-   "own": {
-    "state": "Bull",
-    "since": "2026-12-19",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 14.5,
-     "average_change_pct": 18.5,
-     "momentum": -0.25
-    }
-   },
-   "vs_btc": {
-    "state": "Bull",
-    "since": "2026-12-28",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 19.3,
-     "average_change_pct": 24.0,
-     "momentum": -0.34
-    }
-   },
-   "days_since": 4,
-   "dual_bull": true,
-   "eligible": true,
-   "avg_volume_30d": 41640892.399606675,
-   "history_days": 400,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.49379578378378386,
-    "float_share": 0.27635222,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 1
-   }
-  },
-  {
    "id": "rain",
    "symbol": "RAIN",
    "name": "Rain",
-   "rank": 60,
+   "rank": 58,
    "sector": "DeFi",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 1156120804,
+   "market_cap": 1161510296,
    "price": 0.00139218300906761,
    "price_date": "2026-12-31",
-   "change_7d": -12.0023,
+   "change_7d": -12.3863,
    "pct_since_signal": -14.7,
    "own": {
     "state": "Bear",
@@ -2550,6 +2416,140 @@
    }
   },
   {
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "rank": 59,
+   "sector": "AI",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 1158473179,
+   "price": 4.14388156549301,
+   "price_date": "2026-12-31",
+   "change_7d": 9.1803,
+   "pct_since_signal": 15.7,
+   "own": {
+    "state": "Bull",
+    "since": "2026-12-19",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 14.5,
+     "average_change_pct": 18.5,
+     "momentum": -0.25
+    }
+   },
+   "vs_btc": {
+    "state": "Bull",
+    "since": "2026-12-28",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 19.3,
+     "average_change_pct": 24.0,
+     "momentum": -0.34
+    }
+   },
+   "days_since": 4,
+   "dual_bull": true,
+   "eligible": true,
+   "avg_volume_30d": 41640892.399606675,
+   "history_days": 400,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.49379578378378386,
+    "float_share": 0.27635222,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
+   }
+  },
+  {
+   "id": "just",
+   "symbol": "JST",
+   "name": "JUST",
+   "rank": 60,
+   "sector": "DeFi",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 1155736074,
+   "price": 0.175610214559725,
+   "price_date": "2026-12-31",
+   "change_7d": 3.4375,
+   "pct_since_signal": 4.0,
+   "own": {
+    "state": "Strong Bull",
+    "since": "2026-12-27",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 1
+    },
+    "detail": {
+     "vs_average_pct": 13.8,
+     "average_change_pct": 4.1,
+     "momentum": 1.25
+    }
+   },
+   "vs_btc": {
+    "state": "Strong Bull",
+    "since": "2026-11-13",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 20.7,
+     "average_change_pct": 12.7,
+     "momentum": 0.7
+    }
+   },
+   "days_since": 5,
+   "dual_bull": true,
+   "eligible": true,
+   "avg_volume_30d": 25746375.53333767,
+   "history_days": 2334,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": -0.32615959377620596,
+    "float_share": 0.673840406223794,
+    "dilution": "good",
+    "holders_share": null,
+    "accrual": null,
+    "pass": true,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "morpho",
    "symbol": "MORPHO",
    "name": "Morpho",
@@ -2558,10 +2558,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 1036969930,
+   "market_cap": 1039865519,
    "price": 1.47282213537741,
    "price_date": "2026-12-31",
-   "change_7d": -5.251,
+   "change_7d": -4.855,
    "pct_since_signal": -10.0,
    "own": {
     "state": "Strong Bear",
@@ -2607,142 +2607,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.30991697059700973,
-    "float_share": 0.7105461591742464,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 1
-   }
-  },
-  {
-   "id": "algorand",
-   "symbol": "ALGO",
-   "name": "Algorand",
-   "rank": 62,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 1005877028,
-   "price": 0.112276133463984,
-   "price_date": "2026-12-31",
-   "change_7d": -0.0416,
-   "pct_since_signal": 5.3,
-   "own": {
-    "state": "Bull",
-    "since": "2026-12-28",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 19.5,
-     "average_change_pct": 3.7,
-     "momentum": 0.39
-    }
-   },
-   "vs_btc": {
-    "state": "Strong Bull",
-    "since": "2026-12-09",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 25.1,
-     "average_change_pct": 12.7,
-     "momentum": 0.16
-    }
-   },
-   "days_since": 4,
-   "dual_bull": true,
-   "eligible": true,
-   "avg_volume_30d": 32585574.25047261,
-   "history_days": 2750,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": "revenue",
-    "revenue_90d": 5415.969999999999,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.028248950212050428,
-    "float_share": 0.9088213230854791,
-    "dilution": "neutral",
-    "holders_share": 0.10315788307542326,
-    "accrual": "neutral",
-    "pass": true,
-    "parts_scored": 2
-   }
-  },
-  {
-   "id": "aster-2",
-   "symbol": "ASTER",
-   "name": "Aster",
-   "rank": 63,
-   "sector": "DeFi",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 991687337,
-   "price": 0.391693558038105,
-   "price_date": "2026-12-31",
-   "change_7d": -2.8196,
-   "pct_since_signal": 0.7,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-29",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -12.3,
-     "average_change_pct": -11.0,
-     "momentum": 0.01
-    }
-   },
-   "vs_btc": {
-    "state": "Bear",
-    "since": "2026-12-30",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -4.7,
-     "average_change_pct": -1.7,
-     "momentum": -0.29
-    }
-   },
-   "days_since": 2,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 106869514.86332756,
-   "history_days": 462,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.16237044743763396,
-    "float_share": 0.3162722333122361,
+    "supply_growth": 0.3099331010949784,
+    "float_share": 0.710554908937502,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -2754,15 +2620,15 @@
    "id": "sky",
    "symbol": "SKY",
    "name": "Sky",
-   "rank": 64,
+   "rank": 62,
    "sector": "DeFi",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 988648412,
+   "market_cap": 1006742915,
    "price": 0.04226035994130531,
    "price_date": "2026-12-31",
-   "change_7d": -2.4173,
+   "change_7d": -0.4875,
    "pct_since_signal": 2.8,
    "own": {
     "state": "Bear",
@@ -2818,6 +2684,140 @@
    }
   },
   {
+   "id": "algorand",
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "rank": 63,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 1004686338,
+   "price": 0.112276133463984,
+   "price_date": "2026-12-31",
+   "change_7d": 0.4584,
+   "pct_since_signal": 5.3,
+   "own": {
+    "state": "Bull",
+    "since": "2026-12-28",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 19.5,
+     "average_change_pct": 3.7,
+     "momentum": 0.39
+    }
+   },
+   "vs_btc": {
+    "state": "Strong Bull",
+    "since": "2026-12-09",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 25.1,
+     "average_change_pct": 12.7,
+     "momentum": 0.16
+    }
+   },
+   "days_since": 4,
+   "dual_bull": true,
+   "eligible": true,
+   "avg_volume_30d": 32585574.25047261,
+   "history_days": 2750,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": "revenue",
+    "revenue_90d": 5484.389999999999,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.028248950212050428,
+    "float_share": 0.9088213230854791,
+    "dilution": "neutral",
+    "holders_share": 0.09804189709338688,
+    "accrual": "bad",
+    "pass": false,
+    "parts_scored": 2
+   }
+  },
+  {
+   "id": "aster-2",
+   "symbol": "ASTER",
+   "name": "Aster",
+   "rank": 64,
+   "sector": "DeFi",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 999733041,
+   "price": 0.391693558038105,
+   "price_date": "2026-12-31",
+   "change_7d": -2.0967,
+   "pct_since_signal": 0.7,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-29",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -12.3,
+     "average_change_pct": -11.0,
+     "momentum": 0.01
+    }
+   },
+   "vs_btc": {
+    "state": "Bear",
+    "since": "2026-12-30",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -4.7,
+     "average_change_pct": -1.7,
+     "momentum": -0.29
+    }
+   },
+   "days_since": 2,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 106869514.86332756,
+   "history_days": 462,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.16237044743763396,
+    "float_share": 0.3162722333122361,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "worldcoin-wld",
    "symbol": "WLD",
    "name": "Worldcoin",
@@ -2826,10 +2826,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 918285008,
+   "market_cap": 959218727,
    "price": 0.226112009579969,
    "price_date": "2026-12-31",
-   "change_7d": -10.7651,
+   "change_7d": -10.5068,
    "pct_since_signal": -11.6,
    "own": {
     "state": "Neutral",
@@ -2869,14 +2869,14 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "fees",
-    "revenue_90d": 41713.0,
+    "revenue_90d": 41197.0,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.4786426115695379,
-    "float_share": 0.39947398010212104,
+    "supply_growth": 0.4786431035397558,
+    "float_share": 0.3994741130140901,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -2893,10 +2893,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 897510765,
+   "market_cap": 914632162,
    "price": 0.520889173982412,
    "price_date": "2026-12-31",
-   "change_7d": -6.8199,
+   "change_7d": -5.935,
    "pct_since_signal": -1.5,
    "own": {
     "state": "Bear",
@@ -2942,8 +2942,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.04060538525831836,
-    "float_share": 0.8187392567898117,
+    "supply_growth": 0.04062438469852947,
+    "float_share": 0.8187542053839458,
     "dilution": "neutral",
     "holders_share": null,
     "accrual": null,
@@ -2960,10 +2960,10 @@
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 843497208,
+   "market_cap": 847888108,
    "price": 1.2071244272661414,
    "price_date": "2026-12-31",
-   "change_7d": -3.3424,
+   "change_7d": -2.5561,
    "pct_since_signal": -30.7,
    "own": {
     "state": "Strong Bear",
@@ -3003,7 +3003,7 @@
    "not_eligible_why": "too thin: $7.0M a day on average over 30 days (needs $20M)",
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 6785.09,
+    "revenue_90d": 6779.63,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
@@ -3027,10 +3027,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 778056635,
+   "market_cap": 798086089,
    "price": 1.38911142484733,
    "price_date": "2026-12-31",
-   "change_7d": -4.7808,
+   "change_7d": -3.4084,
    "pct_since_signal": -0.8,
    "own": {
     "state": "Bear",
@@ -3076,7 +3076,7 @@
     "revenue_rank": 7,
     "revenue_of": 24,
     "revenue_relative": "good",
-    "supply_growth": 0.0255954434192307,
+    "supply_growth": 0.02559677890990586,
     "float_share": 1.0,
     "dilution": "neutral",
     "holders_share": 1.0,
@@ -3094,10 +3094,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 740667016,
+   "market_cap": 747800968,
    "price": 4.63895269303601,
    "price_date": "2026-12-31",
-   "change_7d": -7.1121,
+   "change_7d": -6.3799,
    "pct_since_signal": -1.8,
    "own": {
     "state": "Bear",
@@ -3153,18 +3153,85 @@
    }
   },
   {
+   "id": "memecore",
+   "symbol": "M",
+   "name": "MemeCore",
+   "rank": 71,
+   "sector": "Meme",
+   "meme": true,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 741949204,
+   "price": 0.3543674303791632,
+   "price_date": "2026-12-31",
+   "change_7d": -39.696,
+   "pct_since_signal": -44.8,
+   "own": {
+    "state": "Strong Bear",
+    "since": "2026-12-07",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": -1
+    },
+    "detail": {
+     "vs_average_pct": -45.0,
+     "average_change_pct": -9.5,
+     "momentum": -1.4
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-11-16",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": -1
+    },
+    "detail": {
+     "vs_average_pct": -39.8,
+     "average_change_pct": -1.6,
+     "momentum": -1.58
+    }
+   },
+   "days_since": 25,
+   "dual_bull": false,
+   "eligible": false,
+   "avg_volume_30d": 1882227.612702889,
+   "history_days": 400,
+   "not_eligible_why": "too thin: $1.9M a day on average over 30 days (needs $20M)",
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.3453481812316601,
+    "float_share": 0.23153593427398175,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "gatechain-token",
    "symbol": "GT",
    "name": "Gate",
-   "rank": 71,
+   "rank": 72,
    "sector": "Exchange",
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 737056401,
+   "market_cap": 734672406,
    "price": 6.28103364859744,
    "price_date": "2026-12-31",
-   "change_7d": -0.2496,
+   "change_7d": -0.1292,
    "pct_since_signal": 2.1,
    "own": {
     "state": "Bear",
@@ -3220,85 +3287,18 @@
    }
   },
   {
-   "id": "arbitrum",
-   "symbol": "ARB",
-   "name": "Arbitrum",
-   "rank": 75,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 676708413,
-   "price": 0.094528235174876,
-   "price_date": "2026-12-31",
-   "change_7d": -12.4103,
-   "pct_since_signal": -4.3,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-13",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -14.6,
-     "average_change_pct": -9.7,
-     "momentum": -0.14
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-12-29",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": 0,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -7.9,
-     "average_change_pct": -0.4,
-     "momentum": -0.47
-    }
-   },
-   "days_since": 3,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 122962288.5284049,
-   "history_days": 1380,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": "revenue",
-    "revenue_90d": 1575722.0,
-    "revenue_growth": 0.1534928596736269,
-    "revenue_fixed": "neutral",
-    "revenue_rank": 6,
-    "revenue_of": 24,
-    "revenue_relative": "good",
-    "supply_growth": 0.2598021142173019,
-    "float_share": 0.7205169062,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 2
-   }
-  },
-  {
    "id": "midnight-3",
    "symbol": "NIGHT",
    "name": "Midnight",
-   "rank": 76,
+   "rank": 74,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 672471664,
+   "market_cap": 711868411,
    "price": 0.04053387852638172,
    "price_date": "2026-12-31",
-   "change_7d": 10.432,
+   "change_7d": 11.0803,
    "pct_since_signal": 0.0,
    "own": {
     "state": "Neutral",
@@ -3354,18 +3354,85 @@
    }
   },
   {
+   "id": "arbitrum",
+   "symbol": "ARB",
+   "name": "Arbitrum",
+   "rank": 77,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 680907996,
+   "price": 0.094528235174876,
+   "price_date": "2026-12-31",
+   "change_7d": -12.9986,
+   "pct_since_signal": -4.3,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-13",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -14.6,
+     "average_change_pct": -9.7,
+     "momentum": -0.14
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-12-29",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": 0,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -7.9,
+     "average_change_pct": -0.4,
+     "momentum": -0.47
+    }
+   },
+   "days_since": 3,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 122962288.5284049,
+   "history_days": 1380,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": "revenue",
+    "revenue_90d": 1575722.0,
+    "revenue_growth": 0.1534928596736269,
+    "revenue_fixed": "neutral",
+    "revenue_rank": 6,
+    "revenue_of": 24,
+    "revenue_relative": "good",
+    "supply_growth": 0.2598021142173019,
+    "float_share": 0.7205169062,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 2
+   }
+  },
+  {
    "id": "ondo-finance",
    "symbol": "ONDO",
    "name": "Ondo",
-   "rank": 77,
+   "rank": 78,
    "sector": "DeFi",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 671722255,
+   "market_cap": 674142550,
    "price": 0.13435142776821,
    "price_date": "2026-12-31",
-   "change_7d": -15.6661,
+   "change_7d": -15.869,
    "pct_since_signal": -57.0,
    "own": {
     "state": "Strong Bear",
@@ -3424,15 +3491,15 @@
    "id": "pi-network",
    "symbol": "PI",
    "name": "Pi Network",
-   "rank": 78,
+   "rank": 79,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 669511975,
+   "market_cap": 673510964,
    "price": 0.058981267670736665,
    "price_date": "2026-12-31",
-   "change_7d": 0.8036,
+   "change_7d": -0.1374,
    "pct_since_signal": 9.1,
    "own": {
     "state": "Neutral",
@@ -3478,8 +3545,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.3823969665465401,
-    "float_share": 0.11586303558187504,
+    "supply_growth": 0.38311572817765027,
+    "float_share": 0.11592327725373594,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -3491,15 +3558,15 @@
    "id": "jupiter-exchange-solana",
    "symbol": "JUP",
    "name": "Jupiter",
-   "rank": 79,
+   "rank": 80,
    "sector": "DeFi",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 652358232,
+   "market_cap": 656556980,
    "price": 0.189405123796033,
    "price_date": "2026-12-31",
-   "change_7d": -3.652,
+   "change_7d": -2.8105,
    "pct_since_signal": -28.6,
    "own": {
     "state": "Bear",
@@ -3558,15 +3625,15 @@
    "id": "starknet",
    "symbol": "STRK",
    "name": "Starknet",
-   "rank": 81,
+   "rank": 82,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 620665150,
+   "market_cap": 637158596,
    "price": 0.0772713296636488,
    "price_date": "2026-12-31",
-   "change_7d": 17.6991,
+   "change_7d": 21.5573,
    "pct_since_signal": 32.1,
    "own": {
     "state": "Bull",
@@ -3625,15 +3692,15 @@
    "id": "kaspa",
    "symbol": "KAS",
    "name": "Kaspa",
-   "rank": 82,
+   "rank": 83,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 602655082,
+   "market_cap": 599969659,
    "price": 0.0216012091320633,
    "price_date": "2026-12-31",
-   "change_7d": -11.0807,
+   "change_7d": -14.2619,
    "pct_since_signal": -16.3,
    "own": {
     "state": "Bear",
@@ -3692,15 +3759,15 @@
    "id": "lighter",
    "symbol": "LIT",
    "name": "Lighter",
-   "rank": 83,
+   "rank": 84,
    "sector": "DeFi",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 597304365,
+   "market_cap": 596207875,
    "price": 2.4175029465724562,
    "price_date": "2026-12-31",
-   "change_7d": -8.3152,
+   "change_7d": -5.3335,
    "pct_since_signal": -4.6,
    "own": {
     "state": "Neutral",
@@ -3756,73 +3823,6 @@
    }
   },
   {
-   "id": "memecore",
-   "symbol": "M",
-   "name": "MemeCore",
-   "rank": 84,
-   "sector": "Meme",
-   "meme": true,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 595258863,
-   "price": 0.3543674303791632,
-   "price_date": "2026-12-31",
-   "change_7d": -40.0115,
-   "pct_since_signal": -44.8,
-   "own": {
-    "state": "Strong Bear",
-    "since": "2026-12-07",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": -1
-    },
-    "detail": {
-     "vs_average_pct": -45.0,
-     "average_change_pct": -9.5,
-     "momentum": -1.4
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-11-16",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": -1
-    },
-    "detail": {
-     "vs_average_pct": -39.8,
-     "average_change_pct": -1.6,
-     "momentum": -1.58
-    }
-   },
-   "days_since": 25,
-   "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 1882227.612702889,
-   "history_days": 400,
-   "not_eligible_why": "too thin: $1.9M a day on average over 30 days (needs $20M)",
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.34530336543730855,
-    "float_share": 0.23152822142539717,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 1
-   }
-  },
-  {
    "id": "mantle",
    "symbol": "MNT",
    "name": "Mantle",
@@ -3831,10 +3831,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 588935753,
+   "market_cap": 593104891,
    "price": 0.178932147143364,
    "price_date": "2026-12-31",
-   "change_7d": -12.7535,
+   "change_7d": -10.7177,
    "pct_since_signal": -62.1,
    "own": {
     "state": "Strong Bear",
@@ -3890,70 +3890,70 @@
    }
   },
   {
-   "id": "bianrensheng",
-   "symbol": "\u5e01\u5b89\u4eba\u751f",
-   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "id": "polygon-ecosystem-token",
+   "symbol": "POL",
+   "name": "POL (ex-MATIC)",
    "rank": 86,
-   "sector": "Meme",
-   "meme": true,
+   "sector": "L1",
+   "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 584888120,
-   "price": 0.5808672000502041,
+   "market_cap": 584594495,
+   "price": 0.0550104513415529,
    "price_date": "2026-12-31",
-   "change_7d": 6.3022,
-   "pct_since_signal": 8.2,
+   "change_7d": -3.9085,
+   "pct_since_signal": -1.1,
    "own": {
-    "state": "Bull",
+    "state": "Bear",
     "since": "2026-12-28",
     "why": null,
     "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 1
+     "position": -1,
+     "direction": -1,
+     "momentum": -1
     },
     "detail": {
-     "vs_average_pct": 20.1,
-     "average_change_pct": 2.1,
-     "momentum": 1.01
+     "vs_average_pct": -17.9,
+     "average_change_pct": -9.2,
+     "momentum": -0.88
     }
    },
    "vs_btc": {
-    "state": "Strong Bull",
-    "since": "2026-12-04",
+    "state": "Bear",
+    "since": "2026-12-30",
     "why": null,
     "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
+     "position": -1,
+     "direction": 0,
+     "momentum": -1
     },
     "detail": {
-     "vs_average_pct": 27.3,
-     "average_change_pct": 11.3,
-     "momentum": 0.66
+     "vs_average_pct": -10.9,
+     "average_change_pct": -0.6,
+     "momentum": -1.72
     }
    },
-   "days_since": 4,
-   "dual_bull": true,
-   "eligible": false,
-   "avg_volume_30d": 5901364.676641254,
-   "history_days": 400,
-   "not_eligible_why": "too thin: $5.9M a day on average over 30 days (needs $20M)",
+   "days_since": 2,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 48088263.32061775,
+   "history_days": 1164,
+   "not_eligible_why": null,
    "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
+    "revenue_kind": "revenue",
+    "revenue_90d": 2687128.0,
+    "revenue_growth": -0.3247261589680237,
+    "revenue_fixed": "bad",
+    "revenue_rank": 19,
     "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.0,
+    "revenue_relative": "bad",
+    "supply_growth": 0.0022004623504194853,
     "float_share": 1.0,
     "dilution": "good",
-    "holders_share": null,
-    "accrual": null,
-    "pass": true,
-    "parts_scored": 1
+    "holders_share": 1.0,
+    "accrual": "good",
+    "pass": false,
+    "parts_scored": 3
    }
   },
   {
@@ -3965,10 +3965,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 583285571,
+   "market_cap": 578052727,
    "price": 1.4052562800191664,
    "price_date": "2026-12-31",
-   "change_7d": -2.1631,
+   "change_7d": -1.7279,
    "pct_since_signal": -4.9,
    "own": {
     "state": "Bear",
@@ -4024,70 +4024,70 @@
    }
   },
   {
-   "id": "polygon-ecosystem-token",
-   "symbol": "POL",
-   "name": "POL (ex-MATIC)",
+   "id": "bianrensheng",
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
    "rank": 88,
-   "sector": "L1",
-   "meme": false,
+   "sector": "Meme",
+   "meme": true,
    "exchange": false,
    "owner": false,
-   "market_cap": 576725465,
-   "price": 0.0550104513415529,
+   "market_cap": 577945659,
+   "price": 0.5808672000502041,
    "price_date": "2026-12-31",
-   "change_7d": -4.9988,
-   "pct_since_signal": -1.1,
+   "change_7d": 9.6761,
+   "pct_since_signal": 8.2,
    "own": {
-    "state": "Bear",
+    "state": "Bull",
     "since": "2026-12-28",
     "why": null,
     "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": -1
+     "position": 1,
+     "direction": 1,
+     "momentum": 1
     },
     "detail": {
-     "vs_average_pct": -17.9,
-     "average_change_pct": -9.2,
-     "momentum": -0.88
+     "vs_average_pct": 20.1,
+     "average_change_pct": 2.1,
+     "momentum": 1.01
     }
    },
    "vs_btc": {
-    "state": "Bear",
-    "since": "2026-12-30",
+    "state": "Strong Bull",
+    "since": "2026-12-04",
     "why": null,
     "tests": {
-     "position": -1,
-     "direction": 0,
-     "momentum": -1
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
     },
     "detail": {
-     "vs_average_pct": -10.9,
-     "average_change_pct": -0.6,
-     "momentum": -1.72
+     "vs_average_pct": 27.3,
+     "average_change_pct": 11.3,
+     "momentum": 0.66
     }
    },
-   "days_since": 2,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 48088263.32061775,
-   "history_days": 1164,
-   "not_eligible_why": null,
+   "days_since": 4,
+   "dual_bull": true,
+   "eligible": false,
+   "avg_volume_30d": 5901364.676641254,
+   "history_days": 400,
+   "not_eligible_why": "too thin: $5.9M a day on average over 30 days (needs $20M)",
    "quality": {
-    "revenue_kind": "revenue",
-    "revenue_90d": 2687951.0,
-    "revenue_growth": -0.3245193395045781,
-    "revenue_fixed": "bad",
-    "revenue_rank": 19,
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
     "revenue_of": 24,
-    "revenue_relative": "bad",
-    "supply_growth": 0.0022004623504194853,
+    "revenue_relative": null,
+    "supply_growth": 0.0,
     "float_share": 1.0,
     "dilution": "good",
-    "holders_share": 1.0,
-    "accrual": "good",
-    "pass": false,
-    "parts_scored": 3
+    "holders_share": null,
+    "accrual": null,
+    "pass": true,
+    "parts_scored": 1
    }
   },
   {
@@ -4099,10 +4099,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 546071546,
+   "market_cap": 552196090,
    "price": 0.989939297529564,
    "price_date": "2026-12-31",
-   "change_7d": -6.9953,
+   "change_7d": -5.8847,
    "pct_since_signal": -0.1,
    "own": {
     "state": "Bear",
@@ -4158,85 +4158,18 @@
    }
   },
   {
-   "id": "cosmos",
-   "symbol": "ATOM",
-   "name": "Cosmos Hub",
-   "rank": 92,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 524229392,
-   "price": 0.951544298751312,
-   "price_date": "2026-12-31",
-   "change_7d": -1.226,
-   "pct_since_signal": 5.5,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-28",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -12.2,
-     "average_change_pct": -7.7,
-     "momentum": -0.28
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-11-19",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": 0,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -4.8,
-     "average_change_pct": 0.9,
-     "momentum": -0.64
-    }
-   },
-   "days_since": 4,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 34586302.47462722,
-   "history_days": 2810,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": "revenue",
-    "revenue_90d": 1476.65,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.13015493997612282,
-    "float_share": 1.0,
-    "dilution": "bad",
-    "holders_share": 1.0,
-    "accrual": "good",
-    "pass": false,
-    "parts_scored": 2
-   }
-  },
-  {
    "id": "beldex",
    "symbol": "BDX",
    "name": "Beldex",
-   "rank": 93,
+   "rank": 90,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 519285106,
+   "market_cap": 534928714,
    "price": 0.06824435141926012,
    "price_date": "2026-12-31",
-   "change_7d": -4.8259,
+   "change_7d": -3.8357,
    "pct_since_signal": -0.3,
    "own": {
     "state": "Neutral",
@@ -4282,277 +4215,9 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.035204488080766705,
-    "float_share": 0.7920565786417662,
+    "supply_growth": 0.03520458401451432,
+    "float_share": 0.7920566520426804,
     "dilution": "neutral",
-    "holders_share": null,
-    "accrual": null,
-    "pass": true,
-    "parts_scored": 1
-   }
-  },
-  {
-   "id": "xdce-crowd-sale",
-   "symbol": "XDC",
-   "name": "XDC Network",
-   "rank": 94,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 511402810,
-   "price": 0.0226854843687789,
-   "price_date": "2026-12-31",
-   "change_7d": -8.589,
-   "pct_since_signal": -3.1,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-15",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -10.6,
-     "average_change_pct": -4.8,
-     "momentum": -0.53
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-12-31",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -4.0,
-     "average_change_pct": 3.9,
-     "momentum": -0.72
-    }
-   },
-   "days_since": 1,
-   "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 12968155.841012916,
-   "history_days": 2233,
-   "not_eligible_why": "too thin: $13.0M a day on average over 30 days (needs $20M)",
-   "quality": {
-    "revenue_kind": "fees",
-    "revenue_90d": 2281.76,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.18270916576328466,
-    "float_share": 0.5921614147368959,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 1
-   }
-  },
-  {
-   "id": "injective-protocol",
-   "symbol": "INJ",
-   "name": "Injective",
-   "rank": 95,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 499770020,
-   "price": 4.98357733713625,
-   "price_date": "2026-12-31",
-   "change_7d": -4.3096,
-   "pct_since_signal": 0.3,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-28",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -12.2,
-     "average_change_pct": -8.9,
-     "momentum": 0.02
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-12-13",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": 0,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -4.6,
-     "average_change_pct": 0.1,
-     "momentum": -0.24
-    }
-   },
-   "days_since": 4,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 98713340.69305168,
-   "history_days": 2262,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": "revenue",
-    "revenue_90d": 705152.0,
-    "revenue_growth": 0.01305044909405395,
-    "revenue_fixed": "neutral",
-    "revenue_rank": 9,
-    "revenue_of": 24,
-    "revenue_relative": "neutral",
-    "supply_growth": 0.02325636258071606,
-    "float_share": 1.0,
-    "dilution": "neutral",
-    "holders_share": 1.0,
-    "accrual": "good",
-    "pass": true,
-    "parts_scored": 3
-   }
-  },
-  {
-   "id": "nexo",
-   "symbol": "NEXO",
-   "name": "NEXO",
-   "rank": 96,
-   "sector": "Exchange",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 499353363,
-   "price": 0.498660979309692,
-   "price_date": "2026-12-31",
-   "change_7d": -3.8174,
-   "pct_since_signal": -1.7,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-30",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -12.3,
-     "average_change_pct": -7.3,
-     "momentum": -0.41
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-12-27",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": 1,
-     "momentum": -1
-    },
-    "detail": {
-     "vs_average_pct": -5.2,
-     "average_change_pct": 1.6,
-     "momentum": -1.54
-    }
-   },
-   "days_since": 2,
-   "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 4379873.389807818,
-   "history_days": 2750,
-   "not_eligible_why": "too thin: $4.4M a day on average over 30 days (needs $20M)",
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.0,
-    "float_share": 1.0,
-    "dilution": "good",
-    "holders_share": null,
-    "accrual": null,
-    "pass": true,
-    "parts_scored": 1
-   }
-  },
-  {
-   "id": "pancakeswap-token",
-   "symbol": "CAKE",
-   "name": "PancakeSwap",
-   "rank": 98,
-   "sector": "DeFi",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 467717959,
-   "price": 1.49015458054371,
-   "price_date": "2026-12-31",
-   "change_7d": -1.2516,
-   "pct_since_signal": -0.2,
-   "own": {
-    "state": "Neutral",
-    "since": "2026-12-28",
-    "why": null,
-    "tests": {
-     "position": 0,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 0.8,
-     "average_change_pct": -5.0,
-     "momentum": 0.65
-    }
-   },
-   "vs_btc": {
-    "state": "Strong Bull",
-    "since": "2026-12-16",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 8.3,
-     "average_change_pct": 4.3,
-     "momentum": 0.53
-    }
-   },
-   "days_since": 4,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 42270768.25089692,
-   "history_days": 2142,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": -0.056887731964523125,
-    "float_share": 0.7908351680765375,
-    "dilution": "good",
     "holders_share": null,
     "accrual": null,
     "pass": true,
@@ -4563,15 +4228,15 @@
    "id": "magma-finance",
    "symbol": "MAGMA",
    "name": "Magma Finance",
-   "rank": 99,
+   "rank": 93,
    "sector": "DeFi",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 462669463,
+   "market_cap": 529119250,
    "price": 2.8802891411450116,
    "price_date": "2026-12-31",
-   "change_7d": 1102.8851,
+   "change_7d": 1057.6154,
    "pct_since_signal": 1361.1,
    "own": {
     "state": "Bear",
@@ -4627,6 +4292,341 @@
    }
   },
   {
+   "id": "cosmos",
+   "symbol": "ATOM",
+   "name": "Cosmos Hub",
+   "rank": 94,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 527454060,
+   "price": 0.951544298751312,
+   "price_date": "2026-12-31",
+   "change_7d": -0.986,
+   "pct_since_signal": 5.5,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-28",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -12.2,
+     "average_change_pct": -7.7,
+     "momentum": -0.28
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-11-19",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": 0,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -4.8,
+     "average_change_pct": 0.9,
+     "momentum": -0.64
+    }
+   },
+   "days_since": 4,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 34586302.47462722,
+   "history_days": 2810,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": "revenue",
+    "revenue_90d": 1476.01,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.13021853315813714,
+    "float_share": 1.0,
+    "dilution": "bad",
+    "holders_share": 1.0,
+    "accrual": "good",
+    "pass": false,
+    "parts_scored": 2
+   }
+  },
+  {
+   "id": "xdce-crowd-sale",
+   "symbol": "XDC",
+   "name": "XDC Network",
+   "rank": 95,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 507651015,
+   "price": 0.0226854843687789,
+   "price_date": "2026-12-31",
+   "change_7d": -10.2514,
+   "pct_since_signal": -3.1,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-15",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -10.6,
+     "average_change_pct": -4.8,
+     "momentum": -0.53
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-12-31",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -4.0,
+     "average_change_pct": 3.9,
+     "momentum": -0.72
+    }
+   },
+   "days_since": 1,
+   "dual_bull": false,
+   "eligible": false,
+   "avg_volume_30d": 12968155.841012916,
+   "history_days": 2233,
+   "not_eligible_why": "too thin: $13.0M a day on average over 30 days (needs $20M)",
+   "quality": {
+    "revenue_kind": "fees",
+    "revenue_90d": 2292.76,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.18270916576328466,
+    "float_share": 0.5921614147368959,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
+   }
+  },
+  {
+   "id": "nexo",
+   "symbol": "NEXO",
+   "name": "NEXO",
+   "rank": 96,
+   "sector": "Exchange",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 500713451,
+   "price": 0.498660979309692,
+   "price_date": "2026-12-31",
+   "change_7d": -4.4948,
+   "pct_since_signal": -1.7,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-30",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -12.3,
+     "average_change_pct": -7.3,
+     "momentum": -0.41
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-12-27",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": 1,
+     "momentum": -1
+    },
+    "detail": {
+     "vs_average_pct": -5.2,
+     "average_change_pct": 1.6,
+     "momentum": -1.54
+    }
+   },
+   "days_since": 2,
+   "dual_bull": false,
+   "eligible": false,
+   "avg_volume_30d": 4379873.389807818,
+   "history_days": 2750,
+   "not_eligible_why": "too thin: $4.4M a day on average over 30 days (needs $20M)",
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.0,
+    "float_share": 1.0,
+    "dilution": "good",
+    "holders_share": null,
+    "accrual": null,
+    "pass": true,
+    "parts_scored": 1
+   }
+  },
+  {
+   "id": "injective-protocol",
+   "symbol": "INJ",
+   "name": "Injective",
+   "rank": 97,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 499561270,
+   "price": 4.98357733713625,
+   "price_date": "2026-12-31",
+   "change_7d": -2.9756,
+   "pct_since_signal": 0.3,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-28",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -12.2,
+     "average_change_pct": -8.9,
+     "momentum": 0.02
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-12-13",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": 0,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -4.6,
+     "average_change_pct": 0.1,
+     "momentum": -0.24
+    }
+   },
+   "days_since": 4,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 98713340.69305168,
+   "history_days": 2262,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": "revenue",
+    "revenue_90d": 705152.0,
+    "revenue_growth": 0.01305044909405395,
+    "revenue_fixed": "neutral",
+    "revenue_rank": 9,
+    "revenue_of": 24,
+    "revenue_relative": "neutral",
+    "supply_growth": 0.02325636258071606,
+    "float_share": 1.0,
+    "dilution": "neutral",
+    "holders_share": 1.0,
+    "accrual": "good",
+    "pass": true,
+    "parts_scored": 3
+   }
+  },
+  {
+   "id": "pancakeswap-token",
+   "symbol": "CAKE",
+   "name": "PancakeSwap",
+   "rank": 99,
+   "sector": "DeFi",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 468410885,
+   "price": 1.49015458054371,
+   "price_date": "2026-12-31",
+   "change_7d": -2.057,
+   "pct_since_signal": -0.2,
+   "own": {
+    "state": "Neutral",
+    "since": "2026-12-28",
+    "why": null,
+    "tests": {
+     "position": 0,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 0.8,
+     "average_change_pct": -5.0,
+     "momentum": 0.65
+    }
+   },
+   "vs_btc": {
+    "state": "Strong Bull",
+    "since": "2026-12-16",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 8.3,
+     "average_change_pct": 4.3,
+     "momentum": 0.53
+    }
+   },
+   "days_since": 4,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 42270768.25089692,
+   "history_days": 2142,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": -0.05688767297050701,
+    "float_share": 0.7908352175452426,
+    "dilution": "good",
+    "holders_share": null,
+    "accrual": null,
+    "pass": true,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "dash",
    "symbol": "DASH",
    "name": "Dash",
@@ -4635,10 +4635,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 428871507,
+   "market_cap": 433808396,
    "price": 33.3822943931843,
    "price_date": "2026-12-31",
-   "change_7d": 9.9386,
+   "change_7d": 12.4621,
    "pct_since_signal": 11.8,
    "own": {
     "state": "Bear",
@@ -4684,8 +4684,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.026444377114395845,
-    "float_share": 0.6805786376780184,
+    "supply_growth": 0.026417877712233695,
+    "float_share": 0.6805610673864128,
     "dilution": "neutral",
     "holders_share": null,
     "accrual": null,
@@ -4694,18 +4694,85 @@
    }
   },
   {
+   "id": "hash-2",
+   "symbol": "HASH",
+   "name": "Provenance Blockchain",
+   "rank": 102,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 397144014,
+   "price": 0.006266606868972967,
+   "price_date": "2026-12-31",
+   "change_7d": 0.1982,
+   "pct_since_signal": -3.6,
+   "own": {
+    "state": "Neutral",
+    "since": "2026-11-13",
+    "why": null,
+    "tests": {
+     "position": 0,
+     "direction": 0,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -0.5,
+     "average_change_pct": -0.9,
+     "momentum": -0.08
+    }
+   },
+   "vs_btc": {
+    "state": "Bull",
+    "since": "2026-11-19",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 6.2,
+     "average_change_pct": 7.5,
+     "momentum": -0.19
+    }
+   },
+   "days_since": 43,
+   "dual_bull": false,
+   "eligible": false,
+   "avg_volume_30d": 20050.804538733726,
+   "history_days": 400,
+   "not_eligible_why": "too thin: $0.0M a day on average over 30 days (needs $20M)",
+   "quality": {
+    "revenue_kind": "fees",
+    "revenue_90d": 1496816.0,
+    "revenue_growth": 0.5005614012575388,
+    "revenue_fixed": "good",
+    "revenue_rank": 5,
+    "revenue_of": 24,
+    "revenue_relative": "good",
+    "supply_growth": 0.16730720734020266,
+    "float_share": 0.61996791349,
+    "dilution": "bad",
+    "holders_share": 0.0,
+    "accrual": "bad",
+    "pass": false,
+    "parts_scored": 3
+   }
+  },
+  {
    "id": "kucoin-shares",
    "symbol": "KCS",
    "name": "KuCoin",
-   "rank": 102,
+   "rank": 103,
    "sector": "Exchange",
    "meme": false,
    "exchange": true,
    "owner": false,
-   "market_cap": 395458772,
+   "market_cap": 396108027,
    "price": 2.845080848163684,
    "price_date": "2026-12-31",
-   "change_7d": 10.1809,
+   "change_7d": 9.865,
    "pct_since_signal": -53.9,
    "own": {
     "state": "Strong Bear",
@@ -4764,15 +4831,15 @@
    "id": "filecoin",
    "symbol": "FIL",
    "name": "Filecoin",
-   "rank": 103,
+   "rank": 104,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 391359329,
+   "market_cap": 395253963,
    "price": 0.45241793707199,
    "price_date": "2026-12-31",
-   "change_7d": 1.7684,
+   "change_7d": 2.022,
    "pct_since_signal": -1.3,
    "own": {
     "state": "Bear",
@@ -4812,84 +4879,17 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 250321.0,
-    "revenue_growth": -0.4330433482742454,
+    "revenue_90d": 250322.0,
+    "revenue_growth": -0.4330410833557937,
     "revenue_fixed": "bad",
     "revenue_rank": 23,
     "revenue_of": 24,
     "revenue_relative": "bad",
-    "supply_growth": 0.17871287348396292,
-    "float_share": 0.44174079685809353,
+    "supply_growth": 0.1788942425232143,
+    "float_share": 0.44180883498648155,
     "dilution": "bad",
-    "holders_share": 1.0,
+    "holders_share": 0.9999960051453728,
     "accrual": "good",
-    "pass": false,
-    "parts_scored": 3
-   }
-  },
-  {
-   "id": "hash-2",
-   "symbol": "HASH",
-   "name": "Provenance Blockchain",
-   "rank": 104,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 388193571,
-   "price": 0.006266606868972967,
-   "price_date": "2026-12-31",
-   "change_7d": -3.2827,
-   "pct_since_signal": -3.6,
-   "own": {
-    "state": "Neutral",
-    "since": "2026-11-13",
-    "why": null,
-    "tests": {
-     "position": 0,
-     "direction": 0,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -0.5,
-     "average_change_pct": -0.9,
-     "momentum": -0.08
-    }
-   },
-   "vs_btc": {
-    "state": "Bull",
-    "since": "2026-11-19",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 6.2,
-     "average_change_pct": 7.5,
-     "momentum": -0.19
-    }
-   },
-   "days_since": 43,
-   "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 20050.804538733726,
-   "history_days": 400,
-   "not_eligible_why": "too thin: $0.0M a day on average over 30 days (needs $20M)",
-   "quality": {
-    "revenue_kind": "fees",
-    "revenue_90d": 1496816.0,
-    "revenue_growth": 0.5005614012575388,
-    "revenue_fixed": "good",
-    "revenue_rank": 5,
-    "revenue_of": 24,
-    "revenue_relative": "good",
-    "supply_growth": 0.16716293177335428,
-    "float_share": 0.61989128737,
-    "dilution": "bad",
-    "holders_share": 0.0,
-    "accrual": "bad",
     "pass": false,
     "parts_scored": 3
    }
@@ -4903,10 +4903,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 377427470,
+   "market_cap": 377280344,
    "price": 3.9120870152523356e-07,
    "price_date": "2026-12-31",
-   "change_7d": -1.2226,
+   "change_7d": -1.4401,
    "pct_since_signal": -0.7,
    "own": {
     "state": "Strong Bull",
@@ -4970,10 +4970,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 368045584,
+   "market_cap": 372524199,
    "price": 0.566631951389746,
    "price_date": "2026-12-31",
-   "change_7d": -13.0136,
+   "change_7d": -13.9028,
    "pct_since_signal": 1.2,
    "own": {
     "state": "Bear",
@@ -5037,10 +5037,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 348663975,
+   "market_cap": 350247579,
    "price": 0.3273673252351258,
    "price_date": "2026-12-31",
-   "change_7d": -2.0092,
+   "change_7d": -1.7215,
    "pct_since_signal": 0.6,
    "own": {
     "state": "Neutral",
@@ -5096,85 +5096,18 @@
    }
   },
   {
-   "id": "raydium",
-   "symbol": "RAY",
-   "name": "Raydium",
-   "rank": 108,
-   "sector": "DeFi",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 338113374,
-   "price": 1.25561608707398,
-   "price_date": "2026-12-31",
-   "change_7d": -3.8331,
-   "pct_since_signal": -2.5,
-   "own": {
-    "state": "Neutral",
-    "since": "2026-12-28",
-    "why": null,
-    "tests": {
-     "position": 0,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -1.2,
-     "average_change_pct": -5.8,
-     "momentum": 0.4
-    }
-   },
-   "vs_btc": {
-    "state": "Bull",
-    "since": "2026-12-26",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 6.3,
-     "average_change_pct": 3.6,
-     "momentum": 0.26
-    }
-   },
-   "days_since": 4,
-   "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 24448799.72439271,
-   "history_days": 2139,
-   "not_eligible_why": null,
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.005562715884869451,
-    "float_share": 0.4866548473175964,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 1
-   }
-  },
-  {
    "id": "blockstack",
    "symbol": "STX",
    "name": "Stacks",
-   "rank": 109,
+   "rank": 108,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 333031871,
+   "market_cap": 344242497,
    "price": 0.175250800570995,
    "price_date": "2026-12-31",
-   "change_7d": -5.0686,
+   "change_7d": -4.6375,
    "pct_since_signal": -32.6,
    "own": {
     "state": "Strong Bear",
@@ -5220,7 +5153,7 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.04009845015179514,
+    "supply_growth": 0.04013605920210006,
     "float_share": 1.0,
     "dilution": "neutral",
     "holders_share": null,
@@ -5233,15 +5166,15 @@
    "id": "vechain",
    "symbol": "VET",
    "name": "VeChain",
-   "rank": 110,
+   "rank": 109,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 332291926,
+   "market_cap": 335886902,
    "price": 0.00386753074766207,
    "price_date": "2026-12-31",
-   "change_7d": -15.6309,
+   "change_7d": -14.2424,
    "pct_since_signal": -1.5,
    "own": {
     "state": "Bear",
@@ -5297,6 +5230,73 @@
    }
   },
   {
+   "id": "raydium",
+   "symbol": "RAY",
+   "name": "Raydium",
+   "rank": 110,
+   "sector": "DeFi",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 335866013,
+   "price": 1.25561608707398,
+   "price_date": "2026-12-31",
+   "change_7d": -7.4895,
+   "pct_since_signal": -2.5,
+   "own": {
+    "state": "Neutral",
+    "since": "2026-12-28",
+    "why": null,
+    "tests": {
+     "position": 0,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -1.2,
+     "average_change_pct": -5.8,
+     "momentum": 0.4
+    }
+   },
+   "vs_btc": {
+    "state": "Bull",
+    "since": "2026-12-26",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 6.3,
+     "average_change_pct": 3.6,
+     "momentum": 0.26
+    }
+   },
+   "days_since": 4,
+   "dual_bull": false,
+   "eligible": true,
+   "avg_volume_30d": 24448799.72439271,
+   "history_days": 2139,
+   "not_eligible_why": null,
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.005562715884869451,
+    "float_share": 0.4866548473175964,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "ether-fi",
    "symbol": "ETHFI",
    "name": "Ether.fi",
@@ -5305,10 +5305,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 321738686,
+   "market_cap": 326355810,
    "price": 0.321200132409305,
    "price_date": "2026-12-31",
-   "change_7d": -13.3504,
+   "change_7d": -10.0607,
    "pct_since_signal": -3.8,
    "own": {
     "state": "Bear",
@@ -5367,15 +5367,15 @@
    "id": "flare-networks",
    "symbol": "FLR",
    "name": "Flare",
-   "rank": 112,
+   "rank": 113,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 320252617,
+   "market_cap": 322302157,
    "price": 0.00361205430242346,
    "price_date": "2026-12-31",
-   "change_7d": -9.0092,
+   "change_7d": -10.1604,
    "pct_since_signal": -7.7,
    "own": {
     "state": "Bear",
@@ -5422,7 +5422,7 @@
     "revenue_of": 24,
     "revenue_relative": "good",
     "supply_growth": 0.06836413318435852,
-    "float_share": 0.8230313083250712,
+    "float_share": 0.823031358739825,
     "dilution": "neutral",
     "holders_share": null,
     "accrual": null,
@@ -5439,10 +5439,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 314706420,
+   "market_cap": 315773450,
    "price": 0.394585586774034,
    "price_date": "2026-12-31",
-   "change_7d": -3.3441,
+   "change_7d": -3.394,
    "pct_since_signal": 1.0,
    "own": {
     "state": "Neutral",
@@ -5489,7 +5489,7 @@
     "revenue_of": 24,
     "revenue_relative": null,
     "supply_growth": null,
-    "float_share": 0.37330777351285527,
+    "float_share": 0.37330704744916327,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -5506,10 +5506,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 309097804,
+   "market_cap": 314178466,
    "price": 0.0389834173150672,
    "price_date": "2026-12-31",
-   "change_7d": -5.6473,
+   "change_7d": -4.0798,
    "pct_since_signal": -3.0,
    "own": {
     "state": "Bear",
@@ -5555,8 +5555,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.3695619796783416,
-    "float_share": 0.7874957668234919,
+    "supply_growth": 0.3695619796759837,
+    "float_share": 0.7874957668221361,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -5573,10 +5573,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 298777698,
+   "market_cap": 298839913,
    "price": 6.84232509033911,
    "price_date": "2026-12-31",
-   "change_7d": -1.65,
+   "change_7d": -1.6142,
    "pct_since_signal": -1.5,
    "own": {
     "state": "Bear",
@@ -5616,8 +5616,8 @@
    "not_eligible_why": "too thin: $5.6M a day on average over 30 days (needs $20M)",
    "quality": {
     "revenue_kind": "fees",
-    "revenue_90d": 289465.0,
-    "revenue_growth": -0.22186727552766738,
+    "revenue_90d": 289472.0,
+    "revenue_growth": -0.22184845829908606,
     "revenue_fixed": "bad",
     "revenue_rank": 17,
     "revenue_of": 24,
@@ -5640,10 +5640,10 @@
    "meme": true,
    "exchange": false,
    "owner": false,
-   "market_cap": 293829932,
+   "market_cap": 294072504,
    "price": 1.394434013909e-06,
    "price_date": "2026-12-31",
-   "change_7d": -20.9638,
+   "change_7d": -21.2033,
    "pct_since_signal": -3.1,
    "own": {
     "state": "Bull",
@@ -5707,10 +5707,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 287427328,
+   "market_cap": 291128527,
    "price": 0.319736606213592,
    "price_date": "2026-12-31",
-   "change_7d": -9.4132,
+   "change_7d": -9.0499,
    "pct_since_signal": -4.7,
    "own": {
     "state": "Bear",
@@ -5750,14 +5750,14 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 291290.0,
-    "revenue_growth": -0.07197017968650443,
+    "revenue_90d": 289552.0,
+    "revenue_growth": -0.07359071901405523,
     "revenue_fixed": "neutral",
     "revenue_rank": 10,
     "revenue_of": 24,
     "revenue_relative": "neutral",
-    "supply_growth": 0.19259048571152992,
-    "float_share": 0.4265518678264451,
+    "supply_growth": 0.19260053018149415,
+    "float_share": 0.426555460415415,
     "dilution": "bad",
     "holders_share": 1.0,
     "accrual": "good",
@@ -5774,10 +5774,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 278954431,
+   "market_cap": 280971884,
    "price": 13.9741552176714,
    "price_date": "2026-12-31",
-   "change_7d": -2.5291,
+   "change_7d": -2.6428,
    "pct_since_signal": 0.9,
    "own": {
     "state": "Neutral",
@@ -5836,15 +5836,15 @@
    "id": "official-trump",
    "symbol": "TRUMP",
    "name": "Official Trump",
-   "rank": 124,
+   "rank": 121,
    "sector": "Meme",
    "meme": true,
    "exchange": false,
    "owner": false,
-   "market_cap": 272633770,
+   "market_cap": 278749238,
    "price": 0.73242263212571,
    "price_date": "2026-12-31",
-   "change_7d": -3.738,
+   "change_7d": -3.3454,
    "pct_since_signal": -4.9,
    "own": {
     "state": "Bear",
@@ -5900,152 +5900,18 @@
    }
   },
   {
-   "id": "sun-token",
-   "symbol": "SUN",
-   "name": "Sun Token",
-   "rank": 127,
-   "sector": "DeFi",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 252158008,
-   "price": 0.0130921549504924,
-   "price_date": "2026-12-31",
-   "change_7d": 0.2307,
-   "pct_since_signal": 0.1,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-27",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -4.4,
-     "average_change_pct": -3.4,
-     "momentum": 0.13
-    }
-   },
-   "vs_btc": {
-    "state": "Strong Bull",
-    "since": "2026-11-23",
-    "why": null,
-    "tests": {
-     "position": 0,
-     "direction": 1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 2.6,
-     "average_change_pct": 5.2,
-     "momentum": -0.3
-    }
-   },
-   "days_since": 5,
-   "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 9716439.66292988,
-   "history_days": 2027,
-   "not_eligible_why": "too thin: $9.7M a day on average over 30 days (needs $20M)",
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.002608049523558531,
-    "float_share": 0.9655399078931104,
-    "dilution": "good",
-    "holders_share": null,
-    "accrual": null,
-    "pass": true,
-    "parts_scored": 1
-   }
-  },
-  {
-   "id": "grass",
-   "symbol": "GRASS",
-   "name": "Grass",
-   "rank": 128,
-   "sector": "AI",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 250511383,
-   "price": 0.335692173117833,
-   "price_date": "2026-12-31",
-   "change_7d": 4.886,
-   "pct_since_signal": 11.6,
-   "own": {
-    "state": "Bear",
-    "since": "2026-12-14",
-    "why": null,
-    "tests": {
-     "position": 0,
-     "direction": -1,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": -0.3,
-     "average_change_pct": -10.3,
-     "momentum": 0.05
-    }
-   },
-   "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-12-14",
-    "why": null,
-    "tests": {
-     "position": 1,
-     "direction": 0,
-     "momentum": 0
-    },
-    "detail": {
-     "vs_average_pct": 8.1,
-     "average_change_pct": -0.7,
-     "momentum": -0.12
-    }
-   },
-   "days_since": 18,
-   "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 18927545.5165777,
-   "history_days": 749,
-   "not_eligible_why": "too thin: $18.9M a day on average over 30 days (needs $20M)",
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.6446683916936986,
-    "float_share": 0.745880863,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
-    "parts_scored": 1
-   }
-  },
-  {
    "id": "celestia",
    "symbol": "TIA",
    "name": "Celestia",
-   "rank": 130,
+   "rank": 126,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 248456082,
+   "market_cap": 256347012,
    "price": 0.241888705198408,
    "price_date": "2026-12-31",
-   "change_7d": 1.0814,
+   "change_7d": 4.5011,
    "pct_since_signal": 2.9,
    "own": {
     "state": "Bear",
@@ -6104,15 +5970,15 @@
    "id": "monad",
    "symbol": "MON",
    "name": "Monad",
-   "rank": 132,
+   "rank": 128,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 235000126,
+   "market_cap": 253342166,
    "price": 0.008678917166811979,
    "price_date": "2026-12-31",
-   "change_7d": -4.0318,
+   "change_7d": 4.8049,
    "pct_since_signal": 8.7,
    "own": {
     "state": "Bear",
@@ -6152,8 +6018,8 @@
    "not_eligible_why": null,
    "quality": {
     "revenue_kind": "revenue",
-    "revenue_90d": 588237.0,
-    "revenue_growth": -0.3279802862244624,
+    "revenue_90d": 588090.0,
+    "revenue_growth": -0.3281482234639169,
     "revenue_fixed": "bad",
     "revenue_rank": 20,
     "revenue_of": 24,
@@ -6168,6 +6034,140 @@
    }
   },
   {
+   "id": "sun-token",
+   "symbol": "SUN",
+   "name": "Sun Token",
+   "rank": 129,
+   "sector": "DeFi",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 252073872,
+   "price": 0.0130921549504924,
+   "price_date": "2026-12-31",
+   "change_7d": 0.297,
+   "pct_since_signal": 0.1,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-27",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -4.4,
+     "average_change_pct": -3.4,
+     "momentum": 0.13
+    }
+   },
+   "vs_btc": {
+    "state": "Strong Bull",
+    "since": "2026-11-23",
+    "why": null,
+    "tests": {
+     "position": 0,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 2.6,
+     "average_change_pct": 5.2,
+     "momentum": -0.3
+    }
+   },
+   "days_since": 5,
+   "dual_bull": false,
+   "eligible": false,
+   "avg_volume_30d": 9716439.66292988,
+   "history_days": 2027,
+   "not_eligible_why": "too thin: $9.7M a day on average over 30 days (needs $20M)",
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.002608049523558531,
+    "float_share": 0.9655399078931104,
+    "dilution": "good",
+    "holders_share": null,
+    "accrual": null,
+    "pass": true,
+    "parts_scored": 1
+   }
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "name": "Grass",
+   "rank": 131,
+   "sector": "AI",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 251127810,
+   "price": 0.335692173117833,
+   "price_date": "2026-12-31",
+   "change_7d": 6.338,
+   "pct_since_signal": 11.6,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-14",
+    "why": null,
+    "tests": {
+     "position": 0,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -0.3,
+     "average_change_pct": -10.3,
+     "momentum": 0.05
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-12-14",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 0,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 8.1,
+     "average_change_pct": -0.7,
+     "momentum": -0.12
+    }
+   },
+   "days_since": 18,
+   "dual_bull": false,
+   "eligible": false,
+   "avg_volume_30d": 18927545.5165777,
+   "history_days": 749,
+   "not_eligible_why": "too thin: $18.9M a day on average over 30 days (needs $20M)",
+   "quality": {
+    "revenue_kind": null,
+    "revenue_90d": null,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.6446683916936986,
+    "float_share": 0.745880863,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
+   }
+  },
+  {
    "id": "btse-token",
    "symbol": "BTSE",
    "name": "BTSE Token",
@@ -6176,10 +6176,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 228525620,
+   "market_cap": 229463194,
    "price": 1.4100208678302166,
    "price_date": "2026-12-31",
-   "change_7d": -9.6535,
+   "change_7d": -9.2781,
    "pct_since_signal": 9.1,
    "own": {
     "state": "Strong Bull",
@@ -6235,18 +6235,85 @@
    }
   },
   {
-   "id": "stable-2",
-   "symbol": "STABLE",
-   "name": "\u200b\u200bStable",
+   "id": "tezos",
+   "symbol": "XTZ",
+   "name": "Tezos",
    "rank": 135,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 219450267,
+   "market_cap": 220675294,
+   "price": 0.191978021843441,
+   "price_date": "2026-12-31",
+   "change_7d": 1.4424,
+   "pct_since_signal": 6.8,
+   "own": {
+    "state": "Bear",
+    "since": "2026-12-28",
+    "why": null,
+    "tests": {
+     "position": -1,
+     "direction": -1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": -4.0,
+     "average_change_pct": -6.0,
+     "momentum": 0.04
+    }
+   },
+   "vs_btc": {
+    "state": "Neutral",
+    "since": "2026-12-30",
+    "why": null,
+    "tests": {
+     "position": 1,
+     "direction": 1,
+     "momentum": 0
+    },
+    "detail": {
+     "vs_average_pct": 3.3,
+     "average_change_pct": 2.9,
+     "momentum": -0.32
+    }
+   },
+   "days_since": 2,
+   "dual_bull": false,
+   "eligible": false,
+   "avg_volume_30d": 6569558.583188605,
+   "history_days": 3107,
+   "not_eligible_why": "too thin: $6.6M a day on average over 30 days (needs $20M)",
+   "quality": {
+    "revenue_kind": "revenue",
+    "revenue_90d": 6987.0,
+    "revenue_growth": null,
+    "revenue_fixed": null,
+    "revenue_rank": null,
+    "revenue_of": 24,
+    "revenue_relative": null,
+    "supply_growth": 0.03197837153531302,
+    "float_share": 0.9822794393672578,
+    "dilution": "neutral",
+    "holders_share": 1.0,
+    "accrual": "good",
+    "pass": true,
+    "parts_scored": 2
+   }
+  },
+  {
+   "id": "stable-2",
+   "symbol": "STABLE",
+   "name": "\u200b\u200bStable",
+   "rank": 136,
+   "sector": "L1",
+   "meme": false,
+   "exchange": false,
+   "owner": false,
+   "market_cap": 218546276,
    "price": 0.0119824027067852,
    "price_date": "2026-12-31",
-   "change_7d": -4.2567,
+   "change_7d": -2.4897,
    "pct_since_signal": -48.2,
    "own": {
     "state": "Strong Bear",
@@ -6302,85 +6369,85 @@
    }
   },
   {
-   "id": "tezos",
-   "symbol": "XTZ",
-   "name": "Tezos",
-   "rank": 136,
-   "sector": "L1",
+   "id": "bitway",
+   "symbol": "BTW",
+   "name": "Bitway",
+   "rank": 138,
+   "sector": "DeFi",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 217714902,
-   "price": 0.191978021843441,
+   "market_cap": 214676232,
+   "price": 0.2973526865325901,
    "price_date": "2026-12-31",
-   "change_7d": -1.5227,
-   "pct_since_signal": 6.8,
+   "change_7d": -66.5958,
+   "pct_since_signal": -70.9,
    "own": {
-    "state": "Bear",
-    "since": "2026-12-28",
+    "state": "Neutral",
+    "since": "2026-12-24",
     "why": null,
     "tests": {
      "position": -1,
      "direction": -1,
-     "momentum": 0
+     "momentum": -1
     },
     "detail": {
-     "vs_average_pct": -4.0,
-     "average_change_pct": -6.0,
-     "momentum": 0.04
+     "vs_average_pct": -82.6,
+     "average_change_pct": -4.0,
+     "momentum": -3.42
     }
    },
    "vs_btc": {
     "state": "Neutral",
-    "since": "2026-12-30",
+    "since": "2026-12-26",
     "why": null,
     "tests": {
-     "position": 1,
-     "direction": 1,
-     "momentum": 0
+     "position": -1,
+     "direction": 0,
+     "momentum": -1
     },
     "detail": {
-     "vs_average_pct": 3.3,
-     "average_change_pct": 2.9,
-     "momentum": -0.32
+     "vs_average_pct": -82.5,
+     "average_change_pct": 0.3,
+     "momentum": -3.35
     }
    },
-   "days_since": 2,
+   "days_since": 6,
    "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 6569558.583188605,
-   "history_days": 3107,
-   "not_eligible_why": "too thin: $6.6M a day on average over 30 days (needs $20M)",
+   "eligible": true,
+   "avg_volume_30d": 29408877.38590124,
+   "history_days": 305,
+   "not_eligible_why": null,
    "quality": {
-    "revenue_kind": "revenue",
-    "revenue_90d": 6987.0,
+    "revenue_kind": null,
+    "revenue_90d": null,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.03197096418387946,
-    "float_share": 0.98227918832315,
-    "dilution": "neutral",
-    "holders_share": 1.0,
-    "accrual": "good",
-    "pass": true,
-    "parts_scored": 2
+    "supply_growth": null,
+    "float_share": 0.07186224541133804,
+    "dilution": "bad",
+    "holders_share": null,
+    "accrual": null,
+    "pass": false,
+    "parts_scored": 1
    }
   },
   {
    "id": "pudgy-penguins",
    "symbol": "PENGU",
    "name": "Pudgy Penguins",
-   "rank": 139,
+   "rank": 140,
    "sector": "Meme",
    "meme": true,
    "exchange": false,
    "owner": false,
-   "market_cap": 207882182,
+   "market_cap": 208599533,
    "price": 0.00352441026979096,
    "price_date": "2026-12-31",
-   "change_7d": 4.5384,
+   "change_7d": 6.1174,
    "pct_since_signal": 11.7,
    "own": {
     "state": "Bear",
@@ -6426,79 +6493,12 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": -0.07114712291896486,
-    "float_share": 0.6568656723363806,
+    "supply_growth": -0.07114712293894088,
+    "float_share": 0.6568656723222539,
     "dilution": "good",
     "holders_share": null,
     "accrual": null,
     "pass": true,
-    "parts_scored": 1
-   }
-  },
-  {
-   "id": "kite-2",
-   "symbol": "KITE",
-   "name": "Kite",
-   "rank": 140,
-   "sector": "L1",
-   "meme": false,
-   "exchange": false,
-   "owner": false,
-   "market_cap": 207809857,
-   "price": 0.0659476654427162,
-   "price_date": "2026-12-31",
-   "change_7d": 7.91,
-   "pct_since_signal": 10.8,
-   "own": {
-    "state": "Strong Bear",
-    "since": "2026-12-15",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": -1
-    },
-    "detail": {
-     "vs_average_pct": -33.8,
-     "average_change_pct": -9.2,
-     "momentum": -1.24
-    }
-   },
-   "vs_btc": {
-    "state": "Strong Bear",
-    "since": "2026-12-27",
-    "why": null,
-    "tests": {
-     "position": -1,
-     "direction": -1,
-     "momentum": -1
-    },
-    "detail": {
-     "vs_average_pct": -26.8,
-     "average_change_pct": -2.2,
-     "momentum": -1.38
-    }
-   },
-   "days_since": 5,
-   "dual_bull": false,
-   "eligible": false,
-   "avg_volume_30d": 10707579.024475386,
-   "history_days": 414,
-   "not_eligible_why": "too thin: $10.7M a day on average over 30 days (needs $20M)",
-   "quality": {
-    "revenue_kind": null,
-    "revenue_90d": null,
-    "revenue_growth": null,
-    "revenue_fixed": null,
-    "revenue_rank": null,
-    "revenue_of": 24,
-    "revenue_relative": null,
-    "supply_growth": 0.7194536699999998,
-    "float_share": 0.3095016606,
-    "dilution": "bad",
-    "holders_share": null,
-    "accrual": null,
-    "pass": false,
     "parts_scored": 1
    }
   },
@@ -6511,10 +6511,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 207763054,
+   "market_cap": 207903620,
    "price": 0.20806085497689486,
    "price_date": "2026-12-31",
-   "change_7d": -0.0717,
+   "change_7d": -0.0676,
    "pct_since_signal": -0.6,
    "own": {
     "state": "Neutral",
@@ -6570,65 +6570,65 @@
    }
   },
   {
-   "id": "sei-network",
-   "symbol": "SEI",
-   "name": "Sei",
+   "id": "kite-2",
+   "symbol": "KITE",
+   "name": "Kite",
    "rank": 142,
    "sector": "L1",
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 202328271,
-   "price": 0.029492490719406,
+   "market_cap": 207297268,
+   "price": 0.0659476654427162,
    "price_date": "2026-12-31",
-   "change_7d": -2.5188,
-   "pct_since_signal": -3.1,
+   "change_7d": 5.0981,
+   "pct_since_signal": 10.8,
    "own": {
-    "state": "Bear",
-    "since": "2026-12-26",
+    "state": "Strong Bear",
+    "since": "2026-12-15",
     "why": null,
     "tests": {
      "position": -1,
      "direction": -1,
-     "momentum": 0
+     "momentum": -1
     },
     "detail": {
-     "vs_average_pct": -11.0,
-     "average_change_pct": -8.5,
-     "momentum": -0.0
+     "vs_average_pct": -33.8,
+     "average_change_pct": -9.2,
+     "momentum": -1.24
     }
    },
    "vs_btc": {
-    "state": "Neutral",
-    "since": "2026-12-07",
+    "state": "Strong Bear",
+    "since": "2026-12-27",
     "why": null,
     "tests": {
      "position": -1,
-     "direction": 0,
-     "momentum": 0
+     "direction": -1,
+     "momentum": -1
     },
     "detail": {
-     "vs_average_pct": -3.7,
-     "average_change_pct": 0.5,
-     "momentum": -0.34
+     "vs_average_pct": -26.8,
+     "average_change_pct": -2.2,
+     "momentum": -1.38
     }
    },
-   "days_since": 6,
+   "days_since": 5,
    "dual_bull": false,
-   "eligible": true,
-   "avg_volume_30d": 30517214.866032388,
-   "history_days": 1233,
-   "not_eligible_why": null,
+   "eligible": false,
+   "avg_volume_30d": 10707579.024475386,
+   "history_days": 414,
+   "not_eligible_why": "too thin: $10.7M a day on average over 30 days (needs $20M)",
    "quality": {
-    "revenue_kind": "revenue",
-    "revenue_90d": 2459.0,
+    "revenue_kind": null,
+    "revenue_90d": null,
     "revenue_growth": null,
     "revenue_fixed": null,
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.10068376201926488,
-    "float_share": 0.6744745496406407,
+    "supply_growth": 0.7194536699999998,
+    "float_share": 0.3095016606,
     "dilution": "bad",
     "holders_share": null,
     "accrual": null,
@@ -6645,10 +6645,10 @@
    "meme": false,
    "exchange": false,
    "owner": false,
-   "market_cap": 202224234,
+   "market_cap": 205103955,
    "price": 0.125954487190282,
    "price_date": "2026-12-31",
-   "change_7d": -6.8118,
+   "change_7d": -5.2601,
    "pct_since_signal": -3.4,
    "own": {
     "state": "Bear",
@@ -6694,8 +6694,8 @@
     "revenue_rank": null,
     "revenue_of": 24,
     "revenue_relative": null,
-    "supply_growth": 0.09437184903847262,
-    "float_share": 0.5279968595985607,
+    "supply_growth": 0.09440329668457204,
+    "float_share": 0.5280120320085573,
     "dilution": "neutral",
     "holders_share": null,
     "accrual": null,
@@ -6712,10 +6712,10 @@
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 50818993,
+   "market_cap": 50918947,
    "price": 0.0187109455395529,
    "price_date": "2026-12-31",
-   "change_7d": -5.4281,
+   "change_7d": -5.275,
    "pct_since_signal": -0.3,
    "own": {
     "state": "Bear",
@@ -6774,15 +6774,15 @@
    "id": "deep",
    "symbol": "DEEP",
    "name": "DeepBook",
-   "rank": 607,
+   "rank": 606,
    "sector": "Infrastructure",
    "meme": false,
    "exchange": false,
    "owner": true,
-   "market_cap": 24642494,
+   "market_cap": 24967070,
    "price": 0.00976374297595262,
    "price_date": "2026-12-31",
-   "change_7d": -4.3141,
+   "change_7d": -3.2569,
    "pct_since_signal": -1.7,
    "own": {
     "state": "Bear",
@@ -7335,7 +7335,7 @@
    "id": "superstate-short-duration-us-government-securities-fund-ustb",
    "symbol": "USTB",
    "name": "Invesco Short Duration US Government Securities Fund",
-   "rank": 72,
+   "rank": 73,
    "reasons": [
     "tokenized fund or security"
    ]
@@ -7344,7 +7344,7 @@
    "id": "gho",
    "symbol": "GHO",
    "name": "GHO",
-   "rank": 73,
+   "rank": 75,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7354,7 +7354,7 @@
    "id": "societe-generale-forge-eurcv",
    "symbol": "EURCV",
    "name": "EUR CoinVertible",
-   "rank": 74,
+   "rank": 76,
    "reasons": [
     "category: stablecoins"
    ]
@@ -7363,7 +7363,7 @@
    "id": "janus-henderson-anemoy-aaa-clo-fund",
    "symbol": "JAAA",
    "name": "Janus Henderson Anemoy AAA CLO Fund",
-   "rank": 80,
+   "rank": 81,
    "reasons": [
     "tokenized fund or security"
    ]
@@ -7372,7 +7372,7 @@
    "id": "usual-usd",
    "symbol": "USD0",
    "name": "Usual USD",
-   "rank": 90,
+   "rank": 91,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7382,7 +7382,7 @@
    "id": "euro-coin",
    "symbol": "EURC",
    "name": "EURC",
-   "rank": 91,
+   "rank": 92,
    "reasons": [
     "category: stablecoins"
    ]
@@ -7391,7 +7391,7 @@
    "id": "true-usd",
    "symbol": "TUSD",
    "name": "TrueUSD",
-   "rank": 97,
+   "rank": 98,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7410,7 +7410,7 @@
    "id": "kinesis-gold",
    "symbol": "KAU",
    "name": "Kinesis Gold",
-   "rank": 113,
+   "rank": 112,
    "reasons": [
     "category: tokenized-gold",
     "category: tokenized-commodities"
@@ -7429,7 +7429,7 @@
    "id": "ylds",
    "symbol": "YLDS",
    "name": "YLDS",
-   "rank": 121,
+   "rank": 122,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7439,7 +7439,7 @@
    "id": "safo",
    "symbol": "SAFO",
    "name": "Spiko Amundi Overnight Swap Fund",
-   "rank": 122,
+   "rank": 123,
    "reasons": [
     "price hardly moves (average daily move 0.01%): pegged"
    ]
@@ -7448,7 +7448,7 @@
    "id": "apxusd",
    "symbol": "APXUSD",
    "name": "apxUSD",
-   "rank": 123,
+   "rank": 124,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7467,7 +7467,7 @@
    "id": "onyc",
    "symbol": "ONYC",
    "name": "OnRe Tokenized Reinsurance",
-   "rank": 126,
+   "rank": 127,
    "reasons": [
     "category: yield-bearing-stablecoins"
    ]
@@ -7476,7 +7476,7 @@
    "id": "spx6900",
    "symbol": "SPX",
    "name": "SPX6900",
-   "rank": 129,
+   "rank": 130,
    "reasons": [
     "category: bridged-tokens"
    ]
@@ -7485,7 +7485,7 @@
    "id": "first-digital-usd",
    "symbol": "FDUSD",
    "name": "First Digital USD",
-   "rank": 131,
+   "rank": 132,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7514,7 +7514,7 @@
    "id": "usa",
    "symbol": "USAT",
    "name": "USAT",
-   "rank": 138,
+   "rank": 139,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7524,7 +7524,7 @@
    "id": "lido-dao",
    "symbol": "LDO",
    "name": "Lido DAO",
-   "rank": 147,
+   "rank": 146,
    "reasons": [
     "category: liquid-staking"
    ]
@@ -7533,7 +7533,7 @@
    "id": "usx",
    "symbol": "USX",
    "name": "USX",
-   "rank": 149,
+   "rank": 150,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7543,28 +7543,28 @@
    "id": "pendle",
    "symbol": "PENDLE",
    "name": "Pendle",
-   "rank": 155,
+   "rank": 156,
    "reasons": [
     "category: liquid-staking"
-   ]
-  },
-  {
-   "id": "re-protocol-reusd",
-   "symbol": "REUSD",
-   "name": "Re Protocol reUSD",
-   "rank": 164,
-   "reasons": [
-    "category: stablecoins",
-    "category: yield-bearing-stablecoins"
    ]
   },
   {
    "id": "kinesis-silver",
    "symbol": "KAG",
    "name": "Kinesis Silver",
-   "rank": 166,
+   "rank": 163,
    "reasons": [
     "category: tokenized-commodities"
+   ]
+  },
+  {
+   "id": "re-protocol-reusd",
+   "symbol": "REUSD",
+   "name": "Re Protocol reUSD",
+   "rank": 166,
+   "reasons": [
+    "category: stablecoins",
+    "category: yield-bearing-stablecoins"
    ]
   },
   {
@@ -7591,7 +7591,7 @@
    "id": "crvusd",
    "symbol": "CRVUSD",
    "name": "crvUSD",
-   "rank": 187,
+   "rank": 188,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7619,7 +7619,7 @@
    "id": "apyusd",
    "symbol": "APYUSD",
    "name": "apyUSD",
-   "rank": 195,
+   "rank": 197,
    "reasons": [
     "category: yield-bearing-stablecoins"
    ]
@@ -7637,7 +7637,7 @@
    "id": "agora-dollar",
    "symbol": "AUSD",
    "name": "AUSD",
-   "rank": 232,
+   "rank": 233,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
@@ -7647,7 +7647,7 @@
    "id": "jito-governance-token",
    "symbol": "JTO",
    "name": "Jito",
-   "rank": 238,
+   "rank": 236,
    "reasons": [
     "category: liquid-staking"
    ]
@@ -7656,7 +7656,7 @@
    "id": "allunity-chf",
    "symbol": "CHFAU",
    "name": "AllUnity CHF",
-   "rank": 240,
+   "rank": 243,
    "reasons": [
     "category: stablecoins"
    ]
@@ -7665,26 +7665,17 @@
    "id": "frax-usd",
    "symbol": "FRXUSD",
    "name": "Frax USD",
-   "rank": 248,
+   "rank": 250,
    "reasons": [
     "category: stablecoins",
     "category: usd-stablecoin"
    ]
-  },
-  {
-   "id": "avant-usd",
-   "symbol": "AVUSD",
-   "name": "Avant USD",
-   "rank": 250,
-   "reasons": [
-    "category: stablecoins"
-   ]
   }
  ],
  "calls": {
-  "coingecko": 77,
-  "coinmetrics": 1,
-  "defillama": 123
+  "coingecko": 3,
+  "coinmetrics": 0,
+  "defillama": 121
  },
  "log": [],
  "note": "Context only: never part of the buy / hold reading. Not advice."
