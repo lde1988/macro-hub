@@ -34,11 +34,11 @@
   },
   "alt_watch": {
    "baseline": false,
-   "colour": "amber",
-   "count": 1,
+   "colour": "red",
+   "count": 0,
    "extra": {},
-   "pending": "red",
-   "since": "2026-12-22 21:30:50"
+   "pending": null,
+   "since": "2027-01-02 07:45:36"
   },
   "bbb_spread": {
    "baseline": false,
@@ -85,7 +85,7 @@
    "colour": "green",
    "count": 0,
    "extra": {
-    "ratio_to_realised": 0.9517962837634969
+    "ratio_to_realised": 0.9495468716780193
    },
    "pending": null,
    "since": "2026-12-05 00:08:32"
@@ -343,7 +343,7 @@
   "nasdaq"
  ],
  "last_digest": "2027-01-02",
- "last_run": "2027-01-02T07:30:43Z",
+ "last_run": "2027-01-02T07:45:36Z",
  "outbox": [],
  "since": {
   "reading": "2026-12-30T13:30Z",
@@ -356,7 +356,7 @@
    "ai_basket": "red",
    "alt_oi": "amber",
    "alt_value": "green",
-   "alt_watch": "amber",
+   "alt_watch": "red",
    "bbb_spread": "green",
    "bizd": "amber",
    "breakeven": "green",
