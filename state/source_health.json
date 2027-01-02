@@ -15,8 +15,8 @@
   "last_ok": "2027-01-02"
  },
  "coingecko": {
-  "fails": 0,
-  "last_error": "",
+  "fails": 1,
+  "last_error": "KeyError: 'btc'",
   "last_ok": "2027-01-02"
  },
  "coinmetrics": {
@@ -55,7 +55,7 @@
   "last_ok": "2027-01-02"
  },
  "nasdaq": {
-  "fails": 1609,
+  "fails": 1610,
   "last_error": "ReadTimeout from https://api.nasdaq.com/api/quote/CRWV/historical; ReadTimeout from https://api.nasdaq.com/api/quote/ORCL/historical; ReadTimeout from https://api.nasdaq.com/api/quote/NBIS/historical;",
   "last_ok": "2026-12-17"
  },
